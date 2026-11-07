@@ -91,10 +91,14 @@ def hms(sec):
 
 
 def zh_wrap(s, per=22):
+    """译文折行：最多两行，绝不丢字。
+    ≤44 字维持旧版（22/行）；>44 字按总长均分成两行，避免旧版 s[per:per*2] 截断尾部。
+    """
     s = s.strip()
     if len(s) <= per:
         return s
-    return s[:per] + r"\N" + s[per:per * 2]
+    n = max(per, (len(s) + 1) // 2)
+    return s[:n] + r"\N" + s[n:]
 
 
 def pauses(seg, dur):
@@ -328,7 +332,10 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
                 f"第 {i+1} 句 / 共 {N} 句", "{\\pos(730,518)}")
             add(0, f["start"], f["end"], "Num", f"{i+1:02d} / {N:02d}",
                 f"{{\\pos(870,{WIN_BOT + 160})}}")
-            add(0, f["start"], f["end"], "Tr", zh_wrap(zh[i]),
+            tr = zh_wrap(zh[i])
+            if len(zh[i]) > 44:   # 均分后每行字数变多，缩字号保证两行不越框
+                tr = r"{\fs28}" + tr
+            add(0, f["start"], f["end"], "Tr", tr,
                 f"{{\\fad(180,180)\\pos({W // 2},{WIN_BOT + 62})}}")
 
     open(path, "w", encoding="utf-8").write(head + "\n".join(ev) + "\n")
