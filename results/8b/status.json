@@ -114,9 +114,11 @@
       "audio": "accepted",
       "audio_submitted": true,
       "audio_note": "主流程自生成并加严验收通过：6 课 / 74 朗读单元；自检 PASS、双源逐字一致、句末 0.75s 静音 74/74 命中、响度 -17 LUFS 指纹一致。",
-      "video": "blocked",
-      "video_submitted": false,
-      "audio_source": "主流程 GitHub Actions（直连受限，走中转仓库跑原样 worker.py）"
+      "video": "accepted",
+      "video_submitted": true,
+      "audio_source": "主流程 GitHub Actions（直连受限，走中转仓库跑原样 worker.py）",
+      "video_source": "主流程本地渲染（unit08 定稿实现派生 + 宽屏封面 + 长译文修复）",
+      "video_note": "已入库 冀教版/冀教版八年级英语下册(2026春版)/第七单元/，6 课 / 122 子句 / 620.1s 成片；每课 4 文件，自检 PASS、全帧解码 0 错误、双封面尺寸合规。教材原字「贩」正常显示；215 字符长句 10 行折行完整落在窗口内；该句 54 字译文触发 zh_wrap 修复，尾部不再截断。"
     },
     "unit08": {
       "status": "accepted",
@@ -159,7 +161,7 @@
     "output_pattern": "results/8b/unitNN/video/（6 个子目录 × 3 文件 = 18 个）",
     "spec": "1080x1920 / 24fps / H.264+AAC / 与原 timeline.total 对齐 / 全帧解码 0 错误",
     "deps": "Python≥3.9 + Pillow + ffmpeg(libass,libx264,aac)；字体随包自带，无需系统字体",
-    "note": "阶段⑥：unit08 六课已由主流程做完并入库（含宽屏封面），unit01 分包试跑进行中、产物尚未交回，其余 6 单元待做。新增标准：每课 4 文件（视频.mp4 / 音频.mp3 / 封面.png / 封面_宽屏.png）；unit01 分包交回后由主流程补宽屏封面，白板契约届时统一升级 v2。unit06 需先修译文 144/146 切分才能进渲染。",
+    "note": "阶段⑥：unit08、unit07 六课已由主流程做完并入库（每课 4 文件含宽屏封面）。unit01 分包试跑产物已交回 18 文件（3/课），待主流程验收并补宽屏封面；其余 5 单元待做。unit06 仍卡在译文 144/146 切分退回，须先修译文。渲染器已修 zh_wrap 长译文截断缺陷，白板同步。",
     "cover_spec": {
       "竖版": "1080x1920 PNG（抖音竖屏 9:16，沿用八上 48 课版式）",
       "宽屏": "1920x1080 PNG（抖音横版 16:9，本轮新增，每课出两张）",
@@ -167,6 +169,12 @@
         "封面.png",
         "封面_宽屏.png"
       ]
+    },
+    "renderer_fix": {
+      "问题": "旧 zh_wrap 固定 22 字/行、最多两行，>44 字译文尾部被静默截断",
+      "修法": "≤44 字维持原样；>44 字按总长均分成两行并加 \\fs28 缩字号，绝不丢字",
+      "影响面": "八下 unit07 第6课第1条（54字）；八上 U5第4课（47字）、U7第5课（49字）已入库成片同样缺字，待重出",
+      "白板": "tasks/8b/video/渲染_unit01.py 已同步修复（commit 880736fe45）；unit01 译文最长30字，已交回产物不受影响"
     }
   }
 }
