@@ -89,12 +89,12 @@
       "audio_source": "主流程 GitHub Actions（直连受限，走中转仓库跑原样 worker.py）"
     },
     "unit06": {
-      "status": "rejected",
+      "status": "accepted",
       "input": "pages/8b/unit06.txt",
       "output": "results/8b/unit06/",
-      "note": "按契约 v2 第 4 节：译文英文文字完整，但按 SENT 正则应为 144 条、现为 146 条，切分口径不符。其余全过（canonical 一致、PDF 92.1%、词覆盖 0.999、无练习题残留——旧正则误报已撤销）。见 REJECT.md 附的 144 条期望清单，只改课文译文.json 重交。",
+      "note": "v3 已修复：主流程按渲染器 SENT 正则将译文重排为 144 条，英文逐字对齐、中文逐字守恒（2045 字，仅拼接/切分不增不减）。6 处边界差异全部处理：缩写点 Jules G. / O. Henry 拆开、引号后叙述与括号舞台说明合并。canonical/PDF/词覆盖本就全过，REJECT.md 已撤销。可进入渲染⑥。",
       "clauses": 144,
-      "translation_items": 146,
+      "translation_items": 144,
       "pdf_hit": 0.921,
       "word_cover": 0.999,
       "audio": "accepted",
@@ -163,7 +163,7 @@
     "output_pattern": "results/8b/unitNN/video/（6 个子目录 × 3 文件 = 18 个）",
     "spec": "1080x1920 / 24fps / H.264+AAC / 与原 timeline.total 对齐 / 全帧解码 0 错误",
     "deps": "Python≥3.9 + Pillow + ffmpeg(libass,libx264,aac)；字体随包自带，无需系统字体",
-    "note": "阶段⑥：unit08、unit07、unit01 三个单元六课已做完并入库（每课 4 文件含宽屏封面）。unit01 为分包试跑，交回 18 文件（3/课）经主流程验收 PASS 后补宽屏封面入库，分包链路端到端跑通。unit02–05 音频已齐、待渲染；unit06 仍卡在译文 144/146 切分退回，须先修译文。渲染器已修 zh_wrap 长译文截断缺陷，白板同步。",
+    "note": "阶段⑥ 全量收尾进行中：unit01/07/08 已入库；unit02–06 由主流程按定稿渲染器批量出片（U6 译文已修），完成后八下 8 单元 48 课全齐。渲染器含 zh_wrap 长译文修复与宽屏封面。",
     "cover_spec": {
       "竖版": "1080x1920 PNG（抖音竖屏 9:16，沿用八上 48 课版式）",
       "宽屏": "1920x1080 PNG（抖音横版 16:9，本轮新增，每课出两张）",
