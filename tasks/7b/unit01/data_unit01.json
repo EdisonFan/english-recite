@@ -1,0 +1,461 @@
+{
+  "book": {
+    "title_zh": "冀教版英语 · 七年级下册（2024年12月第1版）"
+  },
+  "unit": 1,
+  "voices": {
+    "JENNY": {
+      "voice": "en-US-JennyNeural",
+      "sex": "F"
+    },
+    "WANG MEI": {
+      "voice": "en-US-AriaNeural",
+      "sex": "F"
+    },
+    "MRS SMITH": {
+      "voice": "en-US-EmmaMultilingualNeural",
+      "sex": "F"
+    },
+    "MS MARTIN": {
+      "voice": "en-GB-SoniaNeural",
+      "sex": "F"
+    },
+    "GUIDE": {
+      "voice": "en-US-AriaNeural",
+      "sex": "F"
+    },
+    "NARRATOR": {
+      "voice": "en-US-AriaNeural",
+      "sex": "F"
+    },
+    "LI MING": {
+      "voice": "en-US-GuyNeural",
+      "sex": "M"
+    },
+    "DANNY": {
+      "voice": "en-GB-RyanNeural",
+      "sex": "M"
+    },
+    "JACK": {
+      "voice": "en-GB-RyanNeural",
+      "sex": "M"
+    },
+    "MR SMITH": {
+      "voice": "en-US-GuyNeural",
+      "sex": "M"
+    },
+    "MR FRANKLIN": {
+      "voice": "en-GB-RyanNeural",
+      "sex": "M"
+    },
+    "SPEAKER": {
+      "voice": "en-US-GuyNeural",
+      "sex": "M"
+    },
+    "HAO TONGXIN": {
+      "voice": "en-US-GuyNeural",
+      "sex": "M"
+    },
+    "ALICE": {
+      "voice": "en-GB-SoniaNeural",
+      "sex": "F"
+    },
+    "LISA": {
+      "voice": "en-US-JennyNeural",
+      "sex": "F"
+    },
+    "LI LINLIN": {
+      "voice": "en-US-AriaNeural",
+      "sex": "F"
+    },
+    "MS LIU": {
+      "voice": "en-GB-SoniaNeural",
+      "sex": "F"
+    },
+    "SONG HUA": {
+      "voice": "en-US-GuyNeural",
+      "sex": "M"
+    },
+    "LI LIN": {
+      "voice": "en-US-JennyNeural",
+      "sex": "F"
+    },
+    "SAM": {
+      "voice": "en-US-GuyNeural",
+      "sex": "M"
+    },
+    "BOB": {
+      "voice": "en-GB-RyanNeural",
+      "sex": "M"
+    },
+    "CLAIRE": {
+      "voice": "en-US-AriaNeural",
+      "sex": "F"
+    },
+    "DAVID": {
+      "voice": "en-US-GuyNeural",
+      "sex": "M"
+    },
+    "EMMA": {
+      "voice": "en-US-EmmaMultilingualNeural",
+      "sex": "F"
+    },
+    "LEE": {
+      "voice": "en-US-GuyNeural",
+      "sex": "M"
+    },
+    "JIM": {
+      "voice": "en-GB-RyanNeural",
+      "sex": "M"
+    },
+    "LIU PING": {
+      "voice": "en-US-GuyNeural",
+      "sex": "M"
+    },
+    "ZHONG ZIQI": {
+      "voice": "en-GB-RyanNeural",
+      "sex": "M"
+    },
+    "NIUNIU": {
+      "voice": "en-US-JennyNeural",
+      "sex": "F"
+    },
+    "MR WANG": {
+      "voice": "en-US-GuyNeural",
+      "sex": "M"
+    },
+    "MS LI": {
+      "voice": "en-GB-SoniaNeural",
+      "sex": "F"
+    },
+    "SHANSHAN": {
+      "voice": "en-US-JennyNeural",
+      "sex": "F"
+    },
+    "GRANDMA": {
+      "voice": "en-US-EmmaMultilingualNeural",
+      "sex": "F"
+    },
+    "MICHAEL": {
+      "voice": "en-US-GuyNeural",
+      "sex": "M"
+    },
+    "MR GREEN": {
+      "voice": "en-GB-RyanNeural",
+      "sex": "M"
+    },
+    "PETER": {
+      "voice": "en-US-GuyNeural",
+      "sex": "M"
+    },
+    "TOM": {
+      "voice": "en-GB-RyanNeural",
+      "sex": "M"
+    },
+    "TIM": {
+      "voice": "en-US-GuyNeural",
+      "sex": "M"
+    },
+    "LIU YAN": {
+      "voice": "en-US-AriaNeural",
+      "sex": "F"
+    },
+    "BEN": {
+      "voice": "en-US-GuyNeural",
+      "sex": "M"
+    },
+    "MARY GREEN": {
+      "voice": "en-US-EmmaMultilingualNeural",
+      "sex": "F"
+    },
+    "ZHANG LI": {
+      "voice": "en-GB-RyanNeural",
+      "sex": "M"
+    }
+  },
+  "lessons": [
+    {
+      "key": "U01_Lesson1",
+      "no": "Lesson 1",
+      "title": "A trip to China",
+      "title_zh": "中国之旅",
+      "kind": "对话 · 詹妮与父母",
+      "en": [
+        "Hi, Mum!",
+        "Hi, Dad!",
+        "Guess what!",
+        "We're learning about the Silk Road in school this month.",
+        "The Silk Road?",
+        "That's interesting!",
+        "Yes, it is!",
+        "Mum and Dad, may I ask you a question?",
+        "Sure, Jenny!",
+        "What is it?",
+        "My school is doing a China study this term.",
+        "Some students from my class want to travel along the Silk Road in China.",
+        "May I go with them?",
+        "Who will lead the trip?",
+        "Ms Martin!",
+        "Here is the note from my school.",
+        "Yes, you may go, Jenny.",
+        "This is a good chance for you to learn interesting things about China.",
+        "Great!",
+        "Thank you, Mum and Dad!",
+        "I'm so excited!",
+        "I will tell Li Ming the good news."
+      ],
+      "zh": [
+        "嗨，妈妈！",
+        "嗨，爸爸！",
+        "你们猜怎么着！",
+        "这个月我们在学校学丝绸之路。",
+        "丝绸之路？",
+        "那真有意思！",
+        "是呀，特别有意思！",
+        "爸爸妈妈，我能问你们一个问题吗？",
+        "当然可以，詹妮！",
+        "什么问题呀？",
+        "这学期我们学校要做一项中国研究。",
+        "班上有些同学想沿着中国的丝绸之路去旅行。",
+        "我可以跟他们一起去吗？",
+        "这次旅行由谁带队？",
+        "马丁老师！",
+        "这是学校发的通知。",
+        "可以，你去吧，詹妮。",
+        "这是个好机会，你能了解很多关于中国的有趣事情。",
+        "太好了！",
+        "谢谢爸爸妈妈！",
+        "我太激动了！",
+        "我要把这个好消息告诉李明。"
+      ]
+    },
+    {
+      "key": "U01_Lesson2",
+      "no": "Lesson 2",
+      "title": "Our trip plan",
+      "title_zh": "我们的旅行计划",
+      "kind": "通知 + 邮件 · 詹妮写给李明",
+      "en": [
+        "Dear parents,",
+        "Our school is doing a China study this term.",
+        "We are planning a trip to the Silk Road in China.",
+        "Ms Martin will lead the trip and travel with the students.",
+        "All students in Grade 7 can join.",
+        "For more information, please come to the meeting at 3:30 p.m. on Wednesday, March 2.",
+        "Regards, Mr Franklin.",
+        "Hi, Li Ming,",
+        "I'm so excited!",
+        "My classmates and I will go to China!",
+        "We will travel along the Silk Road.",
+        "We will start in Xi'an.",
+        "We will visit the Terra Cotta Warriors and have some Chinese food.",
+        "Then we will take a train to Lanzhou.",
+        "It is not far from Xi'an.",
+        "I want to walk along the Yellow River.",
+        "Our last stop along the Silk Road is Dunhuang.",
+        "Dunhuang is my dream city.",
+        "I'm looking forward to visiting the Mogao Caves.",
+        "I can't wait to see the beautiful ancient paintings there.",
+        "The Silk Road is very long, and we don't have enough time.",
+        "We can only see part of it.",
+        "But this trip will be very special.",
+        "We will learn about the history and culture of China along the way.",
+        "Our trip ends in Beijing.",
+        "I hope to see you there.",
+        "That is the plan for our trip.",
+        "Your friend, Jenny."
+      ],
+      "zh": [
+        "亲爱的家长们：",
+        "本学期我们学校要开展一项中国研究。",
+        "我们正计划一次前往中国丝绸之路的旅行。",
+        "马丁老师将带队，和同学们一起出行。",
+        "七年级全体同学都可以参加。",
+        "想了解更多，请参加 3 月 2 日星期三下午 3:30 的说明会。",
+        "此致，富兰克林老师。",
+        "嗨，李明：",
+        "我太激动了！",
+        "我和同学要去中国啦！",
+        "我们将沿着丝绸之路旅行。",
+        "从西安出发。",
+        "我们会参观兵马俑，尝尝中国菜。",
+        "然后坐火车去兰州。",
+        "兰州离西安不远。",
+        "我想沿着黄河走一走。",
+        "丝路最后一站是敦煌。",
+        "敦煌是我梦想中的城市。",
+        "我盼着去看莫高窟。",
+        "等不及要看那里美丽的古代壁画了。",
+        "丝绸之路很长，我们时间不够。",
+        "只能走其中一段。",
+        "但这次旅行会非常特别。",
+        "一路上我们会了解中国的历史和文化。",
+        "行程最后在北京结束。",
+        "希望能在那儿见到你。",
+        "这就是我们的旅行计划。",
+        "你的朋友，詹妮。"
+      ]
+    },
+    {
+      "key": "U01_Lesson3",
+      "no": "Lesson 3",
+      "title": "A visit to Xi'an",
+      "title_zh": "西安之行",
+      "kind": "独白 · 导游解说",
+      "en": [
+        "Hello everyone, welcome to Xi'an.",
+        "I'm so happy to meet you.",
+        "I will show you around this ancient city.",
+        "First, we will walk along the City Wall.",
+        "It is over 13 kilometres long and more than 600 years old.",
+        "You can ride a bicycle on the ancient wall.",
+        "Then we will go to the Drum Tower and the Bell Tower.",
+        "You can enjoy wonderful shows there.",
+        "This afternoon, we will go to the Shaanxi History Museum.",
+        "We will learn a lot about Chinese history.",
+        "Later, we will visit the Big Wild Goose Pagoda.",
+        "It is more than 1,300 years old.",
+        "Tomorrow, we will visit the famous Terracotta Warriors.",
+        "They are more than 2,000 years old!",
+        "We can also try some delicious Chinese food and enjoy the special dishes of Xi'an.",
+        "I hope you will have lots of fun!"
+      ],
+      "zh": [
+        "大家好，欢迎来到西安。",
+        "很高兴见到你们。",
+        "我带大家逛逛这座古城。",
+        "首先，我们沿城墙走一走。",
+        "城墙长 13 公里多，已有 600 多年历史。",
+        "你可以在古城墙上骑自行车。",
+        "然后我们去鼓楼和钟楼。",
+        "在那里能欣赏到精彩的演出。",
+        "今天下午去陕西历史博物馆。",
+        "我们会学到很多中国历史。",
+        "之后参观大雁塔。",
+        "它已有一千三百多年历史。",
+        "明天去看著名的兵马俑。",
+        "它们有两千多年历史了！",
+        "还能品尝美味中餐，尝尝西安特色菜。",
+        "祝大家玩得开心！"
+      ]
+    },
+    {
+      "key": "U01_Lesson4",
+      "no": "Lesson 4",
+      "title": "Other stops along the Silk Road",
+      "title_zh": "丝路其他站点",
+      "kind": "独白 · 景点介绍",
+      "en": [
+        "Welcome to Lanzhou!",
+        "Lanzhou is the capital city of Gansu.",
+        "It has a long history.",
+        "You can walk across the Zhongshan Bridge.",
+        "It was the first bridge over the Yellow River.",
+        "Beside the river, you can have a look at the sculpture of a mother with a baby — the Yellow River Mother Sculpture.",
+        "Welcome to Dunhuang!",
+        "Dunhuang is one of the main stops along the Silk Road.",
+        "Here, you cannot miss the Mogao Caves, the Art Museum of the East.",
+        "You can see ancient paintings and sculptures in the Mogao Caves.",
+        "They are amazing!",
+        "You can also ride camels on Mingsha Mountain.",
+        "It will be a lot of fun."
+      ],
+      "zh": [
+        "欢迎来到兰州！",
+        "兰州是甘肃的省会。",
+        "它历史悠久。",
+        "你可以走过中山桥。",
+        "它是黄河上第一座桥。",
+        "河边还能看看母亲抱孩子的雕塑——黄河母亲像。",
+        "欢迎来到敦煌！",
+        "敦煌是丝绸之路上的主要站点之一。",
+        "在这儿，千万别错过「东方艺术博物馆」莫高窟。",
+        "莫高窟里能看到古代壁画和彩塑。",
+        "它们令人惊叹！",
+        "还可以在鸣沙山骑骆驼。",
+        "一定会特别好玩。"
+      ]
+    },
+    {
+      "key": "U01_Lesson5",
+      "no": "Lesson 5",
+      "title": "A trip plan",
+      "title_zh": "北京旅行日记",
+      "kind": "日记 · 詹妮",
+      "en": [
+        "Dear Diary,",
+        "It is 9:00 p.m.",
+        "We are in Beijing now.",
+        "Tomorrow, we will go to the Great Wall.",
+        "It is about 6,000 kilometres long and over 2,000 years old.",
+        "There you can travel thousands of years back in time.",
+        "We are going to have Beijing roast duck for dinner.",
+        "It is a famous dish in the world.",
+        "Then, we will see the Beijing opera.",
+        "I am looking forward to the interesting traditional art and the colourful costumes!",
+        "The day after tomorrow, we are going to visit the Palace Museum.",
+        "It is one of China's largest museums.",
+        "I will learn more about Chinese culture.",
+        "Then we will fly home in the evening.",
+        "I can't believe our trip will be over soon.",
+        "Oh, my!",
+        "It's late.",
+        "I have to go to bed now.",
+        "I can't wait to visit the Great Wall tomorrow!"
+      ],
+      "zh": [
+        "亲爱的日记：",
+        "现在是晚上九点。",
+        "我们在北京了。",
+        "明天要去长城。",
+        "长城约六千公里长，有两千多年历史。",
+        "站在那儿，仿佛能穿越回几千年前。",
+        "晚餐我们要吃北京烤鸭。",
+        "它是世界闻名的名菜。",
+        "然后去看京剧。",
+        "我盼着看那有趣的传统艺术和五彩戏服！",
+        "后天去参观故宫博物院。",
+        "它是中国最大的博物馆之一。",
+        "我会学到更多中国文化。",
+        "之后晚上就飞回家了。",
+        "真不敢相信旅行这么快就要结束。",
+        "哎呀！",
+        "不早了。",
+        "我得去睡了。",
+        "等不及明天去爬长城啦！"
+      ]
+    },
+    {
+      "key": "U01_CX",
+      "no": "Understanding cultures",
+      "title": "Marco Polo and the Silk Road",
+      "title_zh": "马可·波罗与丝绸之路（单元拓展）",
+      "kind": "短文 · 文化理解",
+      "en": [
+        "Marco Polo was a man from Italy.",
+        "At the age of 17, he began to travel along the Silk Road with his father and uncle.",
+        "They moved goods between Europe and Asia.",
+        "They travelled by boat, horse, and camel.",
+        "In 1275, Marco Polo arrived in Beijing.",
+        "He met the emperor and worked for him for 17 years.",
+        "The Chinese discovered coal and invented paper.",
+        "Marco Polo brought some back to Italy.",
+        "He also brought back a lot of silk, tea, and other goods.",
+        "There is a famous book, The Travels of Marco Polo, about Marco Polo's trip to China."
+      ],
+      "zh": [
+        "马可·波罗是意大利人。",
+        "十七岁那年，他随父亲和叔叔沿丝绸之路出发。",
+        "他们在欧洲与亚洲之间贩运货物。",
+        "一路乘船、骑马、骑骆驼。",
+        "1275 年，马可·波罗抵达北京。",
+        "他见到皇帝，并为他效力了十七年。",
+        "中国人发现了煤，发明了纸。",
+        "马可·波罗把其中一些带回意大利。",
+        "他还带回大量丝绸、茶叶和其他货品。",
+        "有一本名著《马可·波罗游记》，讲的就是他来中国的旅程。"
+      ]
+    }
+  ],
+  "source": "七下 U1 云端全链路试跑"
+}

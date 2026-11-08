@@ -1,0 +1,63 @@
+name: 7b-unit01-e2e
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+
+      - name: 安装渲染依赖（ffmpeg 带 libass / Pillow / edge-tts）
+        run: |
+          set -e
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          python3 -m pip install --quiet Pillow edge-tts==7.3.1 imageio-ffmpeg
+          echo "ffmpeg: $(ffmpeg -version | head -1)"
+          echo "libass: $(ffmpeg -hide_banner -filters 2>/dev/null | grep -cE ' (ass|subtitles) ')"
+          # 复用仓库已随包的中文字体，避免 apt 字体名差异
+          mkdir -p tasks/7b/unit01/fonts
+          cp -f tasks/8b/video/fonts/wqy-microhei.ttc tasks/7b/unit01/fonts/
+          cp -f tasks/8b/video/fonts/DejaVuSans.ttf tasks/7b/unit01/fonts/
+          cp -f tasks/8b/video/fonts/DejaVuSans-Bold.ttf tasks/7b/unit01/fonts/
+          ls -lh tasks/7b/unit01/fonts/
+
+      - name: 阶段④ 微软 TTS 合成（6 课 / 108 句，Actions 直连）
+        working-directory: tasks/7b/unit01
+        run: |
+          set -e
+          python3 -u worker.py
+          echo "== 音频产物 =="
+          ls -lh output/
+
+      - name: 把音频落到白板路径
+        run: |
+          set -e
+          mkdir -p results/7b/unit01/audio
+          cp -f tasks/7b/unit01/output/*.mp3 results/7b/unit01/audio/
+          cp -f tasks/7b/unit01/output/*.timeline.json results/7b/unit01/audio/
+          ls -lh results/7b/unit01/audio/
+
+      - name: 阶段⑤⑥ 渲染 + 双封面（6 课）
+        run: |
+          set -e
+          python3 -u tasks/7b/unit01/渲染_unit01.py
+
+      - name: 自检
+        run: |
+          set -e
+          python3 -u tasks/7b/unit01/自检.py
+
+      - name: 产物写回仓库（白板 results/7b/unit01）
+        run: |
+          set -e
+          git config user.name "ci-7b"
+          git config user.email "ci-7b@local"
+          git add -f results/7b/unit01
+          git commit -m "ci(7b): unit01 云端端到端出片 6 课（TTS+渲染+双封面）" || echo "无变化"
+          git push
+          echo "== 已入库 =="
+          find results/7b/unit01 -type f | sort
