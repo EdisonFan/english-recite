@@ -1,0 +1,124 @@
+{
+  "key": "U01_Lesson5",
+  "no": "Lesson 5",
+  "title": "A trip plan",
+  "title_zh": "北京旅行日记",
+  "kind": "日记 · 詹妮",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 2.814,
+      "role": "JENNY",
+      "text": "Dear Diary,"
+    },
+    {
+      "start": 2.814,
+      "end": 5.964,
+      "role": "JENNY",
+      "text": "It is 9:00 p.m."
+    },
+    {
+      "start": 5.964,
+      "end": 9.162,
+      "role": "JENNY",
+      "text": "We are in Beijing now."
+    },
+    {
+      "start": 9.162,
+      "end": 13.272,
+      "role": "JENNY",
+      "text": "Tomorrow, we will go to the Great Wall."
+    },
+    {
+      "start": 13.272,
+      "end": 19.35,
+      "role": "JENNY",
+      "text": "It is about 6,000 kilometres long and over 2,000 years old."
+    },
+    {
+      "start": 19.35,
+      "end": 24.084000000000003,
+      "role": "JENNY",
+      "text": "There you can travel thousands of years back in time."
+    },
+    {
+      "start": 24.084000000000003,
+      "end": 28.554000000000002,
+      "role": "JENNY",
+      "text": "We are going to have Beijing roast duck for dinner."
+    },
+    {
+      "start": 28.554000000000002,
+      "end": 32.232,
+      "role": "JENNY",
+      "text": "It is a famous dish in the world."
+    },
+    {
+      "start": 32.232,
+      "end": 36.269999999999996,
+      "role": "JENNY",
+      "text": "Then, we will see the Beijing opera."
+    },
+    {
+      "start": 36.269999999999996,
+      "end": 42.708,
+      "role": "JENNY",
+      "text": "I am looking forward to the interesting traditional art and the colourful costumes!"
+    },
+    {
+      "start": 42.708,
+      "end": 48.257999999999996,
+      "role": "JENNY",
+      "text": "The day after tomorrow, we are going to visit the Palace Museum."
+    },
+    {
+      "start": 48.257999999999996,
+      "end": 52.51199999999999,
+      "role": "JENNY",
+      "text": "It is one of China's largest museums."
+    },
+    {
+      "start": 52.51199999999999,
+      "end": 56.57399999999999,
+      "role": "JENNY",
+      "text": "I will learn more about Chinese culture."
+    },
+    {
+      "start": 56.57399999999999,
+      "end": 60.29999999999999,
+      "role": "JENNY",
+      "text": "Then we will fly home in the evening."
+    },
+    {
+      "start": 60.29999999999999,
+      "end": 64.458,
+      "role": "JENNY",
+      "text": "I can't believe our trip will be over soon."
+    },
+    {
+      "start": 64.45799999999998,
+      "end": 67.27199999999999,
+      "role": "JENNY",
+      "text": "Oh, my!"
+    },
+    {
+      "start": 67.27199999999999,
+      "end": 69.89399999999999,
+      "role": "JENNY",
+      "text": "It's late."
+    },
+    {
+      "start": 69.89399999999999,
+      "end": 73.18799999999999,
+      "role": "JENNY",
+      "text": "I have to go to bed now."
+    },
+    {
+      "start": 73.18799999999999,
+      "end": 77.49,
+      "role": "JENNY",
+      "text": "I can't wait to visit the Great Wall tomorrow!"
+    }
+  ],
+  "total": 77.48999999999998
+}

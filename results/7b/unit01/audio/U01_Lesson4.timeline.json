@@ -1,0 +1,88 @@
+{
+  "key": "U01_Lesson4",
+  "no": "Lesson 4",
+  "title": "Other stops along the Silk Road",
+  "title_zh": "丝路其他站点",
+  "kind": "独白 · 景点介绍",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 3.222,
+      "role": "GUIDE",
+      "text": "Welcome to Lanzhou!"
+    },
+    {
+      "start": 3.222,
+      "end": 7.763999999999999,
+      "role": "GUIDE",
+      "text": "Lanzhou is the capital city of Gansu."
+    },
+    {
+      "start": 7.763999999999999,
+      "end": 11.058,
+      "role": "GUIDE",
+      "text": "It has a long history."
+    },
+    {
+      "start": 11.058,
+      "end": 15.336,
+      "role": "GUIDE",
+      "text": "You can walk across the Zhongshan Bridge."
+    },
+    {
+      "start": 15.336,
+      "end": 19.71,
+      "role": "GUIDE",
+      "text": "It was the first bridge over the Yellow River."
+    },
+    {
+      "start": 19.71,
+      "end": 27.924,
+      "role": "GUIDE",
+      "text": "Beside the river, you can have a look at the sculpture of a mother with a baby — the Yellow River Mother Sculpture."
+    },
+    {
+      "start": 27.924,
+      "end": 31.098,
+      "role": "GUIDE",
+      "text": "Welcome to Dunhuang!"
+    },
+    {
+      "start": 31.098,
+      "end": 36.312,
+      "role": "GUIDE",
+      "text": "Dunhuang is one of the main stops along the Silk Road."
+    },
+    {
+      "start": 36.312,
+      "end": 42.605999999999995,
+      "role": "GUIDE",
+      "text": "Here, you cannot miss the Mogao Caves, the Art Museum of the East."
+    },
+    {
+      "start": 42.605999999999995,
+      "end": 48.34799999999999,
+      "role": "GUIDE",
+      "text": "You can see ancient paintings and sculptures in the Mogao Caves."
+    },
+    {
+      "start": 48.34799999999999,
+      "end": 51.37799999999999,
+      "role": "GUIDE",
+      "text": "They are amazing!"
+    },
+    {
+      "start": 51.37799999999999,
+      "end": 56.087999999999994,
+      "role": "GUIDE",
+      "text": "You can also ride camels on Mingsha Mountain."
+    },
+    {
+      "start": 56.087999999999994,
+      "end": 59.42999999999999,
+      "role": "GUIDE",
+      "text": "It will be a lot of fun."
+    }
+  ],
+  "total": 59.42999999999999
+}

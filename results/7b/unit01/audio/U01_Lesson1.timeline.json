@@ -1,0 +1,142 @@
+{
+  "key": "U01_Lesson1",
+  "no": "Lesson 1",
+  "title": "A trip to China",
+  "title_zh": "中国之旅",
+  "kind": "对话 · 詹妮与父母",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 2.886,
+      "role": "JENNY",
+      "text": "Hi, Mum!"
+    },
+    {
+      "start": 2.886,
+      "end": 5.82,
+      "role": "JENNY",
+      "text": "Hi, Dad!"
+    },
+    {
+      "start": 5.82,
+      "end": 8.466000000000001,
+      "role": "JENNY",
+      "text": "Guess what!"
+    },
+    {
+      "start": 8.466000000000001,
+      "end": 13.176000000000002,
+      "role": "JENNY",
+      "text": "We're learning about the Silk Road in school this month."
+    },
+    {
+      "start": 13.176000000000002,
+      "end": 15.798000000000002,
+      "role": "MRS SMITH",
+      "text": "The Silk Road?"
+    },
+    {
+      "start": 15.798000000000002,
+      "end": 18.636000000000003,
+      "role": "MR SMITH",
+      "text": "That's interesting!"
+    },
+    {
+      "start": 18.636000000000003,
+      "end": 21.762000000000004,
+      "role": "JENNY",
+      "text": "Yes, it is!"
+    },
+    {
+      "start": 21.762000000000004,
+      "end": 26.064000000000004,
+      "role": "JENNY",
+      "text": "Mum and Dad, may I ask you a question?"
+    },
+    {
+      "start": 26.064000000000004,
+      "end": 28.686000000000003,
+      "role": "MRS SMITH",
+      "text": "Sure, Jenny!"
+    },
+    {
+      "start": 28.686000000000003,
+      "end": 31.308000000000003,
+      "role": "MRS SMITH",
+      "text": "What is it?"
+    },
+    {
+      "start": 31.308000000000003,
+      "end": 35.826,
+      "role": "JENNY",
+      "text": "My school is doing a China study this term."
+    },
+    {
+      "start": 35.826,
+      "end": 41.784,
+      "role": "JENNY",
+      "text": "Some students from my class want to travel along the Silk Road in China."
+    },
+    {
+      "start": 41.784,
+      "end": 44.646,
+      "role": "JENNY",
+      "text": "May I go with them?"
+    },
+    {
+      "start": 44.646,
+      "end": 47.676,
+      "role": "MR SMITH",
+      "text": "Who will lead the trip?"
+    },
+    {
+      "start": 47.676,
+      "end": 50.322,
+      "role": "JENNY",
+      "text": "Ms Martin!"
+    },
+    {
+      "start": 50.322,
+      "end": 53.88,
+      "role": "JENNY",
+      "text": "Here is the note from my school."
+    },
+    {
+      "start": 53.88,
+      "end": 56.502,
+      "role": "MRS SMITH",
+      "text": "Yes, you may go, Jenny."
+    },
+    {
+      "start": 56.502,
+      "end": 61.620000000000005,
+      "role": "MRS SMITH",
+      "text": "This is a good chance for you to learn interesting things about China."
+    },
+    {
+      "start": 61.620000000000005,
+      "end": 64.242,
+      "role": "JENNY",
+      "text": "Great!"
+    },
+    {
+      "start": 64.242,
+      "end": 67.70400000000001,
+      "role": "JENNY",
+      "text": "Thank you, Mum and Dad!"
+    },
+    {
+      "start": 67.70400000000001,
+      "end": 70.686,
+      "role": "JENNY",
+      "text": "I'm so excited!"
+    },
+    {
+      "start": 70.686,
+      "end": 74.388,
+      "role": "JENNY",
+      "text": "I will tell Li Ming the good news."
+    }
+  ],
+  "total": 74.388
+}
