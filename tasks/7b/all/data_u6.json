@@ -1,0 +1,393 @@
+{
+ "lessons": [
+  {
+   "key": "U06_Lesson1",
+   "no": "Lesson 1",
+   "title": "Let's DIY!",
+   "title_zh": "我们动手做吧！",
+   "kind": "手工课对话 · 师生四人分声",
+   "lines": [
+    {
+     "text": "It's time for our shop class now. I brought a lot of wood. Let's DIY!",
+     "role": "MR GREEN",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "What would you like to do with the wood?",
+     "role": "MR GREEN",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Hmm... I'd like to make a bird house.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Why do you want to do that?",
+     "role": "MR GREEN",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "I want to put it in a tree. It will be a home for wild birds.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "That's great! What about you, Peter?",
+     "role": "MR GREEN",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "I want to make a small table. It will be a gift for my grandparents.",
+     "role": "PETER",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Good idea. And you, Tom?",
+     "role": "MR GREEN",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "I want to make a penguin. I will give it to my little sister.",
+     "role": "TOM",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Good. How do you plan to make it?",
+     "role": "MR GREEN",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "I will draw a penguin on the wood. Then, I will cut out the shape.",
+     "role": "TOM",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "I'm looking forward to seeing your great ideas come to life. Let's get started!",
+     "role": "MR GREEN",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "DIY is short for do-it-yourself. It is quite popular throughout the world.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U06_Lesson2",
+   "no": "Lesson 2",
+   "title": "Paper cutting",
+   "title_zh": "剪纸",
+   "kind": "说明文 · 单人朗读",
+   "lines": [
+    {
+     "text": "Paper cutting is a traditional art form in China. I love it!",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "When I was a child, I watched my grandma turn paper into flowers, trees, humans, animals and almost anything else.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "She has magic hands. Her works are lively and beautiful.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Later Grandma gave me a pair of scissors and taught me to make different paper-cuts.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "We make paper-cuts with red paper to welcome the Chinese New Year.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "We put them on the walls and windows.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "We hope they bring us good luck and happiness in the coming year.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Paper cutting is creative. Do you want to do a paper-cut by yourself?",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "You can use your imagination in your paper-cuts. Try it now!",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U06_Lesson3",
+   "no": "Lesson 3",
+   "title": "What is in the box?",
+   "title_zh": "盒子里是什么？",
+   "kind": "对话 · 王梅与李琳（两女生分声）",
+   "lines": [
+    {
+     "text": "What's in the box?",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Can you guess?",
+     "role": "LI LIN",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "No idea. Come on! What is it?",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Let's open the box together.",
+     "role": "LI LIN",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Wow! It's a cute monkey and some costumes!",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "I made the monkey out of clay. I painted it myself.",
+     "role": "LI LIN",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "That's wonderful. Did you make the costumes by yourself?",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Yes, I used some old cloth. It's easy.",
+     "role": "LI LIN",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "That's great. Can I put the costumes on the monkey?",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Go ahead.",
+     "role": "LI LIN",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Done! Let's see... It's the Monkey King!",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "The Dragon Boat Festival is coming. Let's make some small dragon boats by ourselves.",
+     "role": "LI LIN",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "We can give them to our friends.",
+     "role": "LI LIN",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Good idea! DIY is fun and creative.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U06_Lesson4",
+   "no": "Lesson 4",
+   "title": "Chinese kites",
+   "title_zh": "中国风筝",
+   "kind": "说明文 · 单人朗读",
+   "lines": [
+    {
+     "text": "Kites are a traditional form of art in China. They have a history of about 2,300 years.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Traditional kite patterns can mean many things, including good luck, long life, and happiness.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "People fly kites to express their wishes for a better life.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Last week, there was a kite festival at our school.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "We were happy to be able to make kites ourselves. My group made a special one.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "First, we got different materials: special paper, a string, bamboo sticks, scissors, and glue.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Next, we cut the paper into a shape.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Then, we connected the string to the main part of the kite.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Finally, we drew beautiful patterns on our kite.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "On the day of the festival, we had so much fun. There were many beautiful kites in the sky.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "They came in many different shapes.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Some kites looked like birds, some looked like butterflies, and some looked like fish.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Guess what our kite was. It was a dragon! We won a special award at the festival.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U06_Lesson5",
+   "no": "Lesson 5",
+   "title": "How to make a poster",
+   "title_zh": "怎样做海报",
+   "kind": "步骤说明 · 单人朗读",
+   "lines": [
+    {
+     "text": "Do you know how to make a poster? Let's try!",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Step 1: Choose a subject. You can discuss with your partner.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Step 2: Search the internet for information on the subject.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Step 3: Choose an eye-catching title.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Step 4: Take notes on important points. Make those points clear and short.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Step 5: Prepare materials. Pencils, markers, scissors, paper, and rulers should be on your list.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Step 6: Add pictures and words. Draw or cut out some pretty pictures. Write information under the title.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "All in all, your poster should have a subject, an eye-catching title, useful information, nice pictures, and a slogan.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "The key to a good poster is to organise the information well.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U06_CX",
+   "no": "Understanding cultures",
+   "title": "Lu Ban — the legendary master carpenter",
+   "title_zh": "鲁班——传奇木匠大师",
+   "kind": "人物故事 · 单人朗读",
+   "lines": [
+    {
+     "text": "Lu Ban, or Gongshu Ban, was born in the State of Lu.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "When he was young, Lu Ban worked with his family. He was a quick learner.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "He was also creative. He had great interest in inventing new tools.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "One day, Lu Ban cut his finger on a leaf. He saw that the leaf had teeth on its edges.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "He realised that a toothed edge could make cutting easier.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "In the following days, Lu Ban invented the first saw in history.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Lu Ban invented many other things, such as grappling hooks and rams for fighting on boats and the cloud ladder for attacking walled towns.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "He also helped build many bridges and palaces in the State of Lu and other states.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "He made a big difference in China.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  }
+ ]
+}

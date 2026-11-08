@@ -1,0 +1,428 @@
+{
+ "lessons": [
+  {
+   "key": "U07_Lesson1",
+   "no": "Lesson 1",
+   "title": "You are what you eat!",
+   "title_zh": "人如其食！",
+   "kind": "对话 · 詹妮与丹尼（男女分声）",
+   "lines": [
+    {
+     "text": "What would you like to have for lunch, Danny?",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Today I would like a salad with many different vegetables.",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "That's surprising! You don't like vegetables, right?",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Well, vegetables are healthy. They are good for us.",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "That's true.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "To tell you the truth, I decided to change my eating habits last night.",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Really, Danny?",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Yes. Last night, I ate five donuts as usual.",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "My uncle said to me, \"You shouldn't eat so many donuts at a time.",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "It's not good for your health. You should also eat some vegetables.\"",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Your uncle is right.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "He also told me, \"You are what you eat!\" Later that night, I had a dream.",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "In the dream I became a big donut and everyone tried to eat me. It was awful!",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Oh no! Poor Danny!",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Yeah! Then I woke up and decided to have a balanced diet.",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "It's a good change, Danny! We all need a balanced diet.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    }
+   ]
+  },
+  {
+   "key": "U07_Lesson2",
+   "no": "Lesson 2",
+   "title": "Exercising more",
+   "title_zh": "多运动",
+   "kind": "短文与小诗 · 单人朗读",
+   "lines": [
+    {
+     "text": "Ben and Tim are good friends. They used to exercise a lot together.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "They ran after school. They played sports outdoors.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "But now Tim watches too many videos on his phone and plays lots of computer games.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "And he is putting on weight. Ben worries about Tim. He sends his friend a poem:",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Don't be a couch potato all day.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "And I think there is another way!",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Play a game and have fun.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Ride a bike and stay in the sun!",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Tim arrives home from school. There is a letter at his front door. It's Ben's poem!",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "He reads the poem and smiles. He decides to make a change.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Tim exercises more. He plays sports almost every day.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "He often goes for a walk and plays badminton or tennis with Ben.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "He is becoming healthy again. Ben is happy for him.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U07_Lesson3",
+   "no": "Lesson 3",
+   "title": "Good sleep for good health",
+   "title_zh": "好睡眠，好身体",
+   "kind": "说明文 · 单人朗读",
+   "lines": [
+    {
+     "text": "Getting enough sleep is important for your health.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Sleep gives you time to rest and helps you feel refreshed in the morning.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "When you don't sleep well, you may feel sleepy all day.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "You can't think or work well. Sometimes, you may have trouble getting along with others.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "What can you do to sleep well?",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Don't stay up late. Go to bed at the same time every night.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Don't spend too much time on your phone before going to bed. Your brain needs to calm down.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "The light from the screen can keep you awake.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Put your phone away 30 minutes or more before bedtime.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Keep your room dark and quiet.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "This will help you sleep well all night.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Remember the saying: early to bed and early to rise makes us healthy, wealthy, and wise.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U07_Lesson4",
+   "no": "Lesson 4",
+   "title": "Tim's healthy lifestyle",
+   "title_zh": "蒂姆的健康生活方式",
+   "kind": "日记 · Tim 男声朗读",
+   "lines": [
+    {
+     "text": "Dear Diary,",
+     "role": "TIM",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Good exercise, enough sleep, and a balanced diet can help us build a strong body.",
+     "role": "TIM",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "A healthy body helps me live a better life.",
+     "role": "TIM",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Thanks to Ben's efforts, he and I exercise every day after school.",
+     "role": "TIM",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Sometimes we go for a walk; sometimes we play badminton or tennis.",
+     "role": "TIM",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Physical activity helps me feel better and happier.",
+     "role": "TIM",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I cut down on my video and game time. I'm getting nine hours of sleep a night.",
+     "role": "TIM",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Having enough sleep is very important. It helps me do well in school.",
+     "role": "TIM",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I am developing healthier eating habits.",
+     "role": "TIM",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Healthy foods include vegetables, fruits, milk, eggs, meat, and fish.",
+     "role": "TIM",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Of course, I drink plenty of water every single day. I love pizza but I eat it less often.",
+     "role": "TIM",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "A healthy lifestyle is about healthy choices. Drink water instead of soft drinks.",
+     "role": "TIM",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Eat fruit instead of sweets. Simple choices can make a huge difference!",
+     "role": "TIM",
+     "voice": "en-US-GuyNeural"
+    }
+   ]
+  },
+  {
+   "key": "U07_Lesson5",
+   "no": "Lesson 5",
+   "title": "A lifestyle survey",
+   "title_zh": "生活方式调查",
+   "kind": "调查播报 · 单人朗读",
+   "lines": [
+    {
+     "text": "Hello. This is the Health Channel.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Today we are going to present you a health survey from the UK.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Do you keep a healthy and balanced diet? In the UK, 40% of the interviewees say yes.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "However, 3% of the interviewees never have healthy food. Most of them are overweight.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "How often do you play sports or exercise? 13% of the interviewees do sports or exercise every day.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "They are happy and energetic. 2% of the interviewees exercise once a month.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "How are your sleeping habits? 1 in 10 British people only get 2 to 4 hours of sleep per night.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Only 33% get 7 to 8 hours of sleep per night.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Health is a matter of great importance to us. Do you have a healthy lifestyle?",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U07_CX",
+   "no": "Understanding cultures",
+   "title": "Tai Chi",
+   "title_zh": "太极",
+   "kind": "对话 · 丹尼与刘燕（男女分声）",
+   "lines": [
+    {
+     "text": "Hey! Liu Yan, you have perfect balance! I want to have good balance too.",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Please tell me how.",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Well, I practice Tai Chi. It helps me become patient, focused, and relaxed.",
+     "role": "LIU YAN",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Cool! That's just what I need! What is Tai Chi then?",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Tai Chi is an ancient Chinese martial art.",
+     "role": "LIU YAN",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "It includes a series of slow and gentle movements. It is good for health.",
+     "role": "LIU YAN",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Can you teach me to practice Tai Chi?",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Sure! Let's warm up first. Now take a slow, deep breath like me.",
+     "role": "LIU YAN",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "You must learn to control your energy. Don't shake your body.",
+     "role": "LIU YAN",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Okay... I'm getting the hang of it.",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "I think I can become a Tai Chi master one day!",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    }
+   ]
+  }
+ ]
+}

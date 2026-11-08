@@ -1,0 +1,408 @@
+{
+ "lessons": [
+  {
+   "key": "U08_Lesson1",
+   "no": "Lesson 1",
+   "title": "Why are plants important?",
+   "title_zh": "植物为什么重要？",
+   "kind": "对话 · 李明与王梅（男女分声）",
+   "lines": [
+    {
+     "text": "I love the forest. There are so many trees here. The air is fresh.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Trees and other plants are important for us.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Yes, you are right. Plants clean the air.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "They give us food like fruits and vegetables.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Some medicine and clothing are also made from plants.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "The forest is important for animals, too.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Many animals live in the forest and eat leaves and fruits from the trees.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Plants also play a part in the water cycle.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "And they cover the soil. That way, the wind and water don't carry the soil away.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Plants make the world look beautiful.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Indeed, we can't live without plants!",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U08_Lesson2",
+   "no": "Lesson 2",
+   "title": "Gardening with Mary",
+   "title_zh": "与玛丽一起园艺",
+   "kind": "节目介绍 · 单人朗读",
+   "lines": [
+    {
+     "text": "Do you like gardening? Don't miss out on Gardening with Mary on Saturday afternoons.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Mary Green will show you the best ways to grow all kinds of plants.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "She has lots of good advice for every gardener!",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "What kinds of flowers will grow best in your garden?",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "When is the best time to plant vegetables? How much water do new trees need?",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Mary knows. She has all the answers!",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Gardening is a very enjoyable hobby, says Mary Green.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "First, you have fun working in your garden. I just love to dig in the soil!",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Then, you can enjoy nice flowers and fresh fruits and vegetables from your own garden.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Mary Green wrote many popular books about gardening. Now she has a TV show!",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Watch Mary at work in her own garden. She will plant an apple tree.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "She will show you the best place to grow potatoes.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "She will tell you about her favourite flowers: roses.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Log onto our website and post your questions there.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "During the show, she will read the posts and answer your questions.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U08_Lesson3",
+   "no": "Lesson 3",
+   "title": "The elephants' journey home",
+   "title_zh": "大象回家之旅",
+   "kind": "网页新闻 · 单人朗读",
+   "lines": [
+    {
+     "text": "Good news! The Asian elephants are finally back home!",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "In 2021, 17 elephants left home and headed north.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "They travelled about 500 kilometres and visited many places in Yunnan, China.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "They walked through forests, rivers, mountains, and even streets in the cities.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "They ate in the fields and slept in the wild.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "During their journey, Chinese police officers protected them all along the way.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Asian elephants are endangered.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Zhang Li, a professor from Beijing Normal University, said,",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Human engineering developments made the lives of elephants difficult.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "However, China works hard to protect elephants.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "It provides first-class protection to elephants as well as giant pandas.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "China's Yunnan Province is home to Asian elephants.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U08_Lesson4",
+   "no": "Lesson 4",
+   "title": "It's time to protect them!",
+   "title_zh": "该保护它们了！",
+   "kind": "说明文 · 单人朗读",
+   "lines": [
+    {
+     "text": "Endangered animals are those that are at risk of dying out.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "They must be protected to keep our environment balanced.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Loss of wildlife can happen naturally.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Dinosaurs, for example, died out about 65 million years ago.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Loss of wildlife can happen because of human activity.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Expanding housing, industry, and farming harms wildlife.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "A study from 2016 shows that nearly 72% of the endangered animals are at risk because of hunting and fishing.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Nearly 62% are endangered by farming, 35% by city development, and 27% by diseases.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "For example, long-nosed monkeys live in Southeast Asia. They are famous for their large noses.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "But now, they become endangered because of habitat loss, pollution, and hunting.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U08_Lesson5",
+   "no": "Lesson 5",
+   "title": "A national park",
+   "title_zh": "一座国家公园",
+   "kind": "新闻 · 单人朗读",
+   "lines": [
+    {
+     "text": "In the national park of the Qilian Mountains in China, people discovered over 70 kinds of wildlife.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "The park is on the list of the country's key protection projects.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "The Qilian Mountain National Park is in Gansu Province in northwest China.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "The local government began setting up the park to protect wildlife in 2017.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "But the protection of the wildlife and food chain started in early 2011.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "The food chain for wild animals here is becoming complete, says Ma Duifang.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Ma is head of the Animal Management Division at the national park.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "He believes that protecting the food chain is important.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "It can increase the number of wild animals.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U08_CX",
+   "no": "Understanding cultures",
+   "title": "Time on the earth",
+   "title_zh": "地球上的时间",
+   "kind": "科普短文 · 单人朗读",
+   "lines": [
+    {
+     "text": "Our planet is about 4.6 billion years old.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "According to the latest research, humans appeared only 2.5 million years ago.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "If we shorten this into one day, humans appeared in the last two minutes.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "How did that happen?",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Midnight on the earth started with a burst of volcanoes.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Around 3 to 4 a.m., life appeared at the bottom of the oceans.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "At 6 p.m., water and sunlight began to provide energy for life.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "All kinds of plants started to grow.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "At 9 p.m., the earth gave birth to different creatures.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "At 11:30 p.m., dinosaurs appeared.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "They were one of the largest creatures in the history of the earth.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "The last 20 minutes of the day was the \"busiest\" time:",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "after the age of dinosaurs, it was the age of all kinds of animals, including humans.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  }
+ ]
+}

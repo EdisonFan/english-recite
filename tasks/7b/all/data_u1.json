@@ -1,0 +1,598 @@
+{
+ "lessons": [
+  {
+   "key": "U01_Lesson1",
+   "no": "Lesson 1",
+   "title": "A trip to China",
+   "title_zh": "中国之旅",
+   "kind": "对话 · 詹妮与父母",
+   "lines": [
+    {
+     "text": "Hi, Mum!",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Hi, Dad!",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Guess what!",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "We're learning about the Silk Road in school this month.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "The Silk Road?",
+     "role": "MRS SMITH",
+     "voice": "en-US-EmmaMultilingualNeural"
+    },
+    {
+     "text": "That's interesting!",
+     "role": "MR SMITH",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Yes, it is!",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Mum and Dad, may I ask you a question?",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Sure, Jenny!",
+     "role": "MRS SMITH",
+     "voice": "en-US-EmmaMultilingualNeural"
+    },
+    {
+     "text": "What is it?",
+     "role": "MRS SMITH",
+     "voice": "en-US-EmmaMultilingualNeural"
+    },
+    {
+     "text": "My school is doing a China study this term.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Some students from my class want to travel along the Silk Road in China.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "May I go with them?",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Who will lead the trip?",
+     "role": "MR SMITH",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Ms Martin!",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Here is the note from my school.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Yes, you may go, Jenny.",
+     "role": "MRS SMITH",
+     "voice": "en-US-EmmaMultilingualNeural"
+    },
+    {
+     "text": "This is a good chance for you to learn interesting things about China.",
+     "role": "MRS SMITH",
+     "voice": "en-US-EmmaMultilingualNeural"
+    },
+    {
+     "text": "Great!",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Thank you, Mum and Dad!",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "I'm so excited!",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "I will tell Li Ming the good news.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    }
+   ]
+  },
+  {
+   "key": "U01_Lesson2",
+   "no": "Lesson 2",
+   "title": "Our trip plan",
+   "title_zh": "我们的旅行计划",
+   "kind": "通知 + 邮件 · 詹妮写给李明",
+   "lines": [
+    {
+     "text": "Dear parents,",
+     "role": "MR FRANKLIN",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Our school is doing a China study this term.",
+     "role": "MR FRANKLIN",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "We are planning a trip to the Silk Road in China.",
+     "role": "MR FRANKLIN",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Ms Martin will lead the trip and travel with the students.",
+     "role": "MR FRANKLIN",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "All students in Grade 7 can join.",
+     "role": "MR FRANKLIN",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "For more information, please come to the meeting at 3:30 p.m. on Wednesday, March 2.",
+     "role": "MR FRANKLIN",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Regards, Mr Franklin.",
+     "role": "MR FRANKLIN",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Hi, Li Ming,",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "I'm so excited!",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "My classmates and I will go to China!",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "We will travel along the Silk Road.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "We will start in Xi'an.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "We will visit the Terra Cotta Warriors and have some Chinese food.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Then we will take a train to Lanzhou.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "It is not far from Xi'an.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "I want to walk along the Yellow River.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Our last stop along the Silk Road is Dunhuang.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Dunhuang is my dream city.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "I'm looking forward to visiting the Mogao Caves.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "I can't wait to see the beautiful ancient paintings there.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "The Silk Road is very long, and we don't have enough time.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "We can only see part of it.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "But this trip will be very special.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "We will learn about the history and culture of China along the way.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Our trip ends in Beijing.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "I hope to see you there.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "That is the plan for our trip.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Your friend, Jenny.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    }
+   ]
+  },
+  {
+   "key": "U01_Lesson3",
+   "no": "Lesson 3",
+   "title": "A visit to Xi'an",
+   "title_zh": "西安之行",
+   "kind": "独白 · 导游解说",
+   "lines": [
+    {
+     "text": "Hello everyone, welcome to Xi'an.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "I'm so happy to meet you.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "I will show you around this ancient city.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "First, we will walk along the City Wall.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "It is over 13 kilometres long and more than 600 years old.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "You can ride a bicycle on the ancient wall.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Then we will go to the Drum Tower and the Bell Tower.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "You can enjoy wonderful shows there.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "This afternoon, we will go to the Shaanxi History Museum.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "We will learn a lot about Chinese history.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Later, we will visit the Big Wild Goose Pagoda.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "It is more than 1,300 years old.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Tomorrow, we will visit the famous Terracotta Warriors.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "They are more than 2,000 years old!",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "We can also try some delicious Chinese food and enjoy the special dishes of Xi'an.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "I hope you will have lots of fun!",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U01_Lesson4",
+   "no": "Lesson 4",
+   "title": "Other stops along the Silk Road",
+   "title_zh": "丝路其他站点",
+   "kind": "独白 · 景点介绍",
+   "lines": [
+    {
+     "text": "Welcome to Lanzhou!",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Lanzhou is the capital city of Gansu.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "It has a long history.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "You can walk across the Zhongshan Bridge.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "It was the first bridge over the Yellow River.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Beside the river, you can have a look at the sculpture of a mother with a baby — the Yellow River Mother Sculpture.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Welcome to Dunhuang!",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Dunhuang is one of the main stops along the Silk Road.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Here, you cannot miss the Mogao Caves, the Art Museum of the East.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "You can see ancient paintings and sculptures in the Mogao Caves.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "They are amazing!",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "You can also ride camels on Mingsha Mountain.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "It will be a lot of fun.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U01_Lesson5",
+   "no": "Lesson 5",
+   "title": "A trip plan",
+   "title_zh": "北京旅行日记",
+   "kind": "日记 · 詹妮",
+   "lines": [
+    {
+     "text": "Dear Diary,",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "It is 9:00 p.m.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "We are in Beijing now.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Tomorrow, we will go to the Great Wall.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "It is about 6,000 kilometres long and over 2,000 years old.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "There you can travel thousands of years back in time.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "We are going to have Beijing roast duck for dinner.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "It is a famous dish in the world.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Then, we will see the Beijing opera.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "I am looking forward to the interesting traditional art and the colourful costumes!",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "The day after tomorrow, we are going to visit the Palace Museum.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "It is one of China's largest museums.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "I will learn more about Chinese culture.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Then we will fly home in the evening.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "I can't believe our trip will be over soon.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Oh, my!",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "It's late.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "I have to go to bed now.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "I can't wait to visit the Great Wall tomorrow!",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    }
+   ]
+  },
+  {
+   "key": "U01_CX",
+   "no": "Understanding cultures",
+   "title": "Marco Polo and the Silk Road",
+   "title_zh": "马可·波罗与丝绸之路（单元拓展）",
+   "kind": "短文 · 文化理解",
+   "lines": [
+    {
+     "text": "Marco Polo was a man from Italy.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "At the age of 17, he began to travel along the Silk Road with his father and uncle.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "They moved goods between Europe and Asia.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "They travelled by boat, horse, and camel.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "In 1275, Marco Polo arrived in Beijing.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "He met the emperor and worked for him for 17 years.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "The Chinese discovered coal and invented paper.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Marco Polo brought some back to Italy.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "He also brought back a lot of silk, tea, and other goods.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "There is a famous book, The Travels of Marco Polo, about Marco Polo's trip to China.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  }
+ ]
+}

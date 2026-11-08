@@ -1,0 +1,353 @@
+{
+ "lessons": [
+  {
+   "key": "U04_Lesson1",
+   "no": "Lesson 1",
+   "title": "What is a friend?",
+   "title_zh": "什么是朋友？",
+   "kind": "课堂对话 · 师生男女分声",
+   "lines": [
+    {
+     "text": "Ms Liu picks up a piece of chalk and writes a word on the blackboard.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Hello, class! Today, we are going to talk about friends.",
+     "role": "MS LIU",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "What are \"friends\"? Do you have any ideas?",
+     "role": "MS LIU",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "They may love to play the same sports as you.",
+     "role": "SONG HUA",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "They may like the same subjects at school.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "A friend is a second self.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "So friends have the same interests?",
+     "role": "MS LIU",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "Not always. My friend and I have different hobbies.",
+     "role": "LI LIN",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "I agree. And a friend cares about you.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "My friends help me out in hard times. They make me happy.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I think all of you understand the meaning of \"friendship\".",
+     "role": "MS LIU",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "You can find out more meanings of \"friendship\" with your friends.",
+     "role": "MS LIU",
+     "voice": "en-GB-SoniaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U04_Lesson2",
+   "no": "Lesson 2",
+   "title": "A story of friendship",
+   "title_zh": "友谊的故事",
+   "kind": "故事 · 旁白与人物分声",
+   "lines": [
+    {
+     "text": "Lee and Jim were good friends. One day, they were going through a desert.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "On the way, they had an argument. And Lee hit Jim. Jim felt hurt.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "He said nothing but wrote in the sand, \"Today, my best friend hit me.\"",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "They kept on walking and got to a small lake. They decided to take a bath.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "They jumped into the lake. But all of a sudden, Jim couldn't move.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Something caught him in the water. He had trouble breathing. He cried, \"Help!\"",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Luckily, Lee heard him in time and saved him.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Jim wrote on a flat stone, \"Today, my best friend saved my life.\"",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Lee asked him,",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "You wrote in the sand then and you write on a stone now. Why?",
+     "role": "LEE",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "When someone does something hurtful, we should write it down in the sand. The wind can blow it away.",
+     "role": "JIM",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "When someone does something good for us, we should write it down on a stone. No wind can erase it.",
+     "role": "JIM",
+     "voice": "en-GB-RyanNeural"
+    }
+   ]
+  },
+  {
+   "key": "U04_Lesson3",
+   "no": "Lesson 3",
+   "title": "We are with you!",
+   "title_zh": "我们和你在一起！",
+   "kind": "记叙文 · 旁白与人物分声",
+   "lines": [
+    {
+     "text": "On the first day of school, something terrible happened.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Liu Ping and his family lost everything in a big house fire. It was a very hard time for them.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Liu Ping's classmates heard the bad news. They wanted to help him and said, \"Don't be afraid. We are with you.\"",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "The next day, many students brought clothes and food from their homes.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Some students even donated their lucky money. In just three days, the school raised 20,000 yuan.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Yesterday, the school gave the money to Liu Ping's family. Liu Ping said,",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Thank you, my dear teachers and classmates. My family and I will never forget this.",
+     "role": "LIU PING",
+     "voice": "en-US-GuyNeural"
+    }
+   ]
+  },
+  {
+   "key": "U04_Lesson4",
+   "no": "Lesson 4",
+   "title": "Giving advice",
+   "title_zh": "给出建议",
+   "kind": "网络回帖 · 五人分声",
+   "lines": [
+    {
+     "text": "In primary school, I had many friends and we had a good time. But things changed.",
+     "role": "SAM",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Now I am afraid of the new things in junior high school.",
+     "role": "SAM",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I don't get along well with my classmates. I don't have any friends. This makes me sad. What should I do?",
+     "role": "SAM",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Don't be sad. And don't be shy. You are a new student, and other students are new, too. Everything will be okay.",
+     "role": "BOB",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "You need to work on yourself. I once experienced the same problem. I felt lonely.",
+     "role": "CLAIRE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "It was a hard time for me. I tried many ways to develop friendships. Smiling worked best.",
+     "role": "CLAIRE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "I feel the same as you! Can you play ping-pong? We can have fun after school.",
+     "role": "DAVID",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "What is your hobby? You can join some clubs in your school. I think that's an easy way to make friends!",
+     "role": "EMMA",
+     "voice": "en-US-EmmaMultilingualNeural"
+    }
+   ]
+  },
+  {
+   "key": "U04_Lesson5",
+   "no": "Lesson 5",
+   "title": "Icebreakers",
+   "title_zh": "破冰游戏",
+   "kind": "活动说明 · 单人朗读",
+   "lines": [
+    {
+     "text": "Li Ming wants to learn more about working well in groups. So he joins a club.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "The club gets students to play some icebreaker games to help them get to know one another.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Work in groups. Brainstorm words to describe a person and write them in a table.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Choose and circle one word to describe yourself.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "See if the three words your group members circled can make a line. If so, Bingo!",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U04_CX",
+   "no": "Understanding cultures",
+   "title": "High mountains and flowing water",
+   "title_zh": "高山流水",
+   "kind": "文化故事 · 男女分声",
+   "lines": [
+    {
+     "text": "Self-interested friendship: Some people use others for their own purposes.",
+     "role": "SPEAKER",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Friendship just for fun: All they want is to have a good time.",
+     "role": "SPEAKER",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "True friendship: They truly love and support each other.",
+     "role": "SPEAKER",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Yu Boya was a famous musician during the Spring and Autumn Period.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "He was good at playing the guqin.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "One day, when Boya was playing his instrument, Zhong Ziqi, a woodcutter stood by quietly.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "He enjoyed the music so much.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "When Boya played a piece of music about high mountains, Ziqi said,",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "This is as high and great as Mount Taishan!",
+     "role": "ZHONG ZIQI",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "When Boya played a piece of music about water, Ziqi said,",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "The music is as great as a flowing river!",
+     "role": "ZHONG ZIQI",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Boya realised that Ziqi could understand his music. The two became the best friends.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Years later, Boya went to visit Ziqi. He was sad to find that Ziqi had passed away.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "He played the music High Mountains and Flowing Water for Ziqi. Then he broke his guqin.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "He never played music again because he believed no one could ever get the meaning of his music again.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  }
+ ]
+}

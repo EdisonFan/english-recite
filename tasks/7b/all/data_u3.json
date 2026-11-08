@@ -1,0 +1,473 @@
+{
+ "lessons": [
+  {
+   "key": "U03_Lesson1",
+   "no": "Lesson 1",
+   "title": "Let's play chess!",
+   "title_zh": "我们下棋吧！",
+   "kind": "对话 · 杰克与李明（男声分角色）",
+   "lines": [
+    {
+     "text": "Would you like to play chess with me after school tomorrow?",
+     "role": "JACK",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Sorry, Jack. I'd love to, but I can't.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I practice ping-pong on Tuesdays.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "How about Wednesday?",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Hmm... Wednesday is not good for me.",
+     "role": "JACK",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "I am going to the swimming club after school.",
+     "role": "JACK",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "How about Thursday?",
+     "role": "JACK",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "My uncle will teach me to play the erhu this Thursday.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Maybe Friday?",
+     "role": "JACK",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "I visit my grandparents on Fridays.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Well, what are you going to do this evening?",
+     "role": "JACK",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Nothing! Let's play chess tonight.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Sounds good!",
+     "role": "JACK",
+     "voice": "en-GB-RyanNeural"
+    }
+   ]
+  },
+  {
+   "key": "U03_Lesson2",
+   "no": "Lesson 2",
+   "title": "A visit to a farm",
+   "title_zh": "参观农场",
+   "kind": "对话 · 李明、王梅与农场（男女分声）",
+   "lines": [
+    {
+     "text": "Li Ming is visiting his uncle's farm. His friend Wang Mei is with him.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Wow, Li Ming! The countryside is nice and quiet. This farm is beautiful!",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "I love visiting the farm! But it's far from the city.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "What do you like to do here?",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "I like to feed the animals and pick vegetables and fruit. Come on! Let's feed the animals!",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Hmm... I'm afraid of animals.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Don't worry! The animals are friendly. You will be fine. Come on! We can feed the cows.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Okay!",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Li Ming and Wang Mei are feeding the cows.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "You are doing a good job, Wang Mei! The cows are happy.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Yes! They are eating very quickly.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "This is my favourite cow. Her name is Niuniu.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Hello, Niuniu. Are you hungry?",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Moo...",
+     "role": "NIUNIU",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "She answered me! This is fun!",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U03_Lesson3",
+   "no": "Lesson 3",
+   "title": "Colourful activities",
+   "title_zh": "丰富多彩的活动",
+   "kind": "调查问卷 · 单人朗读",
+   "lines": [
+    {
+     "text": "A survey about clubs",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Do you get enough exercise?",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Always! I love sports.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Sometimes. But I often listen to music and relax.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Seldom. I usually draw pictures in my free time.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Never. I like to read books and exercise my mind.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "What is your favourite school subject?",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "PE. I like to be active.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Music. I like to play an instrument.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Art. I love to draw and paint.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Chinese. I enjoy reading and writing.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "What do you do on a cold, snowy day?",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "I can't sit still. I always do something active inside.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "I usually listen to music or play an instrument.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "I often paint or draw a picture.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "I usually read a book or write a story.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "You are going on a trip, but you can only take one thing with you. What would you take?",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Running shoes. I can't go anywhere without them.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "My earphones. I can't live without music.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Some paper and a pencil. I always draw pictures on the way.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "A good book. I feel bored without a book.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U03_Lesson4",
+   "no": "Lesson 4",
+   "title": "Join us!",
+   "title_zh": "加入我们吧！",
+   "kind": "社团海报 · 男女分声",
+   "lines": [
+    {
+     "text": "Welcome to the Acting Group",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Acting is fun and useful. You can meet many new people and improve your social skills.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "We do lots of role-play games in our classes.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Everyone can learn to act. Join our club and be a star!",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "We meet at the school theatre every Friday after school.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "If you would like to be one of us, please fill in the form and give it to Mary Brown on a weekday.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Join Our Swim Team",
+     "role": "SPEAKER",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Swimming isn't just good exercise — it's also fun!",
+     "role": "SPEAKER",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "You can stay in shape and have a good time.",
+     "role": "SPEAKER",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "We have lessons for different levels.",
+     "role": "SPEAKER",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "We meet at the school gym every Thursday after school.",
+     "role": "SPEAKER",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "If you want to join us, just come to the swimming pool!",
+     "role": "SPEAKER",
+     "voice": "en-US-GuyNeural"
+    }
+   ]
+  },
+  {
+   "key": "U03_Lesson5",
+   "no": "Lesson 5",
+   "title": "A plan for mountain climbing",
+   "title_zh": "登山计划",
+   "kind": "活动计划 · 单人朗读",
+   "lines": [
+    {
+     "text": "Plan for mountain climbing",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Date: May 1",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Place: Baiyun Mountain",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Goals: To get good exercise",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "To be close to nature",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "To develop friendships",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Schedule:",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "13:00 meet at the school gate and take the school bus to Baiyun Mountain",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "13:30 arrive at the foot of the mountain; students get tickets from the teacher; mountain climbing begins",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "16:00 meet at the ticket office and return to school",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "16:30 arrive at school",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Bring a jacket and a raincoat.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Follow the team leader all the way.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U03_CX",
+   "no": "Understanding cultures",
+   "title": "The Little Prince",
+   "title_zh": "《小王子》",
+   "kind": "书评 · 单人朗读",
+   "lines": [
+    {
+     "text": "I like reading very much. I am in a reading club and often read books after school.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "I am reading The Little Prince by a French writer. The book is about a little prince.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "He travels from his small planet. His planet is as small as a house.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "He is the only person on it.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "He meets a talking rose. They fall in love.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "But the little prince leaves the planet",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "and travels to other places. He goes to many planets. He meets many different people.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "In the end, the boy wants to return home, but nobody knows what happens to him.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "I love the story. It's about loneliness, friendship, love, and loss.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  }
+ ]
+}
