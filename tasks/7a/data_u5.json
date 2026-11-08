@@ -1,0 +1,473 @@
+{
+ "lessons": [
+  {
+   "key": "U05_Lesson1",
+   "no": "Lesson 1",
+   "title": "I'd like to have a pet",
+   "title_zh": "I'd like to have a pet",
+   "kind": "对话",
+   "lines": [
+    {
+     "text": "Look, Jenny! A little tiger is jumping off the sofa!",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "That's my new friend, Zoe. She is my aunt's cat. My aunt is on a business trip. I'm looking after Zoe for a week.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Hello, Zoe. Come here! I have some donuts for you.",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Danny! Zoe likes cat food. She doesn't like donuts.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "What a pity! She's lovely and quiet. I'd like to have a pet, too.",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "What pet would you like to have?",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "I'd like to have a dog. Dogs are friendly and loyal.",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Yeah. They even help people sometimes.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    }
+   ]
+  },
+  {
+   "key": "U05_Lesson2",
+   "no": "Lesson 2",
+   "title": "The rhino and the egret",
+   "title_zh": "The rhino and the egret",
+   "kind": "说明短文",
+   "lines": [
+    {
+     "text": "Do you think different animals can live together?",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Some can!",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Here is a good example.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "The rhino and the egret are a good team.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "One is big and the other is small.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "The rhino lets the egret sit on its back.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Are they having fun?",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Maybe, but they are also helping each other.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "The egret cleans the rhino's skin to help it stay healthy.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "It also makes sounds to tell the rhino about dangerous things nearby.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "The rhino helps the egret get food. How?",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "It scares small insects in the grass, and the egret eats them.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U05_Lesson3",
+   "no": "Lesson 3",
+   "title": "At the zoo",
+   "title_zh": "At the zoo",
+   "kind": "对话",
+   "lines": [
+    {
+     "text": "Let's go and see the giraffes first.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "I'd love to see the pandas first. They're cute.",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "We don't have any pandas here, Danny.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Why not?",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "I don't know. Maybe because we don't have any bamboo here.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "See those elephants over there? Are they eating grass?",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "I guess so.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "We have a lot of grass here. Can pandas eat grass instead of bamboo?",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Can you eat carrots instead of donuts? Haha...",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "You're funny, Jenny. I'm a dinosaur, not a rabbit.",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    }
+   ]
+  },
+  {
+   "key": "U05_Lesson4",
+   "no": "Lesson 4",
+   "title": "My favourite animal",
+   "title_zh": "My favourite animal",
+   "kind": "两份动物报告",
+   "lines": [
+    {
+     "text": "My favourite animal is the panda.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "They are fat and hairy.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "They look like bears, but they are black and white.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Most of them live in China.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "They can be up to 1.9 metres tall.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "They like to climb trees and they love bamboo.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "People all over the world love them.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I like elephants best.",
+     "role": "JACK",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "They are big and strong.",
+     "role": "JACK",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "They can be 2 to 4 metres tall.",
+     "role": "JACK",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Many of them are grey.",
+     "role": "JACK",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "They have long noses, big ears, and short tails.",
+     "role": "JACK",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Most of them live in Asia and Africa.",
+     "role": "JACK",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "They like to live in groups.",
+     "role": "JACK",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "They eat leaves and fruits.",
+     "role": "JACK",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "They are usually very friendly.",
+     "role": "JACK",
+     "voice": "en-GB-RyanNeural"
+    }
+   ]
+  },
+  {
+   "key": "U05_Lesson5",
+   "no": "Lesson 5",
+   "title": "Save the tigers",
+   "title_zh": "Save the tigers",
+   "kind": "说明短文",
+   "lines": [
+    {
+     "text": "The tiger is a popular animal in the world.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "It is a symbol of strength.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Tigers usually have orange fur and black stripes.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "They live in the forests of Asia.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "They are important to nature.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "They keep the number of other wild animals in balance.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Today some people hunt and kill tigers for money.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Some people cut down trees in the mountains.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Tigers lose their homes.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "The number of tigers in the wild is dropping quickly.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "We have to do something about it or they may disappear forever.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "“Save the Tigers” is a group of volunteers.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "The group hopes to save the tigers of the world.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "We need to stop keeping tigers in the zoo.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "We should build more national parks.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "To save nature, we need to save the tigers.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U05_CX",
+   "no": "Understanding cultures",
+   "title": "Interesting animals",
+   "title_zh": "有趣的动物（单元拓展）",
+   "kind": "说明短文 · 四段动物介绍",
+   "lines": [
+    {
+     "text": "The Pallas cat is about the size of a house cat.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "It lives in western China.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "It has a thick coat.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "The coat keeps it warm in the cold and its colour turns grey in winter.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Kiwis are birds, but they can't fly.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Kiwis can be as big as chickens.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Like all birds, they lay eggs - big eggs.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "People call them kiwis because they make the sound keee-weee.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Kiwis live in New Zealand.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "They are the national animal of the country.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Do you like them?",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Long-nosed monkeys live in Southeast Asia.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Their noses are as big as eggplants!",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "When the monkeys are happy or excited, they shake their noses.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "That's funny!",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Can fish fly?",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Look at this fish.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "It looks like a bird.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "It can jump out of the water and flap its wings.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "It flies out of the water to avoid enemies.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "You can see flying fish all over the world.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  }
+ ]
+}

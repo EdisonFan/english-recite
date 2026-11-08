@@ -1,0 +1,553 @@
+{
+ "lessons": [
+  {
+   "key": "U06_Lesson1",
+   "no": "Lesson 1",
+   "title": "On the way to the bookstore",
+   "title_zh": "On the way to the bookstore",
+   "kind": "对话",
+   "lines": [
+    {
+     "text": "It's Saturday afternoon.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "I'd like to go to the bookstore tomorrow. Would you like to go with me?",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "I'd love to, but I am going to visit my grandparents tomorrow morning.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "How about in the afternoon?",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "That works for me.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "It's a little far. We can go by underground, and then walk about 10 minutes.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "It's Sunday afternoon.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "They come out of the station, and ask a passer-by for directions.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Excuse me, madam. We are looking for Chengming Bookstore. Can you show us the way?",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Oh, go down Zhongshan East Road.",
+     "role": "WOMAN",
+     "voice": "en-US-EmmaMultilingualNeural"
+    },
+    {
+     "text": "Turn right at the traffic lights.",
+     "role": "WOMAN",
+     "voice": "en-US-EmmaMultilingualNeural"
+    },
+    {
+     "text": "The museum will be on your right.",
+     "role": "WOMAN",
+     "voice": "en-US-EmmaMultilingualNeural"
+    },
+    {
+     "text": "Then go straight and turn right to Fanxi Road.",
+     "role": "WOMAN",
+     "voice": "en-US-EmmaMultilingualNeural"
+    },
+    {
+     "text": "You will see the bookstore on your left, next to the library.",
+     "role": "WOMAN",
+     "voice": "en-US-EmmaMultilingualNeural"
+    },
+    {
+     "text": "Thanks for your help!",
+     "role": "CLASS",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "You're welcome.",
+     "role": "WOMAN",
+     "voice": "en-US-EmmaMultilingualNeural"
+    }
+   ]
+  },
+  {
+   "key": "U06_Lesson2",
+   "no": "Lesson 2",
+   "title": "At the museum",
+   "title_zh": "At the museum",
+   "kind": "对话",
+   "lines": [
+    {
+     "text": "Li Ming and Jack are at the museum.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Jack, where are we going first?",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Hmm... I don't know. Do you have any ideas?",
+     "role": "JACK",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "How about the Ancient China Hall? It shows some ancient Chinese history.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Good idea. But where is it?",
+     "role": "JACK",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Let's ask that gentleman. Maybe he knows the way.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Excuse me. We are looking for the Ancient China Hall. Can you help us?",
+     "role": "JACK",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Yes. Go down the stairs and pass the gift shop. Then turn left. You can't miss it.",
+     "role": "MUSEUM CLERK",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Thank you.",
+     "role": "JACK",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "You're welcome.",
+     "role": "MUSEUM CLERK",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Let's go. I want to see the Jade Dragon from Hongshan Culture. It's famous.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I can't wait! Then I want to buy some gifts at the gift shop.",
+     "role": "JACK",
+     "voice": "en-GB-RyanNeural"
+    }
+   ]
+  },
+  {
+   "key": "U06_Lesson3",
+   "no": "Lesson 3",
+   "title": "Our shopping list",
+   "title_zh": "Our shopping list",
+   "kind": "对话",
+   "lines": [
+    {
+     "text": "Li Meng! Li Ming! Are you ready to go?",
+     "role": "MUM",
+     "voice": "en-US-EmmaMultilingualNeural"
+    },
+    {
+     "text": "One second!",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I can't wait to go!",
+     "role": "LI MENG",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "I have a shopping list. It's on the desk in my room. Can you get it for me, Li Meng?",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Sure. Here you are!",
+     "role": "LI MENG",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Hi there! May I help you?",
+     "role": "CLERK",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Yes, please. We are looking for lamps. Where would they be?",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Go straight and turn left. You will find them there.",
+     "role": "CLERK",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Thank you so much!",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Okay, kids. Have we got everything we need?",
+     "role": "MUM",
+     "voice": "en-US-EmmaMultilingualNeural"
+    },
+    {
+     "text": "Let me see. We have the lamp for Grandma. We have pears, strawberries, watermelon... And we have the storybooks, cookies, and chocolates.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Great!",
+     "role": "MUM",
+     "voice": "en-US-EmmaMultilingualNeural"
+    }
+   ]
+  },
+  {
+   "key": "U06_Lesson4",
+   "no": "Lesson 4",
+   "title": "What would you like",
+   "title_zh": "What would you like",
+   "kind": "餐厅对话",
+   "lines": [
+    {
+     "text": "It's lunchtime. Wang Mei and Li Lin are at a restaurant.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Hello! May I help you?",
+     "role": "WAITRESS",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "Yes, please. What do you have for lunch?",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "We have different kinds of dumplings, noodles, and rice. You can also order on your cell phone. Here is the code.",
+     "role": "WAITRESS",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "Sorry, we don't have a phone with us. Would you help us?",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "My pleasure. Here is the menu. What would you like to have?",
+     "role": "WAITRESS",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "I would like a big bowl of beef noodles. What about you, Li Lin?",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Hmm. I usually have noodles for lunch. But today I would like to try something different. How much are the dumplings with carrot and egg?",
+     "role": "LI LIN",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "15 yuan for 25 dumplings, and 12 yuan for 18 dumplings.",
+     "role": "WAITRESS",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "The 15, please.",
+     "role": "LI LIN",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "Okay. Would you like something to drink?",
+     "role": "WAITRESS",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "Yes, please. I would like some water. What would you like, Li Lin?",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "A glass of apple juice, please.",
+     "role": "LI LIN",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "No problem. You can have some snacks at the front desk. They are free.",
+     "role": "WAITRESS",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "Thank you!",
+     "role": "CLASS",
+     "voice": "en-GB-SoniaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U06_Lesson5",
+   "no": "Lesson 5",
+   "title": "My favourite place",
+   "title_zh": "My favourite place",
+   "kind": "三份人物短文",
+   "lines": [
+    {
+     "text": "The park is a nice place.",
+     "role": "HAN LI",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "It is not far from my home.",
+     "role": "HAN LI",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "It has many different trees and colourful flowers.",
+     "role": "HAN LI",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "I often go there by bike.",
+     "role": "HAN LI",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "I like to play games and go for a walk there.",
+     "role": "HAN LI",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Sometimes, I bring a ball and play catch with my friends.",
+     "role": "HAN LI",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "I like the library.",
+     "role": "LIU TIANYU",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "It is about twenty minutes' walk from my home.",
+     "role": "LIU TIANYU",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "There I can find interesting books.",
+     "role": "LIU TIANYU",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I love to read comic books.",
+     "role": "LIU TIANYU",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I can also learn things like science, history, or art.",
+     "role": "LIU TIANYU",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Sometimes, I do my homework in the library.",
+     "role": "LIU TIANYU",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "The zoo is an amazing place.",
+     "role": "YANG LIN",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "On weekends, I go there by subway.",
+     "role": "YANG LIN",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "I get to see many different animals like lions, elephants, giraffes, and monkeys.",
+     "role": "YANG LIN",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "I like pandas best.",
+     "role": "YANG LIN",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Pandas are fat and very cute.",
+     "role": "YANG LIN",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "At the zoo, I can also learn many interesting facts about animals.",
+     "role": "YANG LIN",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "It is fun!",
+     "role": "YANG LIN",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U06_CX",
+   "no": "Understanding cultures",
+   "title": "Museums around the world",
+   "title_zh": "Museums around the world",
+   "kind": "导游解说与说明短文",
+   "lines": [
+    {
+     "text": "Hello, everyone! Get ready for an exciting tour to three world-famous museums. Let's go!",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Let's start with the Forbidden City in Beijing, China.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "It was the home of Chinese emperors for centuries, but it is now a national museum.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "You can see many beautiful buildings, gardens, and treasures.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "The design of the Forbidden City mirrors the ancient Chinese idea of harmony.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Now, let's head to the Louvre Museum in Paris, France.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "It is famous for its collection of great works such as the Mona Lisa.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "You'll be amazed by its sculptures, paintings, and historical exhibits.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Lastly, we will travel to the British Museum in London, the UK.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "We can see many wonderful artifacts which provide a global picture of cultures from around the world.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Each museum is a centre of culture, history, and art.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "I'm sure you will like them!",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Collecting things is a popular hobby.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "People may collect many different things like coins, stamps, or shoes.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Mr Lee collects something unusual.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "He collects taxi parts, taxi clothes, taxi bags and more.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "He placed his collection in a museum and called it the Taxi Museum.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "It is the first taxi-themed museum in the world.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "You can learn a lot in the museum.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "There are many old taxis.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "His collection includes a broken taxi.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "It is all smashed.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Why did Mr Lee buy a smashed taxi?",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "In February of 2015, this taxi was hit by an airplane on the highway!",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "No one can drive that taxi anymore, but you can see it at the Taxi Museum.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  }
+ ]
+}

@@ -1,0 +1,473 @@
+{
+ "lessons": [
+  {
+   "key": "U01_Lesson1",
+   "no": "Lesson 1",
+   "title": "Hello!",
+   "title_zh": "你好！",
+   "kind": "对话",
+   "lines": [
+    {
+     "text": "Hello! My name is Danny.",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Ni Hao! I am Li Ming.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Hi! I'm Jenny.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Hello! I'm Li Ming. What's your name?",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "My name is Wang Mei. Nice to meet you!",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Good to see you again, Li Ming!",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Wow! We are in the same class!",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Good morning, boys and girls! My name is Liu Ling. I'm your English teacher.",
+     "role": "MS LIU",
+     "voice": "en-US-EmmaMultilingualNeural"
+    },
+    {
+     "text": "Good morning, Ms Liu!",
+     "role": "CLASS",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "How are you doing, Wang Mei?",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "I'm doing great. How about you, Jenny?",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Very good.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Wang Mei, this is my friend Danny.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Nice to meet you, Danny.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Hi, Wang Mei. Are you from China?",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Yes, I am.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Cool.",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Hello, I'm Li Ming. What's your name?",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I'm Jack. Nice to meet you.",
+     "role": "JACK",
+     "voice": "en-GB-RyanNeural"
+    }
+   ]
+  },
+  {
+   "key": "U01_Lesson2",
+   "no": "Lesson 2",
+   "title": "Let me show you around!",
+   "title_zh": "让我带你参观一下吧！",
+   "kind": "独白 · 校园导览",
+   "lines": [
+    {
+     "text": "Hello, everyone!",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Welcome to our beautiful school.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Now, let me show you around.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "This is the playground.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "We play sports here.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "In front of us is the classroom building.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "We have classes in it.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Look at that building!",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "It looks like a book.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "That is the school library.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "We read and borrow books there.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Now, please turn around.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "This is our lab building.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "We have our science lessons here.",
+     "role": "GUIDE",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U01_Lesson3",
+   "no": "Lesson 3",
+   "title": "Look at the photo!",
+   "title_zh": "看这张照片！",
+   "kind": "短文 · 人物介绍",
+   "lines": [
+    {
+     "text": "Mum, look at our class photo!",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "This is our English teacher.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Her name is Liu Ling.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "We call her Ms Liu.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "She is very kind.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "She often gives us lots of help.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "She likes to sing.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Look! This is my friend Li Feng.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "He likes to read.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "We often go to the library together.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "See the boy in a cap?",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "That's Lin Nan.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Beside him is Song Hua.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "They are good friends.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "They like to play ping-pong.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Sometimes I join them.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "We have a lot of fun.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U01_Lesson4",
+   "no": "Lesson 4",
+   "title": "My school days",
+   "title_zh": "我的校园日",
+   "kind": "邮件 · Jenny 写给同学",
+   "lines": [
+    {
+     "text": "Hi friends,",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "How are you doing?",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "I am in Grade 7 now.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "I have maths, music, PE, Chinese, and some other subjects.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "My favourite subject is PE.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "I like running.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "I like Chinese, too.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "I enjoy learning the Chinese language and culture.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "In my last Chinese class, I learned about Confucius.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Today is Monday.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "It's the best day of the week for me.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "I have both PE and Chinese!",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Best wishes, Jenny.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    }
+   ]
+  },
+  {
+   "key": "U01_Lesson5",
+   "no": "Lesson 5",
+   "title": "I like my school!",
+   "title_zh": "我喜欢我的学校！",
+   "kind": "短文 · 王旭耀自述",
+   "lines": [
+    {
+     "text": "Hello, my name is Wang Xuyao.",
+     "role": "WANG XUYAO",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I'm in Grade 7.",
+     "role": "WANG XUYAO",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I like the gym at my school.",
+     "role": "WANG XUYAO",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I like to play basketball there.",
+     "role": "WANG XUYAO",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Li Peng and Wu Lei are my best friends.",
+     "role": "WANG XUYAO",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "We often have fun together.",
+     "role": "WANG XUYAO",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I like Ms Zhang.",
+     "role": "WANG XUYAO",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "She is our maths teacher.",
+     "role": "WANG XUYAO",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "She is very nice.",
+     "role": "WANG XUYAO",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "My favourite school subject is Chinese.",
+     "role": "WANG XUYAO",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I like to read stories.",
+     "role": "WANG XUYAO",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I like my new school.",
+     "role": "WANG XUYAO",
+     "voice": "en-US-GuyNeural"
+    }
+   ]
+  },
+  {
+   "key": "U01_CX",
+   "no": "Understanding cultures",
+   "title": "Two great teachers",
+   "title_zh": "两位伟大的老师（单元拓展）",
+   "kind": "对话 · 李明与杰克",
+   "lines": [
+    {
+     "text": "There are so many famous teachers in the world.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "That's true! One of my favourite teachers is Socrates.",
+     "role": "JACK",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Why do you like him?",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "He was wise. He was the teacher of teachers in the West. Who is your favourite teacher?",
+     "role": "JACK",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "My favourite is Confucius. People call him Kongfuzi. Do you know anything about him?",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Sure. He is also famous in Canada.",
+     "role": "JACK",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "He was a great teacher. He studied music, maths, literature, and some other things. He taught three thousand students.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "They are both so great.",
+     "role": "JACK",
+     "voice": "en-GB-RyanNeural"
+    }
+   ]
+  }
+ ]
+}

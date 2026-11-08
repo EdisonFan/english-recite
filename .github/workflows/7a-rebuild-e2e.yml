@@ -1,0 +1,94 @@
+name: 7a-rebuild-e2e
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  tts:
+    strategy:
+      fail-fast: false
+      matrix:
+        unit: [1, 2, 3, 4, 5, 6]
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - name: 阶段④ 微软 TTS（单元 ${{ matrix.unit }}，Actions 直连）
+        run: |
+          set -e
+          python3 -m pip install --quiet edge-tts==7.3.1 imageio-ffmpeg
+          cd tasks/7a
+          python3 -u worker.py data_u${{ matrix.unit }}.json
+          ls -lh output/
+      - uses: actions/upload-artifact@v4
+        with:
+          name: 7a-audio-${{ matrix.unit }}
+          path: tasks/7a/output/
+          retention-days: 2
+
+  render:
+    needs: tts
+    strategy:
+      fail-fast: false
+      matrix:
+        unit: [1, 2, 3, 4, 5, 6]
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          name: 7a-audio-${{ matrix.unit }}
+          path: results/7a/audio/
+      - name: 装渲染依赖
+        run: |
+          set -e
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg
+          python3 -m pip install --quiet Pillow
+          mkdir -p tasks/7a/fonts
+          cp -f tasks/8b/video/fonts/*.ttc tasks/8b/video/fonts/*.ttf tasks/7a/fonts/
+          echo "libass=$(ffmpeg -hide_banner -filters 2>/dev/null | grep -cE ' (ass|subtitles) ')"
+      - name: 阶段⑤⑥ 渲染单元 ${{ matrix.unit }}（6 课）
+        run: |
+          set -e
+          python3 -u tasks/7a/渲染_7a.py --unit ${{ matrix.unit }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: 7a-video-${{ matrix.unit }}
+          path: results/7a/video/
+          retention-days: 2
+
+  finalize:
+    needs: render
+    runs-on: ubuntu-latest
+    timeout-minutes: 20
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: 7a-audio-*
+          merge-multiple: true
+          path: results/7a/audio/
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: 7a-video-*
+          merge-multiple: true
+          path: results/7a/video/
+      - name: 自检 36 课
+        run: |
+          set -e
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          python3 -m pip install --quiet Pillow
+          python3 -u tasks/7a/自检.py
+      - name: 铺到七上正式目录并写回仓库
+        run: |
+          set -e
+          python3 -u tasks/7a/入库.py
+          git config user.name "ci-7a"
+          git config user.email "ci-7a@local"
+          git add -f "冀教版/冀教版七年级英语上册(2024秋版)" results/7a
+          git commit -m "feat(7a): 36 课定稿版式重做（云端 TTS+定稿渲染+双封面）" || echo "无变化"
+          git push
+          echo "== 七上正式目录文件数 =="
+          find "冀教版/冀教版七年级英语上册(2024秋版)" -type f | wc -l

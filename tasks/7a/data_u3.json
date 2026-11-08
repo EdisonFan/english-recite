@@ -1,0 +1,708 @@
+{
+ "lessons": [
+  {
+   "key": "U03_Lesson1",
+   "no": "Lesson 1",
+   "title": "Me and my body",
+   "title_zh": "Me and my body",
+   "kind": "叙述短文、对话与歌谣",
+   "lines": [
+    {
+     "text": "Hello! My name is Robin. I am a robot.",
+     "role": "ROBIN",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I'm 1.65 metres tall.",
+     "role": "ROBIN",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I have two big eyes. I see with them.",
+     "role": "ROBIN",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "They are also my cameras.",
+     "role": "ROBIN",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I have one nose and one mouth. I smell with my nose.",
+     "role": "ROBIN",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "And I talk with my mouth.",
+     "role": "ROBIN",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I can speak English and Chinese!",
+     "role": "ROBIN",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I don't have ears but I can hear you.",
+     "role": "ROBIN",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I have a short, slim neck.",
+     "role": "ROBIN",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I do housework with my long arms and small hands.",
+     "role": "ROBIN",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I have ten fingers. I write with them.",
+     "role": "ROBIN",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I have two long legs and two big feet.",
+     "role": "ROBIN",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I'm a good football player.",
+     "role": "ROBIN",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I like to play and have fun!",
+     "role": "ROBIN",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Do you want to play with me? We can be friends!",
+     "role": "ROBIN",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Can you do my homework for me, Robin?",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Sorry, I can't do your homework, but I can help you with your housework.",
+     "role": "ROBIN",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Put your right hand in.",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "Take your right hand out.",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "Put your right hand in,",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "And shake it all about.",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "Do the Hokey Pokey,",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "And turn around.",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "And that's what it's all about.",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "Put your right ear in.",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "Take your right ear out.",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "Put your right ear in,",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "And shake it all about.",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "Do the Hokey Pokey,",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "And turn around.",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "And that's what it's all about.",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "Put your right nose in.",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "Take your right nose out.",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "Put your right nose in,",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "And shake it all about.",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "Do the Hokey Pokey,",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "And turn around.",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "And that's what it's all about.",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "Put your right mouth in.",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "Take your right mouth out.",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "Put your right mouth in,",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "And shake it all about.",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "Do the Hokey Pokey,",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "And turn around.",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "And that's what it's all about.",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "Put your right arm in.",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "Take your right arm out.",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "Put your right arm in,",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "And shake it all about.",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "Do the Hokey Pokey,",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "And turn around.",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "And that's what it's all about.",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "Put your right leg in.",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "Take your right leg out.",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "Put your right leg in,",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "And shake it all about.",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "Do the Hokey Pokey,",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "And turn around.",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "And that's what it's all about.",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "Put your right foot in.",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "Take your right foot out.",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "Put your right foot in,",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "And shake it all about.",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "Do the Hokey Pokey,",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "And turn around.",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "And that's what it's all about.",
+     "role": "SONG",
+     "voice": "en-GB-SoniaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U03_Lesson2",
+   "no": "Lesson 2",
+   "title": "How do you feel",
+   "title_zh": "How do you feel",
+   "kind": "对话",
+   "lines": [
+    {
+     "text": "Hi, Danny, What's the matter?",
+     "role": "DR LIN",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "I am coughing a lot and I have a headache. I feel sick.",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Do you feel cold?",
+     "role": "DR LIN",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Yes! I feel very cold. Achoo!",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Well, let me see... You have a fever.",
+     "role": "DR LIN",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "I feel sad. I can't play basketball today.",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Don't worry, Danny, Take this medicine and get some rest. You'll be okay.",
+     "role": "DR LIN",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Thank you, Doctor Lin.",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    }
+   ]
+  },
+  {
+   "key": "U03_Lesson3",
+   "no": "Lesson 3",
+   "title": "We all look different",
+   "title_zh": "We all look different",
+   "kind": "叙述短文",
+   "lines": [
+    {
+     "text": "I'm Li Ming. I am twelve years old.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I'm from China.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I'm average in height.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I have short black hair.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "This is Jenny. She is from Canada.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "She is twelve years old. She has blond hair.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Her eyes are blue.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "That is Danny. He is thirteen years old.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "He has black hair.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "He is big and tall.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "He has a cap on his head.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "We all look different, but we are good friends.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    }
+   ]
+  },
+  {
+   "key": "U03_Lesson4",
+   "no": "Lesson 4",
+   "title": "What do you like to do",
+   "title_zh": "What do you like to do",
+   "kind": "叙述短文",
+   "lines": [
+    {
+     "text": "There is an old saying: A happy child has a hobby. And it is true.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Different people have different hobbies.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Some people like to play sports.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Others like to listen to music.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "As for me, I like to play Chinese chess.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "It makes me creative and happy.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "A hobby is fun and useful.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "After school, I often play chess in a club.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "I make many friends there.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "On the weekend, I like to watch Chinese chess matches with my grandfather.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "We often discuss chess skills.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "A life without a hobby is just like food without salt.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U03_Lesson5",
+   "no": "Lesson 5",
+   "title": "About-me card",
+   "title_zh": "About-me card",
+   "kind": "信息卡片与表达列表",
+   "lines": [
+    {
+     "text": "Name: Jenny Smith",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Age: 12",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Country: Canada",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Looks: blond hair and blue eyes",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Favourite subject: PE",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Best friend: Li Ming",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Hobbies: reading, playing sports",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Dream: to be a writer",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Comments from friends: smart and kind",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Where is she from?",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "What's her favourite subject?",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Who is her best friend?",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "What are her hobbies?",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "What does she want to be?",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    }
+   ]
+  },
+  {
+   "key": "U03_CX",
+   "no": "Understanding cultures",
+   "title": "An interview",
+   "title_zh": "一次采访（单元拓展）",
+   "kind": "对话 · 主持人采访 Tom 与 Steven",
+   "lines": [
+    {
+     "text": "Today, we have two young people with us.",
+     "role": "HOST",
+     "voice": "en-US-EmmaMultilingualNeural"
+    },
+    {
+     "text": "Welcome, Tom and Steven!",
+     "role": "HOST",
+     "voice": "en-US-EmmaMultilingualNeural"
+    },
+    {
+     "text": "Let's talk a little about your school life.",
+     "role": "HOST",
+     "voice": "en-US-EmmaMultilingualNeural"
+    },
+    {
+     "text": "Here's the first question. \"I have many friends at school.\" Is this true for you?",
+     "role": "HOST",
+     "voice": "en-US-EmmaMultilingualNeural"
+    },
+    {
+     "text": "No, it's not true for me.",
+     "role": "STEVEN",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I don't know how to make new friends.",
+     "role": "STEVEN",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I'm on my phone all the time.",
+     "role": "STEVEN",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I can't do anything without my phone.",
+     "role": "STEVEN",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Yes, I have many friends.",
+     "role": "TOM",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "We have the same hobbies.",
+     "role": "TOM",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "\"I like to talk to my parents about my school life.\" Is this true, in your case?",
+     "role": "HOST",
+     "voice": "en-US-EmmaMultilingualNeural"
+    },
+    {
+     "text": "Yes, we talk a lot about my school life at dinner time.",
+     "role": "TOM",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Also true for me.",
+     "role": "STEVEN",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I am happy to tell them about my classmates.",
+     "role": "STEVEN",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Good. \"I have difficulties in my studies.\" Is this true for you?",
+     "role": "HOST",
+     "voice": "en-US-EmmaMultilingualNeural"
+    },
+    {
+     "text": "Yes, I feel stressed sometimes.",
+     "role": "TOM",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "There are many exams.",
+     "role": "STEVEN",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "But I still enjoy my school life.",
+     "role": "STEVEN",
+     "voice": "en-US-GuyNeural"
+    }
+   ]
+  }
+ ]
+}

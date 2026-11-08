@@ -1,0 +1,488 @@
+{
+ "lessons": [
+  {
+   "key": "U04_Lesson1",
+   "no": "Lesson 1",
+   "title": "My family photo",
+   "title_zh": "My family photo",
+   "kind": "对话",
+   "lines": [
+    {
+     "text": "Look. This is my family photo. These are my family members.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Your father is handsome. What does he do?",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "He is a teacher. I talk to him about everything.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Is the lady in a qipao your mother?",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "That's right! She is a doctor. She is always ready to help people in need.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Are these your grandparents?",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Yes. My grandpa likes to cook and my grandma likes to plant flowers.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Who is that little girl beside you?",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "She is my sister. Her name is Li Meng.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "How old is she?",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "She is eight years old. She likes to sing and dance.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "She is a lovely girl. You have a happy family.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U04_Lesson2",
+   "no": "Lesson 2",
+   "title": "A family picnic",
+   "title_zh": "A family picnic",
+   "kind": "叙述短文",
+   "lines": [
+    {
+     "text": "I'm Jenny.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "There are six members in my family: my mum, my dad, my brother Bob, my sister Lynn, Rover, and me.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "It is sunny today. We are going on a picnic.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Rover is with us, too.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "We bring lots of fruits and vegetables.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "I also have some cookies for Rover.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Now we are by the lake.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "My mum is making a salad.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "I'm putting the food and drinks on a tablecloth.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "My dad is making sandwiches.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "What is Rover doing? Look out!",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "He is watching the meat. He wants to steal it.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "What are Bob and Lynn doing over there? They are quietly painting pictures.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "We are having a good time together.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    }
+   ]
+  },
+  {
+   "key": "U04_Lesson3",
+   "no": "Lesson 3",
+   "title": "Grandma’s birthday party",
+   "title_zh": "Grandma’s birthday party",
+   "kind": "叙述短文",
+   "lines": [
+    {
+     "text": "Today is my grandma's birthday.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "My mother got her a special gift.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Only I know what it is.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "My mother and Aunt Jane are cooking in the kitchen.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "My aunt asks me, “What is the gift for Grandma?”",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "But I don't tell her.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "My grandpa, my uncle, and my father are talking and laughing.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "When I walk by, they ask, “What is Grandma's present?”",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "But I just smile and walk away.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "My brother is setting the table.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "My sister and my cousin are playing games.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "They look at me and say, “Please tell us!”",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "But I point to Grandma and say, “It's a secret!”",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "At the end of the evening, my grandma opens many gifts.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Finally, my mother brings her a big box.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "The box is moving!",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "When she opens it, a little dog jumps out.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Grandma says, “She's so tiny. Hey, I'll name her Tiny!”",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Tiny runs around the room.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Everyone thinks she's so cute!",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "And Grandma is very happy.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U04_Lesson4",
+   "no": "Lesson 4",
+   "title": "A birthday card",
+   "title_zh": "A birthday card",
+   "kind": "叙述短文、诗与谜语",
+   "lines": [
+    {
+     "text": "Li Ming is making a birthday card for his grandpa.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "He uses paper and crayons to make the card.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "He has a picture of his family on the front cover.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "The family members are writing something for Grandpa in the card.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "I am writing a poem for Grandpa.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Roses are red and the sky is blue.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "You are a great grandpa and I love you.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Happy Birthday!",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Love, Li Ming",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I am writing a riddle for Grandpa.",
+     "role": "LI MENG",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Happy Birthday, Grandpa!",
+     "role": "LI MENG",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Have a wonderful birthday.",
+     "role": "LI MENG",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Do you like your birthday present?",
+     "role": "LI MENG",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "It's small and soft.",
+     "role": "LI MENG",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "It says, “Meow, Meow!”",
+     "role": "LI MENG",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "What is it?",
+     "role": "LI MENG",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Li Meng",
+     "role": "LI MENG",
+     "voice": "en-US-JennyNeural"
+    }
+   ]
+  },
+  {
+   "key": "U04_Lesson5",
+   "no": "Lesson 5",
+   "title": "I love my family",
+   "title_zh": "I love my family",
+   "kind": "叙述短文",
+   "lines": [
+    {
+     "text": "Hello! I'm Wang Mei.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "I have a big, happy family.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "This is my mother. Her name is Guo Yan.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "She is a saleswoman at a supermarket. She works hard.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "My father is a writer. His name is Wang Hui. He writes good stories.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "This is Wang Hao. He is my brother. He is a policeman. He is always busy.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "We all love to spend time together.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "We usually visit my grandparents on weekends.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "I can meet my aunts, uncles, and cousins there.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "We are making dumplings.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "We have a lot of fun together!",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "We care about one another in my family.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "I love my family.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U04_CX",
+   "no": "Understanding cultures",
+   "title": "Chinese and English names",
+   "title_zh": "中文名与英文名（单元拓展）",
+   "kind": "短文 · Lisa Baker（课件可见片段）",
+   "lines": [
+    {
+     "text": "In English, your given name is before your family name, but in Chinese, your family name goes first.",
+     "role": "LISA",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "My name is Lisa Baker.",
+     "role": "LISA",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "I have a big family.",
+     "role": "LISA",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "My dad is from America and my mum is from China.",
+     "role": "LISA",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "I also have a Chinese name.",
+     "role": "LISA",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "It's Bei Lisha.",
+     "role": "LISA",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "My mum has two names, too.",
+     "role": "LISA",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Her Chinese name is Huang Bixia.",
+     "role": "LISA",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Her English name is Patricia Baker.",
+     "role": "LISA",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  }
+ ]
+}

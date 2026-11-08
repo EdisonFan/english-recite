@@ -1,0 +1,368 @@
+{
+ "lessons": [
+  {
+   "key": "U02_Lesson1",
+   "no": "Lesson 1",
+   "title": "How do you like English",
+   "title_zh": "How do you like English",
+   "kind": "对话",
+   "lines": [
+    {
+     "text": "It's good to see you again, Li Jing.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Same here. Long time no see, Li Ming!",
+     "role": "LI JING",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Wow! You are amazing. Your English is very good now. How do you like English?",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I like it very much. But some English words are long and difficult.",
+     "role": "LI JING",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "That's true. Here is a tip. We can look for short words in a long word.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Can you give me an example?",
+     "role": "LI JING",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Sure. You know the meaning of class and room. What does classroom mean?",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I got it! Two short words make a long one. That's helpful and fun!",
+     "role": "LI JING",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Good for you! Let's look for more examples.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    }
+   ]
+  },
+  {
+   "key": "U02_Lesson2",
+   "no": "Lesson 2",
+   "title": "Amazing English",
+   "title_zh": "Amazing English",
+   "kind": "说明短文",
+   "lines": [
+    {
+     "text": "There are only 26 letters in English, but the 26 letters can make more than one million words.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Look at this word: level. You can read it left to right or right to left -- it's the same word!",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "The word therein has ten words in it.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "You don't even need to move any letters around. How many words can you find?",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Do you know the meaning of the phrase a piece of cake? It means easy.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "This sentence uses all 26 letters: The quick brown fox jumps over the lazy dog.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "There are many more amazing facts about English. Have fun with English!",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U02_Lesson3",
+   "no": "Lesson 3",
+   "title": "Food words are interesting",
+   "title_zh": "Food words are interesting",
+   "kind": "两段对话",
+   "lines": [
+    {
+     "text": "Mum, Jack is coming over this evening.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "OK. What would you like for dinner?",
+     "role": "MUM",
+     "voice": "en-US-EmmaMultilingualNeural"
+    },
+    {
+     "text": "I would like some meat, potatoes and rice.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I'd like some noodles and a glass of juice.",
+     "role": "JACK",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Shall we have hot pot?",
+     "role": "MUM",
+     "voice": "en-US-EmmaMultilingualNeural"
+    },
+    {
+     "text": "Hooray!",
+     "role": "JACK",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Li Ming and Jack are at a supermarket.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "What would you like for hotpot, Jack?",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I would like some vegetables and meat. Look! Here are cabbages, eggplants, and mushrooms.",
+     "role": "JACK",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Let's take some, but I don't think we need eggplants. Hmm... Jack, why does eggplant have egg in it?",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Haha! I don't know. Maybe it looks like a big egg?",
+     "role": "JACK",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "But mushrooms don't look like rooms, and vegetables don't look like tables.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "You got me, Li Ming. But I know a hot pot is hot.",
+     "role": "JACK",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "True. Do you know its name is from Chinese?",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Interesting! I know tofu is from Chinese, too.",
+     "role": "JACK",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "That's correct, and we need some tofu for our hot pot.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    }
+   ]
+  },
+  {
+   "key": "U02_Lesson4",
+   "no": "Lesson 4",
+   "title": "Colours and feelings",
+   "title_zh": "Colours and feelings",
+   "kind": "对话",
+   "lines": [
+    {
+     "text": "Hi, Jenny! I am listening to an English song. In the song, there is a line. It says, “I feel blue”. How can you feel a colour?",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "That's a good question, Li Ming. In English, some colour words can show people's feelings. Blue can mean “sad”, green “sick”, yellow “scared”, and red “angry”.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Wow!",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Thank you, Jenny.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "In China, red is a happy colour.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I like to wear red clothes.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "It makes me feel good.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "My favourite colour is blue.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Blue doesn't make me feel sad.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I like to swim in the blue ocean and it makes me feel cool.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    }
+   ]
+  },
+  {
+   "key": "U02_Lesson5",
+   "no": "Lesson 5",
+   "title": "Tips for learning English",
+   "title_zh": "Tips for learning English",
+   "kind": "短文",
+   "lines": [
+    {
+     "text": "My name is Li Hong. I'm in Grade 7.",
+     "role": "LI HONG",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "I am from Shijiazhuang. I like learning English.",
+     "role": "LI HONG",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "I hope to become a good English learner.",
+     "role": "LI HONG",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "But I am afraid of speaking English in public. That makes me nervous.",
+     "role": "LI HONG",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "My English teacher, Ms Liu, gives me some tips.",
+     "role": "LI HONG",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "A speaking partner is good for your learning!",
+     "role": "LI HONG",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Practice your spoken English with your partner.",
+     "role": "LI HONG",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Don't be afraid to make mistakes!",
+     "role": "LI HONG",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Sometimes you may make silly mistakes. That's OK.",
+     "role": "LI HONG",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "English songs can also help!",
+     "role": "LI HONG",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Listen to English songs and write down the words.",
+     "role": "LI HONG",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "You can enjoy singing along with the music. It can make you confident!",
+     "role": "LI HONG",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U02_CX",
+   "no": "Understanding cultures",
+   "title": "British or American English",
+   "title_zh": "British or American English",
+   "kind": "说明短文",
+   "lines": [
+    {
+     "text": "Many people are learning English.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "However, British English and American English are different in some ways.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Let's take a look.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Americans use “-er” instead of “-re”, such as meter and center.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "They do not have “u” in “-our”, like color instead of colour.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "The British and Americans use different words for food, clothing, and other things.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "For example, the British take a cab, but Americans take a taxi.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "There are differences between British English and American English, but people can understand both.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  }
+ ]
+}
