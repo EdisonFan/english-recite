@@ -98,6 +98,12 @@ def zh_wrap(s, per=22):
     if len(s) <= per:
         return s
     n = max(per, (len(s) + 1) // 2)
+    # 均分点附近优先在空格/标点后断行，避免把英文单词从中间劈开
+    lo, hi = max(per, n - 12), min(len(s) - 1, n + 12)
+    cuts = [j for j in range(lo, hi + 1)
+            if s[j - 1] in " \t，。！？；：、,.!?;:）」』”’"]
+    if cuts:
+        n = min(cuts, key=lambda j: abs(j - n))
     return s[:n] + r"\N" + s[n:]
 
 
