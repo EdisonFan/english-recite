@@ -77,17 +77,25 @@ jobs:
           path: results/7a/video/
       - name: 自检 36 课
         run: |
-          set -e
+          set -o pipefail
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           python3 -m pip install --quiet Pillow
-          python3 -u tasks/7a/自检.py
+          python3 -u tasks/7a/自检.py 2>&1 | tee results/7a/自检报告.txt
+      - name: 失败也回传自检报告
+        if: always()
+        run: |
+          set +e
+          git config user.name "ci-7a"; git config user.email "ci-7a@local"
+          git add -f results/7a/自检报告.txt
+          git commit -m "ci(7a): 自检报告（含失败明细）" 2>&1 | tail -2
+          git push 2>&1 | tail -2
       - name: 铺到七上正式目录并写回仓库
         run: |
           set -e
           python3 -u tasks/7a/入库.py
           git config user.name "ci-7a"
           git config user.email "ci-7a@local"
-          git add -f "冀教版/冀教版七年级英语上册(2024秋版)" results/7a
+          git add -f "冀教版/冀教版七年级英语上册(2024秋版)"
           git commit -m "feat(7a): 36 课定稿版式重做（云端 TTS+定稿渲染+双封面）" || echo "无变化"
           git push
           echo "== 七上正式目录文件数 =="

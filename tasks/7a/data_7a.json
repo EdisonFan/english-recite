@@ -364,7 +364,7 @@
    "unit": 2,
    "no": "Lesson 1",
    "title": "How do you like English",
-   "title_zh": "How do you like English",
+   "title_zh": "你觉得英语怎么样？",
    "kind": "对话",
    "en": [
     "It's good to see you again, Li Jing.",
@@ -394,7 +394,7 @@
    "unit": 2,
    "no": "Lesson 2",
    "title": "Amazing English",
-   "title_zh": "Amazing English",
+   "title_zh": "奇妙的英语",
    "kind": "说明短文",
    "en": [
     "There are only 26 letters in English, but the 26 letters can make more than one million words.",
@@ -420,7 +420,7 @@
    "unit": 2,
    "no": "Lesson 3",
    "title": "Food words are interesting",
-   "title_zh": "Food words are interesting",
+   "title_zh": "食物词语真有趣",
    "kind": "两段对话",
    "en": [
     "Mum, Jack is coming over this evening.",
@@ -464,7 +464,7 @@
    "unit": 2,
    "no": "Lesson 4",
    "title": "Colours and feelings",
-   "title_zh": "Colours and feelings",
+   "title_zh": "颜色与心情",
    "kind": "对话",
    "en": [
     "Hi, Jenny! I am listening to an English song. In the song, there is a line. It says, “I feel blue”. How can you feel a colour?",
@@ -496,7 +496,7 @@
    "unit": 2,
    "no": "Lesson 5",
    "title": "Tips for learning English",
-   "title_zh": "Tips for learning English",
+   "title_zh": "学英语的小窍门",
    "kind": "短文",
    "en": [
     "My name is Li Hong. I'm in Grade 7.",
@@ -532,7 +532,7 @@
    "unit": 2,
    "no": "Understanding cultures",
    "title": "British or American English",
-   "title_zh": "British or American English",
+   "title_zh": "英式英语还是美式英语（单元拓展）",
    "kind": "说明短文",
    "en": [
     "Many people are learning English.",
@@ -560,7 +560,7 @@
    "unit": 3,
    "no": "Lesson 1",
    "title": "Me and my body",
-   "title_zh": "Me and my body",
+   "title_zh": "我和我的身体",
    "kind": "叙述短文、对话与歌谣",
    "en": [
     "Hello! My name is Robin. I am a robot.",
@@ -704,7 +704,7 @@
    "unit": 3,
    "no": "Lesson 2",
    "title": "How do you feel",
-   "title_zh": "How do you feel",
+   "title_zh": "你感觉怎么样？",
    "kind": "对话",
    "en": [
     "Hi, Danny, What's the matter?",
@@ -732,7 +732,7 @@
    "unit": 3,
    "no": "Lesson 3",
    "title": "We all look different",
-   "title_zh": "We all look different",
+   "title_zh": "我们长得都不一样",
    "kind": "叙述短文",
    "en": [
     "I'm Li Ming. I am twelve years old.",
@@ -768,7 +768,7 @@
    "unit": 3,
    "no": "Lesson 4",
    "title": "What do you like to do",
-   "title_zh": "What do you like to do",
+   "title_zh": "你喜欢做什么？",
    "kind": "叙述短文",
    "en": [
     "There is an old saying: A happy child has a hobby. And it is true.",
@@ -804,7 +804,7 @@
    "unit": 3,
    "no": "Lesson 5",
    "title": "About-me card",
-   "title_zh": "About-me card",
+   "title_zh": "我的自我介绍卡",
    "kind": "信息卡片与表达列表",
    "en": [
     "Name: Jenny Smith",
@@ -892,7 +892,7 @@
    "unit": 4,
    "no": "Lesson 1",
    "title": "My family photo",
-   "title_zh": "My family photo",
+   "title_zh": "我的全家福",
    "kind": "对话",
    "en": [
     "Look. This is my family photo. These are my family members.",
@@ -928,7 +928,7 @@
    "unit": 4,
    "no": "Lesson 2",
    "title": "A family picnic",
-   "title_zh": "A family picnic",
+   "title_zh": "一次家庭野餐",
    "kind": "叙述短文",
    "en": [
     "I'm Jenny.",
@@ -968,7 +968,7 @@
    "unit": 4,
    "no": "Lesson 3",
    "title": "Grandma’s birthday party",
-   "title_zh": "Grandma’s birthday party",
+   "title_zh": "奶奶的生日聚会",
    "kind": "叙述短文",
    "en": [
     "Today is my grandma's birthday.",
@@ -1022,7 +1022,7 @@
    "unit": 4,
    "no": "Lesson 4",
    "title": "A birthday card",
-   "title_zh": "A birthday card",
+   "title_zh": "一张生日贺卡",
    "kind": "叙述短文、诗与谜语",
    "en": [
     "Li Ming is making a birthday card for his grandpa.",
@@ -1068,7 +1068,7 @@
    "unit": 4,
    "no": "Lesson 5",
    "title": "I love my family",
-   "title_zh": "I love my family",
+   "title_zh": "我爱我的家",
    "kind": "叙述短文",
    "en": [
     "Hello! I'm Wang Mei.",
@@ -1136,7 +1136,7 @@
    "unit": 5,
    "no": "Lesson 1",
    "title": "I'd like to have a pet",
-   "title_zh": "I'd like to have a pet",
+   "title_zh": "我想养只宠物",
    "kind": "对话",
    "en": [
     "Look, Jenny! A little tiger is jumping off the sofa!",
@@ -1164,7 +1164,7 @@
    "unit": 5,
    "no": "Lesson 2",
    "title": "The rhino and the egret",
-   "title_zh": "The rhino and the egret",
+   "title_zh": "犀牛与白鹭",
    "kind": "说明短文",
    "en": [
     "Do you think different animals can live together?",
@@ -1200,7 +1200,7 @@
    "unit": 5,
    "no": "Lesson 3",
    "title": "At the zoo",
-   "title_zh": "At the zoo",
+   "title_zh": "在动物园",
    "kind": "对话",
    "en": [
     "Let's go and see the giraffes first.",
@@ -1232,7 +1232,7 @@
    "unit": 5,
    "no": "Lesson 4",
    "title": "My favourite animal",
-   "title_zh": "My favourite animal",
+   "title_zh": "我最喜欢的动物",
    "kind": "两份动物报告",
    "en": [
     "My favourite animal is the panda.",
@@ -1276,7 +1276,7 @@
    "unit": 5,
    "no": "Lesson 5",
    "title": "Save the tigers",
-   "title_zh": "Save the tigers",
+   "title_zh": "拯救老虎",
    "kind": "说明短文",
    "en": [
     "The tiger is a popular animal in the world.",
@@ -1374,7 +1374,7 @@
    "unit": 6,
    "no": "Lesson 1",
    "title": "On the way to the bookstore",
-   "title_zh": "On the way to the bookstore",
+   "title_zh": "去书店的路上",
    "kind": "对话",
    "en": [
     "It's Saturday afternoon.",
@@ -1418,7 +1418,7 @@
    "unit": 6,
    "no": "Lesson 2",
    "title": "At the museum",
-   "title_zh": "At the museum",
+   "title_zh": "在博物馆",
    "kind": "对话",
    "en": [
     "Li Ming and Jack are at the museum.",
@@ -1454,7 +1454,7 @@
    "unit": 6,
    "no": "Lesson 3",
    "title": "Our shopping list",
-   "title_zh": "Our shopping list",
+   "title_zh": "我们的购物清单",
    "kind": "对话",
    "en": [
     "Li Meng! Li Ming! Are you ready to go?",
@@ -1490,7 +1490,7 @@
    "unit": 6,
    "no": "Lesson 4",
    "title": "What would you like",
-   "title_zh": "What would you like",
+   "title_zh": "你想要点什么？",
    "kind": "餐厅对话",
    "en": [
     "It's lunchtime. Wang Mei and Li Lin are at a restaurant.",
@@ -1532,7 +1532,7 @@
    "unit": 6,
    "no": "Lesson 5",
    "title": "My favourite place",
-   "title_zh": "My favourite place",
+   "title_zh": "我最爱的地方",
    "kind": "三份人物短文",
    "en": [
     "The park is a nice place.",
@@ -1582,7 +1582,7 @@
    "unit": 6,
    "no": "Understanding cultures",
    "title": "Museums around the world",
-   "title_zh": "Museums around the world",
+   "title_zh": "世界各地的博物馆（单元拓展）",
    "kind": "导游解说与说明短文",
    "en": [
     "Hello, everyone! Get ready for an exciting tour to three world-famous museums. Let's go!",

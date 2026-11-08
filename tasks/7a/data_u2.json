@@ -4,7 +4,7 @@
    "key": "U02_Lesson1",
    "no": "Lesson 1",
    "title": "How do you like English",
-   "title_zh": "How do you like English",
+   "title_zh": "你觉得英语怎么样？",
    "kind": "对话",
    "lines": [
     {
@@ -58,7 +58,7 @@
    "key": "U02_Lesson2",
    "no": "Lesson 2",
    "title": "Amazing English",
-   "title_zh": "Amazing English",
+   "title_zh": "奇妙的英语",
    "kind": "说明短文",
    "lines": [
     {
@@ -102,7 +102,7 @@
    "key": "U02_Lesson3",
    "no": "Lesson 3",
    "title": "Food words are interesting",
-   "title_zh": "Food words are interesting",
+   "title_zh": "食物词语真有趣",
    "kind": "两段对话",
    "lines": [
     {
@@ -191,7 +191,7 @@
    "key": "U02_Lesson4",
    "no": "Lesson 4",
    "title": "Colours and feelings",
-   "title_zh": "Colours and feelings",
+   "title_zh": "颜色与心情",
    "kind": "对话",
    "lines": [
     {
@@ -250,7 +250,7 @@
    "key": "U02_Lesson5",
    "no": "Lesson 5",
    "title": "Tips for learning English",
-   "title_zh": "Tips for learning English",
+   "title_zh": "学英语的小窍门",
    "kind": "短文",
    "lines": [
     {
@@ -319,7 +319,7 @@
    "key": "U02_CX",
    "no": "Understanding cultures",
    "title": "British or American English",
-   "title_zh": "British or American English",
+   "title_zh": "英式英语还是美式英语（单元拓展）",
    "kind": "说明短文",
    "lines": [
     {

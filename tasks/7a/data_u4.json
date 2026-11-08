@@ -4,7 +4,7 @@
    "key": "U04_Lesson1",
    "no": "Lesson 1",
    "title": "My family photo",
-   "title_zh": "My family photo",
+   "title_zh": "我的全家福",
    "kind": "对话",
    "lines": [
     {
@@ -73,7 +73,7 @@
    "key": "U04_Lesson2",
    "no": "Lesson 2",
    "title": "A family picnic",
-   "title_zh": "A family picnic",
+   "title_zh": "一次家庭野餐",
    "kind": "叙述短文",
    "lines": [
     {
@@ -152,7 +152,7 @@
    "key": "U04_Lesson3",
    "no": "Lesson 3",
    "title": "Grandma’s birthday party",
-   "title_zh": "Grandma’s birthday party",
+   "title_zh": "奶奶的生日聚会",
    "kind": "叙述短文",
    "lines": [
     {
@@ -266,7 +266,7 @@
    "key": "U04_Lesson4",
    "no": "Lesson 4",
    "title": "A birthday card",
-   "title_zh": "A birthday card",
+   "title_zh": "一张生日贺卡",
    "kind": "叙述短文、诗与谜语",
    "lines": [
     {
@@ -360,7 +360,7 @@
    "key": "U04_Lesson5",
    "no": "Lesson 5",
    "title": "I love my family",
-   "title_zh": "I love my family",
+   "title_zh": "我爱我的家",
    "kind": "叙述短文",
    "lines": [
     {

@@ -4,7 +4,7 @@
    "key": "U06_Lesson1",
    "no": "Lesson 1",
    "title": "On the way to the bookstore",
-   "title_zh": "On the way to the bookstore",
+   "title_zh": "去书店的路上",
    "kind": "对话",
    "lines": [
     {
@@ -93,7 +93,7 @@
    "key": "U06_Lesson2",
    "no": "Lesson 2",
    "title": "At the museum",
-   "title_zh": "At the museum",
+   "title_zh": "在博物馆",
    "kind": "对话",
    "lines": [
     {
@@ -162,7 +162,7 @@
    "key": "U06_Lesson3",
    "no": "Lesson 3",
    "title": "Our shopping list",
-   "title_zh": "Our shopping list",
+   "title_zh": "我们的购物清单",
    "kind": "对话",
    "lines": [
     {
@@ -231,7 +231,7 @@
    "key": "U06_Lesson4",
    "no": "Lesson 4",
    "title": "What would you like",
-   "title_zh": "What would you like",
+   "title_zh": "你想要点什么？",
    "kind": "餐厅对话",
    "lines": [
     {
@@ -315,7 +315,7 @@
    "key": "U06_Lesson5",
    "no": "Lesson 5",
    "title": "My favourite place",
-   "title_zh": "My favourite place",
+   "title_zh": "我最爱的地方",
    "kind": "三份人物短文",
    "lines": [
     {
@@ -419,7 +419,7 @@
    "key": "U06_CX",
    "no": "Understanding cultures",
    "title": "Museums around the world",
-   "title_zh": "Museums around the world",
+   "title_zh": "世界各地的博物馆（单元拓展）",
    "kind": "导游解说与说明短文",
    "lines": [
     {

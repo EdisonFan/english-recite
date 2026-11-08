@@ -4,7 +4,7 @@
    "key": "U03_Lesson1",
    "no": "Lesson 1",
    "title": "Me and my body",
-   "title_zh": "Me and my body",
+   "title_zh": "我和我的身体",
    "kind": "叙述短文、对话与歌谣",
    "lines": [
     {
@@ -343,7 +343,7 @@
    "key": "U03_Lesson2",
    "no": "Lesson 2",
    "title": "How do you feel",
-   "title_zh": "How do you feel",
+   "title_zh": "你感觉怎么样？",
    "kind": "对话",
    "lines": [
     {
@@ -392,7 +392,7 @@
    "key": "U03_Lesson3",
    "no": "Lesson 3",
    "title": "We all look different",
-   "title_zh": "We all look different",
+   "title_zh": "我们长得都不一样",
    "kind": "叙述短文",
    "lines": [
     {
@@ -461,7 +461,7 @@
    "key": "U03_Lesson4",
    "no": "Lesson 4",
    "title": "What do you like to do",
-   "title_zh": "What do you like to do",
+   "title_zh": "你喜欢做什么？",
    "kind": "叙述短文",
    "lines": [
     {
@@ -530,7 +530,7 @@
    "key": "U03_Lesson5",
    "no": "Lesson 5",
    "title": "About-me card",
-   "title_zh": "About-me card",
+   "title_zh": "我的自我介绍卡",
    "kind": "信息卡片与表达列表",
    "lines": [
     {

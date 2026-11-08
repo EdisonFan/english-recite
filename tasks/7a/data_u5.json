@@ -4,7 +4,7 @@
    "key": "U05_Lesson1",
    "no": "Lesson 1",
    "title": "I'd like to have a pet",
-   "title_zh": "I'd like to have a pet",
+   "title_zh": "我想养只宠物",
    "kind": "对话",
    "lines": [
     {
@@ -53,7 +53,7 @@
    "key": "U05_Lesson2",
    "no": "Lesson 2",
    "title": "The rhino and the egret",
-   "title_zh": "The rhino and the egret",
+   "title_zh": "犀牛与白鹭",
    "kind": "说明短文",
    "lines": [
     {
@@ -122,7 +122,7 @@
    "key": "U05_Lesson3",
    "no": "Lesson 3",
    "title": "At the zoo",
-   "title_zh": "At the zoo",
+   "title_zh": "在动物园",
    "kind": "对话",
    "lines": [
     {
@@ -181,7 +181,7 @@
    "key": "U05_Lesson4",
    "no": "Lesson 4",
    "title": "My favourite animal",
-   "title_zh": "My favourite animal",
+   "title_zh": "我最喜欢的动物",
    "kind": "两份动物报告",
    "lines": [
     {
@@ -270,7 +270,7 @@
    "key": "U05_Lesson5",
    "no": "Lesson 5",
    "title": "Save the tigers",
-   "title_zh": "Save the tigers",
+   "title_zh": "拯救老虎",
    "kind": "说明短文",
    "lines": [
     {
