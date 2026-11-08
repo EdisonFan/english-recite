@@ -52,6 +52,7 @@ jobs:
       - name: 阶段⑤⑥ 渲染单元 ${{ matrix.unit }}（6 课）
         run: |
           set -e
+          rm -rf results/7a/video && mkdir -p results/7a/video
           python3 -u tasks/7a/渲染_7a.py --unit ${{ matrix.unit }}
       - uses: actions/upload-artifact@v4
         with:
@@ -65,6 +66,8 @@ jobs:
     timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
+      - name: 清空残留中间产物
+        run: rm -rf results/7a/audio results/7a/video && mkdir -p results/7a/audio results/7a/video
       - uses: actions/download-artifact@v4
         with:
           pattern: 7a-audio-*
