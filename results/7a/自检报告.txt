@@ -1,0 +1,41 @@
+== 七上全册自检（36 课 × 4 文件，朗读单元级点亮）==
+  audio 目录文件 73 个 / video 课目录 36 个
+  ✓ U01_Lesson1      84.2s 19句  PASS
+  ✓ U01_Lesson2      48.8s 14句  PASS
+  ✓ U01_Lesson3      59.0s 17句  PASS
+  ✓ U01_Lesson4      49.7s 13句  PASS
+  ✓ U01_Lesson5      43.2s 12句  PASS
+  ✓ U01_CX           51.1s  8句  PASS
+  ✓ U02_Lesson1      59.2s  9句  PASS
+  ✓ U02_Lesson2      48.9s  7句  PASS
+  ✓ U02_Lesson3      85.1s 16句  PASS
+  ✓ U02_Lesson4      56.8s 10句  PASS
+  ✓ U02_Lesson5      61.1s 12句  PASS
+  ✓ U02_CX           44.8s  8句  PASS
+  ✓ U03_Lesson1     216.3s 66句  PASS
+  ✓ U03_Lesson2      41.8s  8句  PASS
+  ✓ U03_Lesson3      48.4s 12句  PASS
+  ✓ U03_Lesson4      54.3s 12句  PASS
+  ✓ U03_Lesson5      49.4s 14句  PASS
+  ✓ U03_CX           76.1s 18句  PASS
+  ✓ U04_Lesson1      65.6s 12句  PASS
+  ✓ U04_Lesson2      64.8s 14句  PASS
+  ✓ U04_Lesson3      91.5s 21句  PASS
+  ✓ U04_Lesson4      63.8s 17句  PASS
+  ✓ U04_Lesson5      66.2s 13句  PASS
+  ✓ U04_CX           38.8s  9句  PASS
+  ✓ U05_Lesson1      55.7s  8句  PASS
+  ✓ U05_Lesson2      53.0s 12句  PASS
+  ✓ U05_Lesson3      49.3s 10句  PASS
+  ✓ U05_Lesson4      61.2s 16句  PASS
+  ✓ U05_Lesson5      70.2s 16句  PASS
+  ✓ U05_CX           85.9s 21句  PASS
+  ✓ U06_Lesson1      71.5s 16句  PASS
+  ✓ U06_Lesson2      69.8s 12句  PASS
+  ✓ U06_Lesson3      65.5s 12句  PASS
+  ✓ U06_Lesson4      90.3s 15句  PASS
+  ✓ U06_Lesson5      81.8s 19句  PASS
+  ✓ U06_CX          139.9s 25句  PASS
+
+✅ 通过 36/36 课
+  诊断：跨 artifact 字节差异 0/36 课（不影响成片，同源由渲染器保证）
