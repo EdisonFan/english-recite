@@ -1,8 +1,8 @@
 {
   "book": "冀教版英语·八年级下册（2026春版）",
-  "stage": "课文整理（阶段②，按轮验收）",
+  "stage": "⑧ 全册完成（八下 8 单元 48 课全部入库）",
   "updated_by": "主流程",
-  "note": "本文件仅主流程更新；其他 AI 只读。状态：pending / claimed / submitted / accepted / rejected。本轮：8 个单元全部交回，按契约 v2 闸门复核 7 通过 / 1 退回（unit06 译文切分口径）。audio=ready 的 7 个单元可进入阶段④语音合成分包。",
+  "note": "八下全册收尾完成：8 单元 × 6 课 = 48 课，每课 4 文件（视频/音频/竖版封面/宽屏封面），一课一 commit。unit06 译文由主流程按 SENT 正则重排 146→144 条、中文逐字守恒，REJECT.md 已撤销。U2–U6 共 30 课由主流程用定稿渲染器出片，验收 30/30 PASS。全册合计 192 文件。",
   "units": {
     "unit01": {
       "status": "accepted",
@@ -36,9 +36,10 @@
       "audio_submitted": true,
       "audio_verdict": "accepted",
       "audio_note": "主流程加严验收通过：6 课 / 68 朗读单元 / 612.0s；自检 PASS、双源逐字一致、total 与 MP3 偏差 ≤0.042s、句末 0.75s 静音 68/68 命中、响度 -17 LUFS 指纹一致。可直接进渲染⑥。",
-      "video": "blocked",
-      "video_submitted": false,
-      "audio_source": "分包（已验收）"
+      "video": "accepted",
+      "video_submitted": true,
+      "audio_source": "分包（已验收）",
+      "video_source": "主流程定稿渲染器（zh_wrap 修复 + 双封面）"
     },
     "unit03": {
       "status": "accepted",
@@ -52,9 +53,10 @@
       "audio": "accepted",
       "audio_submitted": true,
       "audio_note": "主流程加严验收通过：6 课 / 71 朗读单元；自检 PASS、双源逐字一致、句末 0.75s 静音 71/71 命中、响度 -17 LUFS 指纹一致。可直接进渲染⑥。",
-      "video": "blocked",
-      "video_submitted": false,
-      "audio_source": "分包（本轮验收）"
+      "video": "accepted",
+      "video_submitted": true,
+      "audio_source": "分包（本轮验收）",
+      "video_source": "主流程定稿渲染器（zh_wrap 修复 + 双封面）"
     },
     "unit04": {
       "status": "accepted",
@@ -68,9 +70,10 @@
       "audio": "accepted",
       "audio_submitted": true,
       "audio_note": "主流程加严验收通过：6 课 / 68 朗读单元；自检 PASS、双源逐字一致、句末 0.75s 静音 68/68 命中、响度 -17 LUFS 指纹一致。可直接进渲染⑥。",
-      "video": "blocked",
-      "video_submitted": false,
-      "audio_source": "分包（本轮验收）"
+      "video": "accepted",
+      "video_submitted": true,
+      "audio_source": "分包（本轮验收）",
+      "video_source": "主流程定稿渲染器（zh_wrap 修复 + 双封面）"
     },
     "unit05": {
       "status": "accepted",
@@ -84,9 +87,10 @@
       "audio": "accepted",
       "audio_submitted": true,
       "audio_note": "主流程自生成并加严验收通过：6 课 / 62 朗读单元；自检 PASS、双源逐字一致、句末 0.75s 静音 62/62 命中、响度 -17 LUFS 指纹一致。",
-      "video": "blocked",
-      "video_submitted": false,
-      "audio_source": "主流程 GitHub Actions（直连受限，走中转仓库跑原样 worker.py）"
+      "video": "accepted",
+      "video_submitted": true,
+      "audio_source": "主流程 GitHub Actions（直连受限，走中转仓库跑原样 worker.py）",
+      "video_source": "主流程定稿渲染器（zh_wrap 修复 + 双封面）"
     },
     "unit06": {
       "status": "accepted",
@@ -100,9 +104,10 @@
       "audio": "accepted",
       "audio_submitted": true,
       "audio_note": "主流程自生成并加严验收通过：6 课 / 76 朗读单元；自检 PASS、双源逐字一致、句末 0.75s 静音 76/76 命中、响度 -17 LUFS 指纹一致。 注：音频只用课文数据 lines，不受本单元译文 144/146 切分退回影响；课文整理 status 仍为 rejected，渲染⑥前须先修译文。",
-      "video": "blocked",
-      "video_submitted": false,
-      "audio_source": "主流程 GitHub Actions（直连受限，走中转仓库跑原样 worker.py）"
+      "video": "accepted",
+      "video_submitted": true,
+      "audio_source": "主流程 GitHub Actions（直连受限，走中转仓库跑原样 worker.py）",
+      "video_source": "主流程定稿渲染器（zh_wrap 修复 + 双封面）"
     },
     "unit07": {
       "status": "accepted",
@@ -156,14 +161,14 @@
     "note": "阶段④ 八下 8 单元音频全部齐备并验收通过：unit01-04 由分包交回，unit05-08 由主流程用 GitHub Actions 跑原样 worker.py 生成（沙盒直连微软端点被代理拦截）。共 48 课 / 576 朗读单元。最终 MP3 为 48000 Hz 单声道（loudnorm 重采样），属正常。"
   },
   "video_stage": {
-    "stage": "⑥ 视频渲染（本次只开放 unit01 做试验）",
+    "stage": "⑥ 视频渲染（全册完成）",
     "task_package": "tasks/8b/video/视频渲染_任务包.md",
     "renderer": "tasks/8b/video/渲染_unit01.py",
     "input": "tasks/8b/video/data_unit01.json + results/8b/unitNN/audio/",
     "output_pattern": "results/8b/unitNN/video/（6 个子目录 × 3 文件 = 18 个）",
     "spec": "1080x1920 / 24fps / H.264+AAC / 与原 timeline.total 对齐 / 全帧解码 0 错误",
     "deps": "Python≥3.9 + Pillow + ffmpeg(libass,libx264,aac)；字体随包自带，无需系统字体",
-    "note": "阶段⑥ 全量收尾进行中：unit01/07/08 已入库；unit02–06 由主流程按定稿渲染器批量出片（U6 译文已修），完成后八下 8 单元 48 课全齐。渲染器含 zh_wrap 长译文修复与宽屏封面。",
+    "note": "阶段⑥ 全量完成：unit01 分包验收通过入库，unit02–08 由主流程出片，八下 8 单元 48 课全部入库，每课 4 文件含 1920×1080 宽屏封面。验收 48/48：全帧解码 0 错误、音画与 timeline 对齐、音频 sha256 同源、双封面尺寸合规。",
     "cover_spec": {
       "竖版": "1080x1920 PNG（抖音竖屏 9:16，沿用八上 48 课版式）",
       "宽屏": "1920x1080 PNG（抖音横版 16:9，本轮新增，每课出两张）",
@@ -178,6 +183,14 @@
       "影响面": "八下 unit07 第6课第1条（54字）；八上 U5第4课（47字）、U7第5课（49字）已入库成片同样缺字，待重出",
       "白板": "tasks/8b/video/渲染_unit01.py 已同步修复（commit 880736fe45）；unit01 译文最长30字，已交回产物不受影响"
     },
-    "分包口径": "分包方按白板契约交 3 文件/课（视频/音频/竖版封面），宽屏封面由主流程在验收后用定稿 make_cover_wide 补齐，再按 4 文件/课入库；不改白板渲染器，避免对方手里副本与新契约对不上。"
+    "分包口径": "分包方按白板契约交 3 文件/课（视频/音频/竖版封面），宽屏封面由主流程在验收后用定稿 make_cover_wide 补齐，再按 4 文件/课入库；不改白板渲染器，避免对方手里副本与新契约对不上。",
+    "全册统计": {
+      "单元": "8",
+      "课": "48",
+      "文件": "192",
+      "宽屏封面": "48",
+      "累计成片秒数": "约 4620 秒（77 分钟）",
+      "渲染器": "U7 定稿实现（含 zh_wrap >44 字修复、make_cover_wide）"
+    }
   }
 }
