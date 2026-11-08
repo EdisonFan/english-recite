@@ -6,34 +6,32 @@ permissions:
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 15
+    timeout-minutes: 20
     steps:
       - uses: actions/checkout@v4
-      - name: Probe (collect everything, never fail-fast)
+      - name: Install deps (timed)
         run: |
           set +e
+          T0=$(date +%s)
+          sudo apt-get update -qq >/dev/null 2>&1
+          sudo apt-get install -y -qq ffmpeg fonts-wqy-microhei >/dev/null 2>&1
+          T1=$(date +%s)
+          pip install --quiet Pillow 2>&1 | tail -2
+          T2=$(date +%s)
           mkdir -p tmp/probe
-          {
-            echo "== runner =="
-            echo "nproc=$(nproc)"
-            free -h | head -2
-            df -h / | tail -1
-            echo "ffmpeg: $(ffmpeg -version 2>&1 | head -1)"
-            echo "libass_count=$(ffmpeg -hide_banner -filters 2>/dev/null | grep -cE ' (ass|subtitles) ')"
-            echo "Pillow: $(python3 -c 'import PIL;print(PIL.__version__)' 2>&1)"
-            echo "cjk_fonts_before=$(fc-list :lang=zh 2>/dev/null | wc -l)"
-            if [ "$(fc-list :lang=zh 2>/dev/null | wc -l)" -lt 1 ]; then
-              echo ">> installing fonts-wqy-microhei"
-              sudo apt-get update -qq && sudo apt-get install -y -qq fonts-wqy-microhei
-              sudo fc-cache -f
-              echo "apt_exit=$?"
-            fi
-            echo "cjk_fonts_after=$(fc-list :lang=zh 2>/dev/null | wc -l)"
-            echo "font_match=$(fc-match -f '%{file}' ':lang=zh' 2>/dev/null)"
-            echo "== private checkout =="
-            ls -lh "冀教版/冀教版七年级英语上册(2024秋版)/第一单元/第一课/" 2>&1
-            echo "== ASS smoke =="
-            cat > /tmp/t.ass <<'ASS'
+          echo "apt_seconds=$((T1-T0))" > tmp/probe/env.txt
+          echo "pip_seconds=$((T2-T1))" >> tmp/probe/env.txt
+          echo "nproc=$(nproc)" >> tmp/probe/env.txt
+          echo "ffmpeg: $(ffmpeg -version 2>&1 | head -1)" >> tmp/probe/env.txt
+          echo "libass_count=$(ffmpeg -hide_banner -filters 2>/dev/null | grep -cE ' (ass|subtitles) ')" >> tmp/probe/env.txt
+          echo "Pillow: $(python3 -c 'import PIL;print(PIL.__version__)' 2>&1)" >> tmp/probe/env.txt
+          echo "cjk_fonts=$(fc-list :lang=zh 2>/dev/null | wc -l)" >> tmp/probe/env.txt
+          echo "wqy=$(fc-list 2>/dev/null | grep -ci 'wenquanyi\|micro hei')" >> tmp/probe/env.txt
+      - name: ASS smoke test (timed)
+        run: |
+          set +e
+          T0=$(date +%s)
+          cat > /tmp/t.ass <<'ASS'
           [Script Info]
           ScriptType: v4.00+
           PlayResX: 1080
@@ -46,26 +44,18 @@ jobs:
           Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
           Dialogue: 0,0:00:00.00,0:00:03.00,Zh,,0,0,0,,逐句点亮 · 中文译文条 · 蓝竖条
           ASS
-            echo "ass_bytes=$(stat -c%s /tmp/t.ass 2>&1)"
-            ffmpeg -y -loglevel error -f lavfi -i color=c=0xE7F2E4:s=1080x1920:r=24:d=3               -f lavfi -i anullsrc=r=44100:cl=mono               -vf "ass=/tmp/t.ass,format=yuv420p"               -c:v libx264 -preset ultrafast -crf 24 -c:a aac -b:a 64k -t 3 -shortest               -movflags +faststart tmp/probe/subtitle_test.mp4
-            echo "ffmpeg_exit=$?"
-            echo "smoke_bytes=$(stat -c%s tmp/probe/subtitle_test.mp4 2>&1)"
-            ffmpeg -v error -i tmp/probe/subtitle_test.mp4 -f null - 2>&1 | head -3
-            echo "decode_exit=${PIPESTATUS[0]}"
-            echo "== git identity =="
-            git config user.name "ci-probe"
-            git config user.email "ci-probe@local"
-            git status --short | head -10
-          } > tmp/probe/env.txt 2>&1
-          echo "probe_done" >> tmp/probe/env.txt
+          ffmpeg -y -loglevel error -f lavfi -i color=c=0xE7F2E4:s=1080x1920:r=24:d=3             -f lavfi -i anullsrc=r=44100:cl=mono             -vf "ass=/tmp/t.ass,format=yuv420p"             -c:v libx264 -preset ultrafast -crf 24 -c:a aac -b:a 64k -t 3 -shortest             -movflags +faststart tmp/probe/subtitle_test.mp4 2>tmp/probe/ffmpeg_err.txt
+          T1=$(date +%s)
+          echo "render_seconds=$((T1-T0))" >> tmp/probe/env.txt
+          echo "ffmpeg_exit=$?" >> tmp/probe/env.txt
+          echo "smoke_bytes=$(stat -c%s tmp/probe/subtitle_test.mp4 2>&1)" >> tmp/probe/env.txt
+          ffmpeg -v error -i tmp/probe/subtitle_test.mp4 -f null - 2>&1 | head -3 >> tmp/probe/env.txt
+          echo "ass_stderr=$(cat tmp/probe/ffmpeg_err.txt | head -3)" >> tmp/probe/env.txt
       - name: Push report (always)
         if: always()
         run: |
           set +e
-          git config user.name "ci-probe"
-          git config user.email "ci-probe@local"
+          git config user.name "ci-probe"; git config user.email "ci-probe@local"
           git add -f tmp/probe
-          git commit -m "ci: probe report v3" 2>&1
-          echo "commit_exit=$?"
-          git push 2>&1
-          echo "push_exit=$?"
+          git commit -m "ci: probe report v4" 2>&1
+          git push 2>&1 | tail -3
