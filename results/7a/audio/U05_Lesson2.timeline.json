@@ -1,0 +1,82 @@
+{
+  "key": "U05_Lesson2",
+  "no": "Lesson 2",
+  "title": "The rhino and the egret",
+  "title_zh": "The rhino and the egret",
+  "kind": "说明短文",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 4.3740000000000006,
+      "role": "NARRATOR",
+      "text": "Do you think different animals can live together?"
+    },
+    {
+      "start": 4.3740000000000006,
+      "end": 7.1160000000000005,
+      "role": "NARRATOR",
+      "text": "Some can!"
+    },
+    {
+      "start": 7.1160000000000005,
+      "end": 10.458,
+      "role": "NARRATOR",
+      "text": "Here is a good example."
+    },
+    {
+      "start": 10.458,
+      "end": 14.688,
+      "role": "NARRATOR",
+      "text": "The rhino and the egret are a good team."
+    },
+    {
+      "start": 14.688,
+      "end": 18.558,
+      "role": "NARRATOR",
+      "text": "One is big and the other is small."
+    },
+    {
+      "start": 18.558,
+      "end": 23.004,
+      "role": "NARRATOR",
+      "text": "The rhino lets the egret sit on its back."
+    },
+    {
+      "start": 23.003999999999998,
+      "end": 26.009999999999998,
+      "role": "NARRATOR",
+      "text": "Are they having fun?"
+    },
+    {
+      "start": 26.009999999999998,
+      "end": 30.383999999999997,
+      "role": "NARRATOR",
+      "text": "Maybe, but they are also helping each other."
+    },
+    {
+      "start": 30.384,
+      "end": 35.742,
+      "role": "NARRATOR",
+      "text": "The egret cleans the rhino's skin to help it stay healthy."
+    },
+    {
+      "start": 35.742,
+      "end": 41.699999999999996,
+      "role": "NARRATOR",
+      "text": "It also makes sounds to tell the rhino about dangerous things nearby."
+    },
+    {
+      "start": 41.699999999999996,
+      "end": 47.37,
+      "role": "NARRATOR",
+      "text": "The rhino helps the egret get food. How?"
+    },
+    {
+      "start": 47.37,
+      "end": 53.016,
+      "role": "NARRATOR",
+      "text": "It scares small insects in the grass, and the egret eats them."
+    }
+  ],
+  "total": 53.016
+}

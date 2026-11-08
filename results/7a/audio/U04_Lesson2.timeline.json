@@ -1,0 +1,94 @@
+{
+  "key": "U04_Lesson2",
+  "no": "Lesson 2",
+  "title": "A family picnic",
+  "title_zh": "A family picnic",
+  "kind": "叙述短文",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 2.622,
+      "role": "JENNY",
+      "text": "I'm Jenny."
+    },
+    {
+      "start": 2.622,
+      "end": 11.628,
+      "role": "JENNY",
+      "text": "There are six members in my family: my mum, my dad, my brother Bob, my sister Lynn, Rover, and me."
+    },
+    {
+      "start": 11.628,
+      "end": 17.154,
+      "role": "JENNY",
+      "text": "It is sunny today. We are going on a picnic."
+    },
+    {
+      "start": 17.154,
+      "end": 20.808,
+      "role": "JENNY",
+      "text": "Rover is with us, too."
+    },
+    {
+      "start": 20.808,
+      "end": 24.918,
+      "role": "JENNY",
+      "text": "We bring lots of fruits and vegetables."
+    },
+    {
+      "start": 24.918,
+      "end": 28.884,
+      "role": "JENNY",
+      "text": "I also have some cookies for Rover."
+    },
+    {
+      "start": 28.884,
+      "end": 32.129999999999995,
+      "role": "JENNY",
+      "text": "Now we are by the lake."
+    },
+    {
+      "start": 32.13,
+      "end": 35.688,
+      "role": "JENNY",
+      "text": "My mum is making a salad."
+    },
+    {
+      "start": 35.688,
+      "end": 40.134,
+      "role": "JENNY",
+      "text": "I'm putting the food and drinks on a tablecloth."
+    },
+    {
+      "start": 40.134,
+      "end": 44.004,
+      "role": "JENNY",
+      "text": "My dad is making sandwiches."
+    },
+    {
+      "start": 44.004,
+      "end": 48.714,
+      "role": "JENNY",
+      "text": "What is Rover doing? Look out!"
+    },
+    {
+      "start": 48.714,
+      "end": 54.216,
+      "role": "JENNY",
+      "text": "He is watching the meat. He wants to steal it."
+    },
+    {
+      "start": 54.216,
+      "end": 61.014,
+      "role": "JENNY",
+      "text": "What are Bob and Lynn doing over there? They are quietly painting pictures."
+    },
+    {
+      "start": 61.014,
+      "end": 64.74000000000001,
+      "role": "JENNY",
+      "text": "We are having a good time together."
+    }
+  ],
+  "total": 64.74000000000001
+}

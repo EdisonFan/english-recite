@@ -1,0 +1,136 @@
+{
+  "key": "U04_Lesson3",
+  "no": "Lesson 3",
+  "title": "Grandma’s birthday party",
+  "title_zh": "Grandma’s birthday party",
+  "kind": "叙述短文",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 3.846,
+      "role": "NARRATOR",
+      "text": "Today is my grandma's birthday."
+    },
+    {
+      "start": 3.846,
+      "end": 7.788,
+      "role": "NARRATOR",
+      "text": "My mother got her a special gift."
+    },
+    {
+      "start": 7.788,
+      "end": 11.178,
+      "role": "NARRATOR",
+      "text": "Only I know what it is."
+    },
+    {
+      "start": 11.178,
+      "end": 15.744,
+      "role": "NARRATOR",
+      "text": "My mother and Aunt Jane are cooking in the kitchen."
+    },
+    {
+      "start": 15.744,
+      "end": 20.55,
+      "role": "NARRATOR",
+      "text": "My aunt asks me, “What is the gift for Grandma?”"
+    },
+    {
+      "start": 20.55,
+      "end": 23.580000000000002,
+      "role": "NARRATOR",
+      "text": "But I don't tell her."
+    },
+    {
+      "start": 23.580000000000002,
+      "end": 29.418000000000003,
+      "role": "NARRATOR",
+      "text": "My grandpa, my uncle, and my father are talking and laughing."
+    },
+    {
+      "start": 29.418000000000003,
+      "end": 34.704,
+      "role": "NARRATOR",
+      "text": "When I walk by, they ask, “What is Grandma's present?”"
+    },
+    {
+      "start": 34.704,
+      "end": 38.574,
+      "role": "NARRATOR",
+      "text": "But I just smile and walk away."
+    },
+    {
+      "start": 38.574,
+      "end": 42.227999999999994,
+      "role": "NARRATOR",
+      "text": "My brother is setting the table."
+    },
+    {
+      "start": 42.227999999999994,
+      "end": 46.602,
+      "role": "NARRATOR",
+      "text": "My sister and my cousin are playing games."
+    },
+    {
+      "start": 46.602,
+      "end": 51.0,
+      "role": "NARRATOR",
+      "text": "They look at me and say, “Please tell us!”"
+    },
+    {
+      "start": 51.0,
+      "end": 55.83,
+      "role": "NARRATOR",
+      "text": "But I point to Grandma and say, “It's a secret!”"
+    },
+    {
+      "start": 55.83,
+      "end": 61.236,
+      "role": "NARRATOR",
+      "text": "At the end of the evening, my grandma opens many gifts."
+    },
+    {
+      "start": 61.236,
+      "end": 65.874,
+      "role": "NARRATOR",
+      "text": "Finally, my mother brings her a big box."
+    },
+    {
+      "start": 65.874,
+      "end": 68.952,
+      "role": "NARRATOR",
+      "text": "The box is moving!"
+    },
+    {
+      "start": 68.952,
+      "end": 73.566,
+      "role": "NARRATOR",
+      "text": "When she opens it, a little dog jumps out."
+    },
+    {
+      "start": 73.566,
+      "end": 80.388,
+      "role": "NARRATOR",
+      "text": "Grandma says, “She's so tiny. Hey, I'll name her Tiny!”"
+    },
+    {
+      "start": 80.388,
+      "end": 83.97,
+      "role": "NARRATOR",
+      "text": "Tiny runs around the room."
+    },
+    {
+      "start": 83.97,
+      "end": 87.768,
+      "role": "NARRATOR",
+      "text": "Everyone thinks she's so cute!"
+    },
+    {
+      "start": 87.768,
+      "end": 91.47,
+      "role": "NARRATOR",
+      "text": "And Grandma is very happy."
+    }
+  ],
+  "total": 91.47
+}

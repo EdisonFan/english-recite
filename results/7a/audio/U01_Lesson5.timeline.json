@@ -1,0 +1,82 @@
+{
+  "key": "U01_Lesson5",
+  "no": "Lesson 5",
+  "title": "I like my school!",
+  "title_zh": "我喜欢我的学校！",
+  "kind": "短文 · 王旭耀自述",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 4.061999999999999,
+      "role": "WANG XUYAO",
+      "text": "Hello, my name is Wang Xuyao."
+    },
+    {
+      "start": 4.061999999999999,
+      "end": 7.283999999999999,
+      "role": "WANG XUYAO",
+      "text": "I'm in Grade 7."
+    },
+    {
+      "start": 7.283999999999999,
+      "end": 10.962,
+      "role": "WANG XUYAO",
+      "text": "I like the gym at my school."
+    },
+    {
+      "start": 10.962,
+      "end": 14.76,
+      "role": "WANG XUYAO",
+      "text": "I like to play basketball there."
+    },
+    {
+      "start": 14.76,
+      "end": 18.894,
+      "role": "WANG XUYAO",
+      "text": "Li Peng and Wu Lei are my best friends."
+    },
+    {
+      "start": 18.894,
+      "end": 22.5,
+      "role": "WANG XUYAO",
+      "text": "We often have fun together."
+    },
+    {
+      "start": 22.5,
+      "end": 25.602,
+      "role": "WANG XUYAO",
+      "text": "I like Ms Zhang."
+    },
+    {
+      "start": 25.602,
+      "end": 29.016000000000002,
+      "role": "WANG XUYAO",
+      "text": "She is our maths teacher."
+    },
+    {
+      "start": 29.016000000000002,
+      "end": 32.19,
+      "role": "WANG XUYAO",
+      "text": "She is very nice."
+    },
+    {
+      "start": 32.190000000000005,
+      "end": 36.492000000000004,
+      "role": "WANG XUYAO",
+      "text": "My favourite school subject is Chinese."
+    },
+    {
+      "start": 36.492000000000004,
+      "end": 39.93000000000001,
+      "role": "WANG XUYAO",
+      "text": "I like to read stories."
+    },
+    {
+      "start": 39.93000000000001,
+      "end": 43.20000000000001,
+      "role": "WANG XUYAO",
+      "text": "I like my new school."
+    }
+  ],
+  "total": 43.20000000000001
+}

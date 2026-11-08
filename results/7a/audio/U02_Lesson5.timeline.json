@@ -1,0 +1,82 @@
+{
+  "key": "U02_Lesson5",
+  "no": "Lesson 5",
+  "title": "Tips for learning English",
+  "title_zh": "Tips for learning English",
+  "kind": "短文",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 5.526,
+      "role": "LI HONG",
+      "text": "My name is Li Hong. I'm in Grade 7."
+    },
+    {
+      "start": 5.526,
+      "end": 11.268,
+      "role": "LI HONG",
+      "text": "I am from Shijiazhuang. I like learning English."
+    },
+    {
+      "start": 11.268,
+      "end": 15.234000000000002,
+      "role": "LI HONG",
+      "text": "I hope to become a good English learner."
+    },
+    {
+      "start": 15.234000000000002,
+      "end": 22.152,
+      "role": "LI HONG",
+      "text": "But I am afraid of speaking English in public. That makes me nervous."
+    },
+    {
+      "start": 22.152,
+      "end": 27.366,
+      "role": "LI HONG",
+      "text": "My English teacher, Ms Liu, gives me some tips."
+    },
+    {
+      "start": 27.366,
+      "end": 31.5,
+      "role": "LI HONG",
+      "text": "A speaking partner is good for your learning!"
+    },
+    {
+      "start": 31.5,
+      "end": 35.85,
+      "role": "LI HONG",
+      "text": "Practice your spoken English with your partner."
+    },
+    {
+      "start": 35.85,
+      "end": 39.696,
+      "role": "LI HONG",
+      "text": "Don't be afraid to make mistakes!"
+    },
+    {
+      "start": 39.696,
+      "end": 45.846,
+      "role": "LI HONG",
+      "text": "Sometimes you may make silly mistakes. That's OK."
+    },
+    {
+      "start": 45.846,
+      "end": 49.644,
+      "role": "LI HONG",
+      "text": "English songs can also help!"
+    },
+    {
+      "start": 49.644,
+      "end": 54.33,
+      "role": "LI HONG",
+      "text": "Listen to English songs and write down the words."
+    },
+    {
+      "start": 54.33,
+      "end": 61.128,
+      "role": "LI HONG",
+      "text": "You can enjoy singing along with the music. It can make you confident!"
+    }
+  ],
+  "total": 61.128
+}

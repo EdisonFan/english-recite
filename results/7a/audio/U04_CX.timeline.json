@@ -1,0 +1,64 @@
+{
+  "key": "U04_CX",
+  "no": "Understanding cultures",
+  "title": "Chinese and English names",
+  "title_zh": "中文名与英文名（单元拓展）",
+  "kind": "短文 · Lisa Baker（课件可见片段）",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 8.405999999999999,
+      "role": "LISA",
+      "text": "In English, your given name is before your family name, but in Chinese, your family name goes first."
+    },
+    {
+      "start": 8.405999999999999,
+      "end": 11.915999999999999,
+      "role": "LISA",
+      "text": "My name is Lisa Baker."
+    },
+    {
+      "start": 11.915999999999999,
+      "end": 15.209999999999999,
+      "role": "LISA",
+      "text": "I have a big family."
+    },
+    {
+      "start": 15.209999999999999,
+      "end": 20.208,
+      "role": "LISA",
+      "text": "My dad is from America and my mum is from China."
+    },
+    {
+      "start": 20.208,
+      "end": 23.933999999999997,
+      "role": "LISA",
+      "text": "I also have a Chinese name."
+    },
+    {
+      "start": 23.933999999999997,
+      "end": 26.843999999999998,
+      "role": "LISA",
+      "text": "It's Bei Lisha."
+    },
+    {
+      "start": 26.843999999999998,
+      "end": 30.785999999999998,
+      "role": "LISA",
+      "text": "My mum has two names, too."
+    },
+    {
+      "start": 30.785999999999998,
+      "end": 34.775999999999996,
+      "role": "LISA",
+      "text": "Her Chinese name is Huang Bixia."
+    },
+    {
+      "start": 34.775999999999996,
+      "end": 38.79,
+      "role": "LISA",
+      "text": "Her English name is Patricia Baker."
+    }
+  ],
+  "total": 38.78999999999999
+}

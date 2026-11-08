@@ -1,0 +1,106 @@
+{
+  "key": "U05_Lesson4",
+  "no": "Lesson 4",
+  "title": "My favourite animal",
+  "title_zh": "My favourite animal",
+  "kind": "两份动物报告",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 3.99,
+      "role": "LI MING",
+      "text": "My favourite animal is the panda."
+    },
+    {
+      "start": 3.99,
+      "end": 7.284000000000001,
+      "role": "LI MING",
+      "text": "They are fat and hairy."
+    },
+    {
+      "start": 7.284000000000001,
+      "end": 11.850000000000001,
+      "role": "LI MING",
+      "text": "They look like bears, but they are black and white."
+    },
+    {
+      "start": 11.850000000000001,
+      "end": 15.336000000000002,
+      "role": "LI MING",
+      "text": "Most of them live in China."
+    },
+    {
+      "start": 15.336000000000002,
+      "end": 19.758000000000003,
+      "role": "LI MING",
+      "text": "They can be up to 1.9 metres tall."
+    },
+    {
+      "start": 19.758000000000003,
+      "end": 24.084000000000003,
+      "role": "LI MING",
+      "text": "They like to climb trees and they love bamboo."
+    },
+    {
+      "start": 24.084000000000003,
+      "end": 27.954000000000004,
+      "role": "LI MING",
+      "text": "People all over the world love them."
+    },
+    {
+      "start": 27.954000000000004,
+      "end": 31.200000000000003,
+      "role": "JACK",
+      "text": "I like elephants best."
+    },
+    {
+      "start": 31.200000000000003,
+      "end": 34.446000000000005,
+      "role": "JACK",
+      "text": "They are big and strong."
+    },
+    {
+      "start": 34.446000000000005,
+      "end": 38.43600000000001,
+      "role": "JACK",
+      "text": "They can be 2 to 4 metres tall."
+    },
+    {
+      "start": 38.43600000000001,
+      "end": 41.51400000000001,
+      "role": "JACK",
+      "text": "Many of them are grey."
+    },
+    {
+      "start": 41.51400000000001,
+      "end": 46.96800000000001,
+      "role": "JACK",
+      "text": "They have long noses, big ears, and short tails."
+    },
+    {
+      "start": 46.96800000000001,
+      "end": 50.81400000000001,
+      "role": "JACK",
+      "text": "Most of them live in Asia and Africa."
+    },
+    {
+      "start": 50.81400000000001,
+      "end": 54.22800000000001,
+      "role": "JACK",
+      "text": "They like to live in groups."
+    },
+    {
+      "start": 54.22800000000001,
+      "end": 57.78600000000001,
+      "role": "JACK",
+      "text": "They eat leaves and fruits."
+    },
+    {
+      "start": 57.78600000000001,
+      "end": 61.24800000000001,
+      "role": "JACK",
+      "text": "They are usually very friendly."
+    }
+  ],
+  "total": 61.24800000000001
+}

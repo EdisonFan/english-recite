@@ -1,0 +1,88 @@
+{
+  "key": "U01_Lesson4",
+  "no": "Lesson 4",
+  "title": "My school days",
+  "title_zh": "我的校园日",
+  "kind": "邮件 · Jenny 写给同学",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 2.766,
+      "role": "JENNY",
+      "text": "Hi friends,"
+    },
+    {
+      "start": 2.766,
+      "end": 5.628,
+      "role": "JENNY",
+      "text": "How are you doing?"
+    },
+    {
+      "start": 5.628,
+      "end": 8.946,
+      "role": "JENNY",
+      "text": "I am in Grade 7 now."
+    },
+    {
+      "start": 8.946,
+      "end": 15.384,
+      "role": "JENNY",
+      "text": "I have maths, music, PE, Chinese, and some other subjects."
+    },
+    {
+      "start": 15.384,
+      "end": 19.206,
+      "role": "JENNY",
+      "text": "My favourite subject is PE."
+    },
+    {
+      "start": 19.206,
+      "end": 22.067999999999998,
+      "role": "JENNY",
+      "text": "I like running."
+    },
+    {
+      "start": 22.067999999999998,
+      "end": 25.697999999999997,
+      "role": "JENNY",
+      "text": "I like Chinese, too."
+    },
+    {
+      "start": 25.697999999999997,
+      "end": 30.336,
+      "role": "JENNY",
+      "text": "I enjoy learning the Chinese language and culture."
+    },
+    {
+      "start": 30.336,
+      "end": 35.717999999999996,
+      "role": "JENNY",
+      "text": "In my last Chinese class, I learned about Confucius."
+    },
+    {
+      "start": 35.717999999999996,
+      "end": 38.699999999999996,
+      "role": "JENNY",
+      "text": "Today is Monday."
+    },
+    {
+      "start": 38.699999999999996,
+      "end": 42.401999999999994,
+      "role": "JENNY",
+      "text": "It's the best day of the week for me."
+    },
+    {
+      "start": 42.401999999999994,
+      "end": 46.175999999999995,
+      "role": "JENNY",
+      "text": "I have both PE and Chinese!"
+    },
+    {
+      "start": 46.175999999999995,
+      "end": 49.66199999999999,
+      "role": "JENNY",
+      "text": "Best wishes, Jenny."
+    }
+  ],
+  "total": 49.66199999999999
+}

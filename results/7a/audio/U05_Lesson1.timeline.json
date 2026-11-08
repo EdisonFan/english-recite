@@ -1,0 +1,58 @@
+{
+  "key": "U05_Lesson1",
+  "no": "Lesson 1",
+  "title": "I'd like to have a pet",
+  "title_zh": "I'd like to have a pet",
+  "kind": "对话",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 6.558,
+      "role": "DANNY",
+      "text": "Look, Jenny! A little tiger is jumping off the sofa!"
+    },
+    {
+      "start": 6.558,
+      "end": 18.348,
+      "role": "JENNY",
+      "text": "That's my new friend, Zoe. She is my aunt's cat. My aunt is on a business trip. I'm looking after Zoe for a week."
+    },
+    {
+      "start": 18.348,
+      "end": 25.842,
+      "role": "DANNY",
+      "text": "Hello, Zoe. Come here! I have some donuts for you."
+    },
+    {
+      "start": 25.842,
+      "end": 33.216,
+      "role": "JENNY",
+      "text": "Danny! Zoe likes cat food. She doesn't like donuts."
+    },
+    {
+      "start": 33.216,
+      "end": 41.238,
+      "role": "DANNY",
+      "text": "What a pity! She's lovely and quiet. I'd like to have a pet, too."
+    },
+    {
+      "start": 41.238,
+      "end": 44.724,
+      "role": "JENNY",
+      "text": "What pet would you like to have?"
+    },
+    {
+      "start": 44.724,
+      "end": 50.562,
+      "role": "DANNY",
+      "text": "I'd like to have a dog. Dogs are friendly and loyal."
+    },
+    {
+      "start": 50.562,
+      "end": 55.727999999999994,
+      "role": "JENNY",
+      "text": "Yeah. They even help people sometimes."
+    }
+  ],
+  "total": 55.727999999999994
+}

@@ -1,0 +1,160 @@
+{
+  "key": "U06_CX",
+  "no": "Understanding cultures",
+  "title": "Museums around the world",
+  "title_zh": "Museums around the world",
+  "kind": "导游解说与说明短文",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 10.038,
+      "role": "GUIDE",
+      "text": "Hello, everyone! Get ready for an exciting tour to three world-famous museums. Let's go!"
+    },
+    {
+      "start": 10.038,
+      "end": 15.3,
+      "role": "GUIDE",
+      "text": "Let's start with the Forbidden City in Beijing, China."
+    },
+    {
+      "start": 15.3,
+      "end": 22.362000000000002,
+      "role": "GUIDE",
+      "text": "It was the home of Chinese emperors for centuries, but it is now a national museum."
+    },
+    {
+      "start": 22.362000000000002,
+      "end": 28.056,
+      "role": "GUIDE",
+      "text": "You can see many beautiful buildings, gardens, and treasures."
+    },
+    {
+      "start": 28.056,
+      "end": 34.446,
+      "role": "GUIDE",
+      "text": "The design of the Forbidden City mirrors the ancient Chinese idea of harmony."
+    },
+    {
+      "start": 34.446,
+      "end": 39.971999999999994,
+      "role": "GUIDE",
+      "text": "Now, let's head to the Louvre Museum in Paris, France."
+    },
+    {
+      "start": 39.971999999999994,
+      "end": 45.76199999999999,
+      "role": "GUIDE",
+      "text": "It is famous for its collection of great works such as the Mona Lisa."
+    },
+    {
+      "start": 45.76199999999999,
+      "end": 52.24799999999999,
+      "role": "GUIDE",
+      "text": "You'll be amazed by its sculptures, paintings, and historical exhibits."
+    },
+    {
+      "start": 52.24799999999999,
+      "end": 58.44599999999999,
+      "role": "GUIDE",
+      "text": "Lastly, we will travel to the British Museum in London, the UK."
+    },
+    {
+      "start": 58.44599999999999,
+      "end": 66.03599999999999,
+      "role": "GUIDE",
+      "text": "We can see many wonderful artifacts which provide a global picture of cultures from around the world."
+    },
+    {
+      "start": 66.03599999999999,
+      "end": 71.70599999999999,
+      "role": "GUIDE",
+      "text": "Each museum is a centre of culture, history, and art."
+    },
+    {
+      "start": 71.70599999999999,
+      "end": 75.02399999999999,
+      "role": "GUIDE",
+      "text": "I'm sure you will like them!"
+    },
+    {
+      "start": 75.02399999999999,
+      "end": 79.15799999999999,
+      "role": "NARRATOR",
+      "text": "Collecting things is a popular hobby."
+    },
+    {
+      "start": 79.15799999999999,
+      "end": 85.61999999999999,
+      "role": "NARRATOR",
+      "text": "People may collect many different things like coins, stamps, or shoes."
+    },
+    {
+      "start": 85.61999999999999,
+      "end": 89.80199999999999,
+      "role": "NARRATOR",
+      "text": "Mr Lee collects something unusual."
+    },
+    {
+      "start": 89.80199999999999,
+      "end": 96.192,
+      "role": "NARRATOR",
+      "text": "He collects taxi parts, taxi clothes, taxi bags and more."
+    },
+    {
+      "start": 96.192,
+      "end": 101.958,
+      "role": "NARRATOR",
+      "text": "He placed his collection in a museum and called it the Taxi Museum."
+    },
+    {
+      "start": 101.958,
+      "end": 106.716,
+      "role": "NARRATOR",
+      "text": "It is the first taxi-themed museum in the world."
+    },
+    {
+      "start": 106.716,
+      "end": 110.36999999999999,
+      "role": "NARRATOR",
+      "text": "You can learn a lot in the museum."
+    },
+    {
+      "start": 110.36999999999999,
+      "end": 114.02399999999999,
+      "role": "NARRATOR",
+      "text": "There are many old taxis."
+    },
+    {
+      "start": 114.02399999999999,
+      "end": 118.37399999999998,
+      "role": "NARRATOR",
+      "text": "His collection includes a broken taxi."
+    },
+    {
+      "start": 118.37399999999998,
+      "end": 121.52399999999999,
+      "role": "NARRATOR",
+      "text": "It is all smashed."
+    },
+    {
+      "start": 121.52399999999999,
+      "end": 125.87399999999998,
+      "role": "NARRATOR",
+      "text": "Why did Mr Lee buy a smashed taxi?"
+    },
+    {
+      "start": 125.87399999999998,
+      "end": 133.272,
+      "role": "NARRATOR",
+      "text": "In February of 2015, this taxi was hit by an airplane on the highway!"
+    },
+    {
+      "start": 133.272,
+      "end": 139.85399999999998,
+      "role": "NARRATOR",
+      "text": "No one can drive that taxi anymore, but you can see it at the Taxi Museum."
+    }
+  ],
+  "total": 139.85399999999998
+}

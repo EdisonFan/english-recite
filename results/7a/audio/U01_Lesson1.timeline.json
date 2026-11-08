@@ -1,0 +1,124 @@
+{
+  "key": "U01_Lesson1",
+  "no": "Lesson 1",
+  "title": "Hello!",
+  "title_zh": "你好！",
+  "kind": "对话",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 4.542,
+      "role": "DANNY",
+      "text": "Hello! My name is Danny."
+    },
+    {
+      "start": 4.542,
+      "end": 9.396,
+      "role": "LI MING",
+      "text": "Ni Hao! I am Li Ming."
+    },
+    {
+      "start": 9.396,
+      "end": 13.41,
+      "role": "JENNY",
+      "text": "Hi! I'm Jenny."
+    },
+    {
+      "start": 13.41,
+      "end": 19.704,
+      "role": "LI MING",
+      "text": "Hello! I'm Li Ming. What's your name?"
+    },
+    {
+      "start": 19.704,
+      "end": 25.11,
+      "role": "WANG MEI",
+      "text": "My name is Wang Mei. Nice to meet you!"
+    },
+    {
+      "start": 25.11,
+      "end": 28.932,
+      "role": "JENNY",
+      "text": "Good to see you again, Li Ming!"
+    },
+    {
+      "start": 28.932,
+      "end": 33.954,
+      "role": "LI MING",
+      "text": "Wow! We are in the same class!"
+    },
+    {
+      "start": 33.954,
+      "end": 40.704,
+      "role": "MS LIU",
+      "text": "Good morning, boys and girls! My name is Liu Ling. I'm your English teacher."
+    },
+    {
+      "start": 40.704,
+      "end": 43.662,
+      "role": "CLASS",
+      "text": "Good morning, Ms Liu!"
+    },
+    {
+      "start": 43.662,
+      "end": 47.244,
+      "role": "JENNY",
+      "text": "How are you doing, Wang Mei?"
+    },
+    {
+      "start": 47.244,
+      "end": 52.626,
+      "role": "WANG MEI",
+      "text": "I'm doing great. How about you, Jenny?"
+    },
+    {
+      "start": 52.626,
+      "end": 55.32,
+      "role": "JENNY",
+      "text": "Very good."
+    },
+    {
+      "start": 55.32,
+      "end": 59.358,
+      "role": "LI MING",
+      "text": "Wang Mei, this is my friend Danny."
+    },
+    {
+      "start": 59.358000000000004,
+      "end": 62.916000000000004,
+      "role": "WANG MEI",
+      "text": "Nice to meet you, Danny."
+    },
+    {
+      "start": 62.916000000000004,
+      "end": 68.37,
+      "role": "DANNY",
+      "text": "Hi, Wang Mei. Are you from China?"
+    },
+    {
+      "start": 68.37,
+      "end": 71.54400000000001,
+      "role": "WANG MEI",
+      "text": "Yes, I am."
+    },
+    {
+      "start": 71.54400000000001,
+      "end": 74.16600000000001,
+      "role": "DANNY",
+      "text": "Cool."
+    },
+    {
+      "start": 74.16600000000001,
+      "end": 79.42800000000001,
+      "role": "LI MING",
+      "text": "Hello, I'm Li Ming. What's your name?"
+    },
+    {
+      "start": 79.42800000000001,
+      "end": 84.186,
+      "role": "JACK",
+      "text": "I'm Jack. Nice to meet you."
+    }
+  ],
+  "total": 84.186
+}

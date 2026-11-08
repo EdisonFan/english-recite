@@ -1,0 +1,112 @@
+{
+  "key": "U01_Lesson3",
+  "no": "Lesson 3",
+  "title": "Look at the photo!",
+  "title_zh": "看这张照片！",
+  "kind": "短文 · 人物介绍",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 3.894,
+      "role": "NARRATOR",
+      "text": "Mum, look at our class photo!"
+    },
+    {
+      "start": 3.894,
+      "end": 7.308,
+      "role": "NARRATOR",
+      "text": "This is our English teacher."
+    },
+    {
+      "start": 7.308,
+      "end": 10.53,
+      "role": "NARRATOR",
+      "text": "Her name is Liu Ling."
+    },
+    {
+      "start": 10.53,
+      "end": 13.728,
+      "role": "NARRATOR",
+      "text": "We call her Ms Liu."
+    },
+    {
+      "start": 13.728,
+      "end": 16.926,
+      "role": "NARRATOR",
+      "text": "She is very kind."
+    },
+    {
+      "start": 16.926,
+      "end": 20.868,
+      "role": "NARRATOR",
+      "text": "She often gives us lots of help."
+    },
+    {
+      "start": 20.868,
+      "end": 23.97,
+      "role": "NARRATOR",
+      "text": "She likes to sing."
+    },
+    {
+      "start": 23.97,
+      "end": 29.04,
+      "role": "NARRATOR",
+      "text": "Look! This is my friend Li Feng."
+    },
+    {
+      "start": 29.04,
+      "end": 32.07,
+      "role": "NARRATOR",
+      "text": "He likes to read."
+    },
+    {
+      "start": 32.07,
+      "end": 36.18,
+      "role": "NARRATOR",
+      "text": "We often go to the library together."
+    },
+    {
+      "start": 36.18,
+      "end": 39.426,
+      "role": "NARRATOR",
+      "text": "See the boy in a cap?"
+    },
+    {
+      "start": 39.426,
+      "end": 42.408,
+      "role": "NARRATOR",
+      "text": "That's Lin Nan."
+    },
+    {
+      "start": 42.408,
+      "end": 45.798,
+      "role": "NARRATOR",
+      "text": "Beside him is Song Hua."
+    },
+    {
+      "start": 45.798,
+      "end": 48.972,
+      "role": "NARRATOR",
+      "text": "They are good friends."
+    },
+    {
+      "start": 48.972,
+      "end": 52.410000000000004,
+      "role": "NARRATOR",
+      "text": "They like to play ping-pong."
+    },
+    {
+      "start": 52.410000000000004,
+      "end": 55.800000000000004,
+      "role": "NARRATOR",
+      "text": "Sometimes I join them."
+    },
+    {
+      "start": 55.800000000000004,
+      "end": 58.974000000000004,
+      "role": "NARRATOR",
+      "text": "We have a lot of fun."
+    }
+  ],
+  "total": 58.974000000000004
+}

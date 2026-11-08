@@ -1,0 +1,112 @@
+{
+  "key": "U04_Lesson4",
+  "no": "Lesson 4",
+  "title": "A birthday card",
+  "title_zh": "A birthday card",
+  "kind": "叙述短文、诗与谜语",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 4.854,
+      "role": "NARRATOR",
+      "text": "Li Ming is making a birthday card for his grandpa."
+    },
+    {
+      "start": 4.854,
+      "end": 9.492,
+      "role": "NARRATOR",
+      "text": "He uses paper and crayons to make the card."
+    },
+    {
+      "start": 9.492,
+      "end": 14.106000000000002,
+      "role": "NARRATOR",
+      "text": "He has a picture of his family on the front cover."
+    },
+    {
+      "start": 14.106000000000002,
+      "end": 19.464000000000002,
+      "role": "NARRATOR",
+      "text": "The family members are writing something for Grandpa in the card."
+    },
+    {
+      "start": 19.464000000000002,
+      "end": 23.502000000000002,
+      "role": "LI MING",
+      "text": "I am writing a poem for Grandpa."
+    },
+    {
+      "start": 23.502000000000002,
+      "end": 27.492000000000004,
+      "role": "LI MING",
+      "text": "Roses are red and the sky is blue."
+    },
+    {
+      "start": 27.492000000000004,
+      "end": 31.578000000000003,
+      "role": "LI MING",
+      "text": "You are a great grandpa and I love you."
+    },
+    {
+      "start": 31.578000000000003,
+      "end": 34.392,
+      "role": "LI MING",
+      "text": "Happy Birthday!"
+    },
+    {
+      "start": 34.392,
+      "end": 37.614000000000004,
+      "role": "LI MING",
+      "text": "Love, Li Ming"
+    },
+    {
+      "start": 37.614000000000004,
+      "end": 41.292,
+      "role": "LI MENG",
+      "text": "I am writing a riddle for Grandpa."
+    },
+    {
+      "start": 41.292,
+      "end": 44.778,
+      "role": "LI MENG",
+      "text": "Happy Birthday, Grandpa!"
+    },
+    {
+      "start": 44.778,
+      "end": 48.071999999999996,
+      "role": "LI MENG",
+      "text": "Have a wonderful birthday."
+    },
+    {
+      "start": 48.071999999999996,
+      "end": 51.581999999999994,
+      "role": "LI MENG",
+      "text": "Do you like your birthday present?"
+    },
+    {
+      "start": 51.581999999999994,
+      "end": 54.827999999999996,
+      "role": "LI MENG",
+      "text": "It's small and soft."
+    },
+    {
+      "start": 54.827999999999996,
+      "end": 58.553999999999995,
+      "role": "LI MENG",
+      "text": "It says, “Meow, Meow!”"
+    },
+    {
+      "start": 58.553999999999995,
+      "end": 61.175999999999995,
+      "role": "LI MENG",
+      "text": "What is it?"
+    },
+    {
+      "start": 61.175999999999995,
+      "end": 63.797999999999995,
+      "role": "LI MENG",
+      "text": "Li Meng"
+    }
+  ],
+  "total": 63.797999999999995
+}

@@ -1,0 +1,64 @@
+{
+  "key": "U02_Lesson1",
+  "no": "Lesson 1",
+  "title": "How do you like English",
+  "title_zh": "How do you like English",
+  "kind": "对话",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 3.99,
+      "role": "LI MING",
+      "text": "It's good to see you again, Li Jing."
+    },
+    {
+      "start": 3.99,
+      "end": 9.780000000000001,
+      "role": "LI JING",
+      "text": "Same here. Long time no see, Li Ming!"
+    },
+    {
+      "start": 9.780000000000001,
+      "end": 19.578000000000003,
+      "role": "LI MING",
+      "text": "Wow! You are amazing. Your English is very good now. How do you like English?"
+    },
+    {
+      "start": 19.578000000000003,
+      "end": 26.424000000000003,
+      "role": "LI JING",
+      "text": "I like it very much. But some English words are long and difficult."
+    },
+    {
+      "start": 26.424000000000003,
+      "end": 34.518,
+      "role": "LI MING",
+      "text": "That's true. Here is a tip. We can look for short words in a long word."
+    },
+    {
+      "start": 34.518,
+      "end": 37.812,
+      "role": "LI JING",
+      "text": "Can you give me an example?"
+    },
+    {
+      "start": 37.812,
+      "end": 45.714,
+      "role": "LI MING",
+      "text": "Sure. You know the meaning of class and room. What does classroom mean?"
+    },
+    {
+      "start": 45.714,
+      "end": 53.664,
+      "role": "LI JING",
+      "text": "I got it! Two short words make a long one. That's helpful and fun!"
+    },
+    {
+      "start": 53.664,
+      "end": 59.19,
+      "role": "LI MING",
+      "text": "Good for you! Let's look for more examples."
+    }
+  ],
+  "total": 59.19
+}

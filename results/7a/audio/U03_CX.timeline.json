@@ -1,0 +1,118 @@
+{
+  "key": "U03_CX",
+  "no": "Understanding cultures",
+  "title": "An interview",
+  "title_zh": "一次采访（单元拓展）",
+  "kind": "对话 · 主持人采访 Tom 与 Steven",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 3.558,
+      "role": "HOST",
+      "text": "Today, we have two young people with us."
+    },
+    {
+      "start": 3.558,
+      "end": 6.516,
+      "role": "HOST",
+      "text": "Welcome, Tom and Steven!"
+    },
+    {
+      "start": 6.516,
+      "end": 10.074,
+      "role": "HOST",
+      "text": "Let's talk a little about your school life."
+    },
+    {
+      "start": 10.074,
+      "end": 16.872,
+      "role": "HOST",
+      "text": "Here's the first question. \"I have many friends at school.\" Is this true for you?"
+    },
+    {
+      "start": 16.872,
+      "end": 20.646,
+      "role": "STEVEN",
+      "text": "No, it's not true for me."
+    },
+    {
+      "start": 20.646,
+      "end": 24.444000000000003,
+      "role": "STEVEN",
+      "text": "I don't know how to make new friends."
+    },
+    {
+      "start": 24.444000000000003,
+      "end": 28.122000000000003,
+      "role": "STEVEN",
+      "text": "I'm on my phone all the time."
+    },
+    {
+      "start": 28.122000000000003,
+      "end": 32.136,
+      "role": "STEVEN",
+      "text": "I can't do anything without my phone."
+    },
+    {
+      "start": 32.136,
+      "end": 35.982,
+      "role": "TOM",
+      "text": "Yes, I have many friends."
+    },
+    {
+      "start": 35.982,
+      "end": 39.348,
+      "role": "TOM",
+      "text": "We have the same hobbies."
+    },
+    {
+      "start": 39.348,
+      "end": 45.833999999999996,
+      "role": "HOST",
+      "text": "\"I like to talk to my parents about my school life.\" Is this true, in your case?"
+    },
+    {
+      "start": 45.833999999999996,
+      "end": 51.16799999999999,
+      "role": "TOM",
+      "text": "Yes, we talk a lot about my school life at dinner time."
+    },
+    {
+      "start": 51.16799999999999,
+      "end": 54.38999999999999,
+      "role": "STEVEN",
+      "text": "Also true for me."
+    },
+    {
+      "start": 54.38999999999999,
+      "end": 58.788,
+      "role": "STEVEN",
+      "text": "I am happy to tell them about my classmates."
+    },
+    {
+      "start": 58.788,
+      "end": 64.602,
+      "role": "HOST",
+      "text": "Good. \"I have difficulties in my studies.\" Is this true for you?"
+    },
+    {
+      "start": 64.602,
+      "end": 68.83200000000001,
+      "role": "TOM",
+      "text": "Yes, I feel stressed sometimes."
+    },
+    {
+      "start": 68.83200000000001,
+      "end": 72.15,
+      "role": "STEVEN",
+      "text": "There are many exams."
+    },
+    {
+      "start": 72.15,
+      "end": 76.06800000000001,
+      "role": "STEVEN",
+      "text": "But I still enjoy my school life."
+    }
+  ],
+  "total": 76.06800000000001
+}

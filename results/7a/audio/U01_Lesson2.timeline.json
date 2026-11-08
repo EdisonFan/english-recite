@@ -1,0 +1,94 @@
+{
+  "key": "U01_Lesson2",
+  "no": "Lesson 2",
+  "title": "Let me show you around!",
+  "title_zh": "让我带你参观一下吧！",
+  "kind": "独白 · 校园导览",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 3.318,
+      "role": "GUIDE",
+      "text": "Hello, everyone!"
+    },
+    {
+      "start": 3.318,
+      "end": 6.996,
+      "role": "GUIDE",
+      "text": "Welcome to our beautiful school."
+    },
+    {
+      "start": 6.996,
+      "end": 10.866,
+      "role": "GUIDE",
+      "text": "Now, let me show you around."
+    },
+    {
+      "start": 10.866,
+      "end": 14.088,
+      "role": "GUIDE",
+      "text": "This is the playground."
+    },
+    {
+      "start": 14.088,
+      "end": 17.31,
+      "role": "GUIDE",
+      "text": "We play sports here."
+    },
+    {
+      "start": 17.31,
+      "end": 21.348,
+      "role": "GUIDE",
+      "text": "In front of us is the classroom building."
+    },
+    {
+      "start": 21.348,
+      "end": 24.57,
+      "role": "GUIDE",
+      "text": "We have classes in it."
+    },
+    {
+      "start": 24.57,
+      "end": 27.576,
+      "role": "GUIDE",
+      "text": "Look at that building!"
+    },
+    {
+      "start": 27.576,
+      "end": 30.726,
+      "role": "GUIDE",
+      "text": "It looks like a book."
+    },
+    {
+      "start": 30.726,
+      "end": 34.284,
+      "role": "GUIDE",
+      "text": "That is the school library."
+    },
+    {
+      "start": 34.284,
+      "end": 37.938,
+      "role": "GUIDE",
+      "text": "We read and borrow books there."
+    },
+    {
+      "start": 37.938,
+      "end": 41.64,
+      "role": "GUIDE",
+      "text": "Now, please turn around."
+    },
+    {
+      "start": 41.64,
+      "end": 44.958,
+      "role": "GUIDE",
+      "text": "This is our lab building."
+    },
+    {
+      "start": 44.958,
+      "end": 48.732,
+      "role": "GUIDE",
+      "text": "We have our science lessons here."
+    }
+  ],
+  "total": 48.732
+}

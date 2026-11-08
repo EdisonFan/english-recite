@@ -1,0 +1,136 @@
+{
+  "key": "U05_CX",
+  "no": "Understanding cultures",
+  "title": "Interesting animals",
+  "title_zh": "有趣的动物（单元拓展）",
+  "kind": "说明短文 · 四段动物介绍",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 4.782,
+      "role": "NARRATOR",
+      "text": "The Pallas cat is about the size of a house cat."
+    },
+    {
+      "start": 4.782,
+      "end": 8.411999999999999,
+      "role": "NARRATOR",
+      "text": "It lives in western China."
+    },
+    {
+      "start": 8.411999999999999,
+      "end": 11.562,
+      "role": "NARRATOR",
+      "text": "It has a thick coat."
+    },
+    {
+      "start": 11.562,
+      "end": 17.52,
+      "role": "NARRATOR",
+      "text": "The coat keeps it warm in the cold and its colour turns grey in winter."
+    },
+    {
+      "start": 17.52,
+      "end": 21.822,
+      "role": "NARRATOR",
+      "text": "Kiwis are birds, but they can't fly."
+    },
+    {
+      "start": 21.822,
+      "end": 25.788,
+      "role": "NARRATOR",
+      "text": "Kiwis can be as big as chickens."
+    },
+    {
+      "start": 25.788,
+      "end": 30.546,
+      "role": "NARRATOR",
+      "text": "Like all birds, they lay eggs - big eggs."
+    },
+    {
+      "start": 30.546,
+      "end": 35.616,
+      "role": "NARRATOR",
+      "text": "People call them kiwis because they make the sound keee-weee."
+    },
+    {
+      "start": 35.616,
+      "end": 39.126,
+      "role": "NARRATOR",
+      "text": "Kiwis live in New Zealand."
+    },
+    {
+      "start": 39.126,
+      "end": 43.26,
+      "role": "NARRATOR",
+      "text": "They are the national animal of the country."
+    },
+    {
+      "start": 43.26,
+      "end": 46.001999999999995,
+      "role": "NARRATOR",
+      "text": "Do you like them?"
+    },
+    {
+      "start": 46.001999999999995,
+      "end": 50.544,
+      "role": "NARRATOR",
+      "text": "Long-nosed monkeys live in Southeast Asia."
+    },
+    {
+      "start": 50.544,
+      "end": 54.629999999999995,
+      "role": "NARRATOR",
+      "text": "Their noses are as big as eggplants!"
+    },
+    {
+      "start": 54.629999999999995,
+      "end": 60.132,
+      "role": "NARRATOR",
+      "text": "When the monkeys are happy or excited, they shake their noses."
+    },
+    {
+      "start": 60.132,
+      "end": 62.849999999999994,
+      "role": "NARRATOR",
+      "text": "That's funny!"
+    },
+    {
+      "start": 62.849999999999994,
+      "end": 65.78399999999999,
+      "role": "NARRATOR",
+      "text": "Can fish fly?"
+    },
+    {
+      "start": 65.78399999999999,
+      "end": 68.814,
+      "role": "NARRATOR",
+      "text": "Look at this fish."
+    },
+    {
+      "start": 68.814,
+      "end": 71.988,
+      "role": "NARRATOR",
+      "text": "It looks like a bird."
+    },
+    {
+      "start": 71.988,
+      "end": 76.794,
+      "role": "NARRATOR",
+      "text": "It can jump out of the water and flap its wings."
+    },
+    {
+      "start": 76.794,
+      "end": 81.408,
+      "role": "NARRATOR",
+      "text": "It flies out of the water to avoid enemies."
+    },
+    {
+      "start": 81.408,
+      "end": 85.902,
+      "role": "NARRATOR",
+      "text": "You can see flying fish all over the world."
+    }
+  ],
+  "total": 85.902
+}

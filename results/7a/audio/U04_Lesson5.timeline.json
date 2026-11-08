@@ -1,0 +1,88 @@
+{
+  "key": "U04_Lesson5",
+  "no": "Lesson 5",
+  "title": "I love my family",
+  "title_zh": "I love my family",
+  "kind": "叙述短文",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 4.494,
+      "role": "WANG MEI",
+      "text": "Hello! I'm Wang Mei."
+    },
+    {
+      "start": 4.494,
+      "end": 8.388,
+      "role": "WANG MEI",
+      "text": "I have a big, happy family."
+    },
+    {
+      "start": 8.388,
+      "end": 13.649999999999999,
+      "role": "WANG MEI",
+      "text": "This is my mother. Her name is Guo Yan."
+    },
+    {
+      "start": 13.649999999999999,
+      "end": 20.04,
+      "role": "WANG MEI",
+      "text": "She is a saleswoman at a supermarket. She works hard."
+    },
+    {
+      "start": 20.04,
+      "end": 28.374,
+      "role": "WANG MEI",
+      "text": "My father is a writer. His name is Wang Hui. He writes good stories."
+    },
+    {
+      "start": 28.374,
+      "end": 38.076,
+      "role": "WANG MEI",
+      "text": "This is Wang Hao. He is my brother. He is a policeman. He is always busy."
+    },
+    {
+      "start": 38.076,
+      "end": 42.09,
+      "role": "WANG MEI",
+      "text": "We all love to spend time together."
+    },
+    {
+      "start": 42.09,
+      "end": 46.776,
+      "role": "WANG MEI",
+      "text": "We usually visit my grandparents on weekends."
+    },
+    {
+      "start": 46.776,
+      "end": 51.870000000000005,
+      "role": "WANG MEI",
+      "text": "I can meet my aunts, uncles, and cousins there."
+    },
+    {
+      "start": 51.870000000000005,
+      "end": 55.212,
+      "role": "WANG MEI",
+      "text": "We are making dumplings."
+    },
+    {
+      "start": 55.212,
+      "end": 58.77,
+      "role": "WANG MEI",
+      "text": "We have a lot of fun together!"
+    },
+    {
+      "start": 58.77,
+      "end": 62.952000000000005,
+      "role": "WANG MEI",
+      "text": "We care about one another in my family."
+    },
+    {
+      "start": 62.952000000000005,
+      "end": 66.15,
+      "role": "WANG MEI",
+      "text": "I love my family."
+    }
+  ],
+  "total": 66.15
+}

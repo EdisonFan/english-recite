@@ -1,0 +1,58 @@
+{
+  "key": "U01_CX",
+  "no": "Understanding cultures",
+  "title": "Two great teachers",
+  "title_zh": "两位伟大的老师（单元拓展）",
+  "kind": "对话 · 李明与杰克",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 4.470000000000001,
+      "role": "LI MING",
+      "text": "There are so many famous teachers in the world."
+    },
+    {
+      "start": 4.470000000000001,
+      "end": 10.692,
+      "role": "JACK",
+      "text": "That's true! One of my favourite teachers is Socrates."
+    },
+    {
+      "start": 10.692,
+      "end": 13.578,
+      "role": "LI MING",
+      "text": "Why do you like him?"
+    },
+    {
+      "start": 13.578,
+      "end": 22.439999999999998,
+      "role": "JACK",
+      "text": "He was wise. He was the teacher of teachers in the West. Who is your favourite teacher?"
+    },
+    {
+      "start": 22.439999999999998,
+      "end": 31.445999999999998,
+      "role": "LI MING",
+      "text": "My favourite is Confucius. People call him Kongfuzi. Do you know anything about him?"
+    },
+    {
+      "start": 31.445999999999998,
+      "end": 36.803999999999995,
+      "role": "JACK",
+      "text": "Sure. He is also famous in Canada."
+    },
+    {
+      "start": 36.803999999999995,
+      "end": 47.873999999999995,
+      "role": "LI MING",
+      "text": "He was a great teacher. He studied music, maths, literature, and some other things. He taught three thousand students."
+    },
+    {
+      "start": 47.873999999999995,
+      "end": 51.096,
+      "role": "JACK",
+      "text": "They are both so great."
+    }
+  ],
+  "total": 51.096
+}
