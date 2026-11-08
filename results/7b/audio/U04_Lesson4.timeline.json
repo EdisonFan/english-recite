@@ -1,0 +1,58 @@
+{
+  "key": "U04_Lesson4",
+  "no": "Lesson 4",
+  "title": "Giving advice",
+  "title_zh": "给出建议",
+  "kind": "网络回帖 · 五人分声",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 7.83,
+      "role": "SAM",
+      "text": "In primary school, I had many friends and we had a good time. But things changed."
+    },
+    {
+      "start": 7.83,
+      "end": 12.756,
+      "role": "SAM",
+      "text": "Now I am afraid of the new things in junior high school."
+    },
+    {
+      "start": 12.756,
+      "end": 23.826,
+      "role": "SAM",
+      "text": "I don't get along well with my classmates. I don't have any friends. This makes me sad. What should I do?"
+    },
+    {
+      "start": 23.826,
+      "end": 35.856,
+      "role": "BOB",
+      "text": "Don't be sad. And don't be shy. You are a new student, and other students are new, too. Everything will be okay."
+    },
+    {
+      "start": 35.856,
+      "end": 44.766000000000005,
+      "role": "CLAIRE",
+      "text": "You need to work on yourself. I once experienced the same problem. I felt lonely."
+    },
+    {
+      "start": 44.766000000000005,
+      "end": 54.276,
+      "role": "CLAIRE",
+      "text": "It was a hard time for me. I tried many ways to develop friendships. Smiling worked best."
+    },
+    {
+      "start": 54.276,
+      "end": 62.754000000000005,
+      "role": "DAVID",
+      "text": "I feel the same as you! Can you play ping-pong? We can have fun after school."
+    },
+    {
+      "start": 62.754000000000005,
+      "end": 70.512,
+      "role": "EMMA",
+      "text": "What is your hobby? You can join some clubs in your school. I think that's an easy way to make friends!"
+    }
+  ],
+  "total": 70.512
+}

@@ -1,0 +1,64 @@
+{
+  "key": "U05_Lesson5",
+  "no": "Lesson 5",
+  "title": "A good neighbourhood",
+  "title_zh": "好社区",
+  "kind": "自述 · Michael 男声朗读",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 4.518,
+      "role": "MICHAEL",
+      "text": "My name is Michael and I live in Highland Village."
+    },
+    {
+      "start": 4.518,
+      "end": 13.404,
+      "role": "MICHAEL",
+      "text": "There is a pond near my house. During the winter, it freezes, and I can play hockey on it with my friends."
+    },
+    {
+      "start": 13.404,
+      "end": 21.402,
+      "role": "MICHAEL",
+      "text": "There is also a new shopping centre in my neighbourhood. It's only three blocks from my house."
+    },
+    {
+      "start": 21.402,
+      "end": 27.432000000000002,
+      "role": "MICHAEL",
+      "text": "It has a grocery store, a bank, a bookstore, and a movie theatre."
+    },
+    {
+      "start": 27.432000000000002,
+      "end": 34.254000000000005,
+      "role": "MICHAEL",
+      "text": "My mum and dad shop at the grocery store. Sometimes I go with them."
+    },
+    {
+      "start": 34.254000000000005,
+      "end": 38.98800000000001,
+      "role": "MICHAEL",
+      "text": "My favourite place in the neighbourhood is the bookstore."
+    },
+    {
+      "start": 38.98800000000001,
+      "end": 46.290000000000006,
+      "role": "MICHAEL",
+      "text": "I like to go there on weekends. It's quiet and the chairs are very comfortable."
+    },
+    {
+      "start": 46.290000000000006,
+      "end": 50.568000000000005,
+      "role": "MICHAEL",
+      "text": "Sometimes I read for the whole afternoon."
+    },
+    {
+      "start": 50.568000000000005,
+      "end": 57.798,
+      "role": "MICHAEL",
+      "text": "My neighbours are kind and polite. It seems everyone enjoys a nice life here."
+    }
+  ],
+  "total": 57.798
+}

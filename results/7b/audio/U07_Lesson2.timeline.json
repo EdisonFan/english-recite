@@ -1,0 +1,88 @@
+{
+  "key": "U07_Lesson2",
+  "no": "Lesson 2",
+  "title": "Exercising more",
+  "title_zh": "多运动",
+  "kind": "短文与小诗 · 单人朗读",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 6.99,
+      "role": "NARRATOR",
+      "text": "Ben and Tim are good friends. They used to exercise a lot together."
+    },
+    {
+      "start": 6.99,
+      "end": 13.116,
+      "role": "NARRATOR",
+      "text": "They ran after school. They played sports outdoors."
+    },
+    {
+      "start": 13.116,
+      "end": 20.13,
+      "role": "NARRATOR",
+      "text": "But now Tim watches too many videos on his phone and plays lots of computer games."
+    },
+    {
+      "start": 20.13,
+      "end": 28.631999999999998,
+      "role": "NARRATOR",
+      "text": "And he is putting on weight. Ben worries about Tim. He sends his friend a poem:"
+    },
+    {
+      "start": 28.631999999999998,
+      "end": 32.525999999999996,
+      "role": "NARRATOR",
+      "text": "Don't be a couch potato all day."
+    },
+    {
+      "start": 32.525999999999996,
+      "end": 36.108,
+      "role": "NARRATOR",
+      "text": "And I think there is another way!"
+    },
+    {
+      "start": 36.108,
+      "end": 39.498,
+      "role": "NARRATOR",
+      "text": "Play a game and have fun."
+    },
+    {
+      "start": 39.498,
+      "end": 43.296,
+      "role": "NARRATOR",
+      "text": "Ride a bike and stay in the sun!"
+    },
+    {
+      "start": 43.296,
+      "end": 51.966,
+      "role": "NARRATOR",
+      "text": "Tim arrives home from school. There is a letter at his front door. It's Ben's poem!"
+    },
+    {
+      "start": 51.966,
+      "end": 58.524,
+      "role": "NARRATOR",
+      "text": "He reads the poem and smiles. He decides to make a change."
+    },
+    {
+      "start": 58.524,
+      "end": 65.034,
+      "role": "NARRATOR",
+      "text": "Tim exercises more. He plays sports almost every day."
+    },
+    {
+      "start": 65.034,
+      "end": 70.80000000000001,
+      "role": "NARRATOR",
+      "text": "He often goes for a walk and plays badminton or tennis with Ben."
+    },
+    {
+      "start": 70.80000000000001,
+      "end": 76.686,
+      "role": "NARRATOR",
+      "text": "He is becoming healthy again. Ben is happy for him."
+    }
+  ],
+  "total": 76.686
+}

@@ -1,0 +1,88 @@
+{
+  "key": "U05_Lesson4",
+  "no": "Lesson 4",
+  "title": "Changes in the neighbourhood",
+  "title_zh": "社区的变化",
+  "kind": "祖孙对话 · 两代女声分声",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 4.662,
+      "role": "NARRATOR",
+      "text": "Today, Shanshan is visiting her grandma."
+    },
+    {
+      "start": 4.662,
+      "end": 9.468,
+      "role": "SHANSHAN",
+      "text": "Hi, Grandma! I missed you."
+    },
+    {
+      "start": 9.468,
+      "end": 12.09,
+      "role": "GRANDMA",
+      "text": "I missed you, too."
+    },
+    {
+      "start": 12.09,
+      "end": 16.128,
+      "role": "SHANSHAN",
+      "text": "How are your knees these days, Grandma?"
+    },
+    {
+      "start": 16.128,
+      "end": 21.246000000000002,
+      "role": "GRANDMA",
+      "text": "Much better. We have the lifts. They help a lot."
+    },
+    {
+      "start": 21.246000000000002,
+      "end": 24.036,
+      "role": "SHANSHAN",
+      "text": "That's great!"
+    },
+    {
+      "start": 24.036,
+      "end": 28.962000000000003,
+      "role": "GRANDMA",
+      "text": "Many old apartment buildings in my neighbourhood have lifts now."
+    },
+    {
+      "start": 28.962000000000003,
+      "end": 35.136,
+      "role": "SHANSHAN",
+      "text": "There are so many changes. The roads are wider, too."
+    },
+    {
+      "start": 35.136,
+      "end": 39.222,
+      "role": "GRANDMA",
+      "text": "Yes, they were indeed narrow in the past."
+    },
+    {
+      "start": 39.222,
+      "end": 43.86,
+      "role": "SHANSHAN",
+      "text": "And I can see there is a new park on the street corner."
+    },
+    {
+      "start": 43.86,
+      "end": 50.346,
+      "role": "GRANDMA",
+      "text": "There will be a big mall and a new subway. The subway will lead to the railway station."
+    },
+    {
+      "start": 50.346,
+      "end": 54.815999999999995,
+      "role": "SHANSHAN",
+      "text": "Really? That's wonderful!"
+    },
+    {
+      "start": 54.815999999999995,
+      "end": 58.23,
+      "role": "GRANDMA",
+      "text": "We are so happy with these changes."
+    }
+  ],
+  "total": 58.23
+}

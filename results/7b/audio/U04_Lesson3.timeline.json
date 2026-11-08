@@ -1,0 +1,52 @@
+{
+  "key": "U04_Lesson3",
+  "no": "Lesson 3",
+  "title": "We are with you!",
+  "title_zh": "我们和你在一起！",
+  "kind": "记叙文 · 旁白与人物分声",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 5.022,
+      "role": "NARRATOR",
+      "text": "On the first day of school, something terrible happened."
+    },
+    {
+      "start": 5.022,
+      "end": 13.452,
+      "role": "NARRATOR",
+      "text": "Liu Ping and his family lost everything in a big house fire. It was a very hard time for them."
+    },
+    {
+      "start": 13.452,
+      "end": 23.945999999999998,
+      "role": "NARRATOR",
+      "text": "Liu Ping's classmates heard the bad news. They wanted to help him and said, \"Don't be afraid. We are with you.\""
+    },
+    {
+      "start": 23.945999999999998,
+      "end": 30.0,
+      "role": "NARRATOR",
+      "text": "The next day, many students brought clothes and food from their homes."
+    },
+    {
+      "start": 30.0,
+      "end": 39.438,
+      "role": "NARRATOR",
+      "text": "Some students even donated their lucky money. In just three days, the school raised 20,000 yuan."
+    },
+    {
+      "start": 39.438,
+      "end": 47.052,
+      "role": "NARRATOR",
+      "text": "Yesterday, the school gave the money to Liu Ping's family. Liu Ping said,"
+    },
+    {
+      "start": 47.052,
+      "end": 54.69,
+      "role": "LIU PING",
+      "text": "Thank you, my dear teachers and classmates. My family and I will never forget this."
+    }
+  ],
+  "total": 54.69
+}

@@ -1,0 +1,82 @@
+{
+  "key": "U07_Lesson3",
+  "no": "Lesson 3",
+  "title": "Good sleep for good health",
+  "title_zh": "好睡眠，好身体",
+  "kind": "说明文 · 单人朗读",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 4.446,
+      "role": "NARRATOR",
+      "text": "Getting enough sleep is important for your health."
+    },
+    {
+      "start": 4.446,
+      "end": 10.283999999999999,
+      "role": "NARRATOR",
+      "text": "Sleep gives you time to rest and helps you feel refreshed in the morning."
+    },
+    {
+      "start": 10.283999999999999,
+      "end": 15.354,
+      "role": "NARRATOR",
+      "text": "When you don't sleep well, you may feel sleepy all day."
+    },
+    {
+      "start": 15.354,
+      "end": 23.16,
+      "role": "NARRATOR",
+      "text": "You can't think or work well. Sometimes, you may have trouble getting along with others."
+    },
+    {
+      "start": 23.16,
+      "end": 26.67,
+      "role": "NARRATOR",
+      "text": "What can you do to sleep well?"
+    },
+    {
+      "start": 26.67,
+      "end": 33.036,
+      "role": "NARRATOR",
+      "text": "Don't stay up late. Go to bed at the same time every night."
+    },
+    {
+      "start": 33.036,
+      "end": 41.082,
+      "role": "NARRATOR",
+      "text": "Don't spend too much time on your phone before going to bed. Your brain needs to calm down."
+    },
+    {
+      "start": 41.082,
+      "end": 45.384,
+      "role": "NARRATOR",
+      "text": "The light from the screen can keep you awake."
+    },
+    {
+      "start": 45.384,
+      "end": 50.478,
+      "role": "NARRATOR",
+      "text": "Put your phone away 30 minutes or more before bedtime."
+    },
+    {
+      "start": 50.478,
+      "end": 54.132000000000005,
+      "role": "NARRATOR",
+      "text": "Keep your room dark and quiet."
+    },
+    {
+      "start": 54.132000000000005,
+      "end": 58.242000000000004,
+      "role": "NARRATOR",
+      "text": "This will help you sleep well all night."
+    },
+    {
+      "start": 58.242000000000004,
+      "end": 66.024,
+      "role": "NARRATOR",
+      "text": "Remember the saying: early to bed and early to rise makes us healthy, wealthy, and wise."
+    }
+  ],
+  "total": 66.024
+}

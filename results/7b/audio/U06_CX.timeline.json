@@ -1,0 +1,64 @@
+{
+  "key": "U06_CX",
+  "no": "Understanding cultures",
+  "title": "Lu Ban — the legendary master carpenter",
+  "title_zh": "鲁班——传奇木匠大师",
+  "kind": "人物故事 · 单人朗读",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 5.574,
+      "role": "NARRATOR",
+      "text": "Lu Ban, or Gongshu Ban, was born in the State of Lu."
+    },
+    {
+      "start": 5.574,
+      "end": 12.66,
+      "role": "NARRATOR",
+      "text": "When he was young, Lu Ban worked with his family. He was a quick learner."
+    },
+    {
+      "start": 12.66,
+      "end": 19.698,
+      "role": "NARRATOR",
+      "text": "He was also creative. He had great interest in inventing new tools."
+    },
+    {
+      "start": 19.698,
+      "end": 28.032,
+      "role": "NARRATOR",
+      "text": "One day, Lu Ban cut his finger on a leaf. He saw that the leaf had teeth on its edges."
+    },
+    {
+      "start": 28.032,
+      "end": 33.174,
+      "role": "NARRATOR",
+      "text": "He realised that a toothed edge could make cutting easier."
+    },
+    {
+      "start": 33.174,
+      "end": 39.084,
+      "role": "NARRATOR",
+      "text": "In the following days, Lu Ban invented the first saw in history."
+    },
+    {
+      "start": 39.084,
+      "end": 49.482,
+      "role": "NARRATOR",
+      "text": "Lu Ban invented many other things, such as grappling hooks and rams for fighting on boats and the cloud ladder for attacking walled towns."
+    },
+    {
+      "start": 49.482,
+      "end": 56.135999999999996,
+      "role": "NARRATOR",
+      "text": "He also helped build many bridges and palaces in the State of Lu and other states."
+    },
+    {
+      "start": 56.135999999999996,
+      "end": 59.958,
+      "role": "NARRATOR",
+      "text": "He made a big difference in China."
+    }
+  ],
+  "total": 59.958
+}

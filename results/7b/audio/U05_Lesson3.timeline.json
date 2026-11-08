@@ -1,0 +1,76 @@
+{
+  "key": "U05_Lesson3",
+  "no": "Lesson 3",
+  "title": "My hometown",
+  "title_zh": "我的家乡",
+  "kind": "描写文 · 单人朗读",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 7.734,
+      "role": "NARRATOR",
+      "text": "This is my hometown. It is on a hill. It has a long history."
+    },
+    {
+      "start": 7.734,
+      "end": 12.251999999999999,
+      "role": "NARRATOR",
+      "text": "My town is not big, but it is beautiful."
+    },
+    {
+      "start": 12.251999999999999,
+      "end": 17.61,
+      "role": "NARRATOR",
+      "text": "There are colourful flowers and green grass all year round."
+    },
+    {
+      "start": 17.61,
+      "end": 24.983999999999998,
+      "role": "NARRATOR",
+      "text": "My school is in the middle of the town. Behind the school, there is a small river."
+    },
+    {
+      "start": 24.983999999999998,
+      "end": 29.022,
+      "role": "NARRATOR",
+      "text": "It snakes its way across the town."
+    },
+    {
+      "start": 29.022,
+      "end": 35.507999999999996,
+      "role": "NARRATOR",
+      "text": "The people here live a simple life. They are friendly and kind."
+    },
+    {
+      "start": 35.507999999999996,
+      "end": 41.946,
+      "role": "NARRATOR",
+      "text": "Men and women go farming in the fields during the day and children play in the streets."
+    },
+    {
+      "start": 41.946,
+      "end": 47.424,
+      "role": "NARRATOR",
+      "text": "We all know each other. We are all neighbours."
+    },
+    {
+      "start": 47.424,
+      "end": 57.102000000000004,
+      "role": "NARRATOR",
+      "text": "Dogs and hens run here and there. Grandmas sit in a circle under a big tree. They talk and laugh."
+    },
+    {
+      "start": 57.102000000000004,
+      "end": 63.324000000000005,
+      "role": "NARRATOR",
+      "text": "The people here grow their own vegetables so they can have fresh and healthy food."
+    },
+    {
+      "start": 63.324000000000005,
+      "end": 68.56200000000001,
+      "role": "NARRATOR",
+      "text": "People share special food and many other things with each other."
+    }
+  ],
+  "total": 68.56200000000001
+}

@@ -1,0 +1,64 @@
+{
+  "key": "U08_Lesson5",
+  "no": "Lesson 5",
+  "title": "A national park",
+  "title_zh": "一座国家公园",
+  "kind": "新闻 · 单人朗读",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 8.238,
+      "role": "NARRATOR",
+      "text": "In the national park of the Qilian Mountains in China, people discovered over 70 kinds of wildlife."
+    },
+    {
+      "start": 8.238,
+      "end": 13.812,
+      "role": "NARRATOR",
+      "text": "The park is on the list of the country's key protection projects."
+    },
+    {
+      "start": 13.812,
+      "end": 20.226,
+      "role": "NARRATOR",
+      "text": "The Qilian Mountain National Park is in Gansu Province in northwest China."
+    },
+    {
+      "start": 20.226,
+      "end": 27.599999999999998,
+      "role": "NARRATOR",
+      "text": "The local government began setting up the park to protect wildlife in 2017."
+    },
+    {
+      "start": 27.599999999999998,
+      "end": 34.373999999999995,
+      "role": "NARRATOR",
+      "text": "But the protection of the wildlife and food chain started in early 2011."
+    },
+    {
+      "start": 34.373999999999995,
+      "end": 41.02799999999999,
+      "role": "NARRATOR",
+      "text": "The food chain for wild animals here is becoming complete, says Ma Duifang."
+    },
+    {
+      "start": 41.02799999999999,
+      "end": 46.76999999999999,
+      "role": "NARRATOR",
+      "text": "Ma is head of the Animal Management Division at the national park."
+    },
+    {
+      "start": 46.76999999999999,
+      "end": 51.59999999999999,
+      "role": "NARRATOR",
+      "text": "He believes that protecting the food chain is important."
+    },
+    {
+      "start": 51.59999999999999,
+      "end": 56.021999999999984,
+      "role": "NARRATOR",
+      "text": "It can increase the number of wild animals."
+    }
+  ],
+  "total": 56.02199999999999
+}

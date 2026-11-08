@@ -1,0 +1,94 @@
+{
+  "key": "U06_Lesson3",
+  "no": "Lesson 3",
+  "title": "What is in the box?",
+  "title_zh": "盒子里是什么？",
+  "kind": "对话 · 王梅与李琳（两女生分声）",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 2.982,
+      "role": "WANG MEI",
+      "text": "What's in the box?"
+    },
+    {
+      "start": 2.982,
+      "end": 5.748,
+      "role": "LI LIN",
+      "text": "Can you guess?"
+    },
+    {
+      "start": 5.748,
+      "end": 12.018,
+      "role": "WANG MEI",
+      "text": "No idea. Come on! What is it?"
+    },
+    {
+      "start": 12.018,
+      "end": 15.576,
+      "role": "LI LIN",
+      "text": "Let's open the box together."
+    },
+    {
+      "start": 15.576,
+      "end": 21.318,
+      "role": "WANG MEI",
+      "text": "Wow! It's a cute monkey and some costumes!"
+    },
+    {
+      "start": 21.318,
+      "end": 27.3,
+      "role": "LI LIN",
+      "text": "I made the monkey out of clay. I painted it myself."
+    },
+    {
+      "start": 27.3,
+      "end": 33.402,
+      "role": "WANG MEI",
+      "text": "That's wonderful. Did you make the costumes by yourself?"
+    },
+    {
+      "start": 33.402,
+      "end": 39.168,
+      "role": "LI LIN",
+      "text": "Yes, I used some old cloth. It's easy."
+    },
+    {
+      "start": 39.168,
+      "end": 44.982,
+      "role": "WANG MEI",
+      "text": "That's great. Can I put the costumes on the monkey?"
+    },
+    {
+      "start": 44.982,
+      "end": 47.604,
+      "role": "LI LIN",
+      "text": "Go ahead."
+    },
+    {
+      "start": 47.604,
+      "end": 54.162,
+      "role": "WANG MEI",
+      "text": "Done! Let's see... It's the Monkey King!"
+    },
+    {
+      "start": 54.162,
+      "end": 61.92,
+      "role": "LI LIN",
+      "text": "The Dragon Boat Festival is coming. Let's make some small dragon boats by ourselves."
+    },
+    {
+      "start": 61.92,
+      "end": 65.55,
+      "role": "LI LIN",
+      "text": "We can give them to our friends."
+    },
+    {
+      "start": 65.55,
+      "end": 71.364,
+      "role": "WANG MEI",
+      "text": "Good idea! DIY is fun and creative."
+    }
+  ],
+  "total": 71.364
+}

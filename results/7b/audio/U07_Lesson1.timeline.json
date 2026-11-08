@@ -1,0 +1,106 @@
+{
+  "key": "U07_Lesson1",
+  "no": "Lesson 1",
+  "title": "You are what you eat!",
+  "title_zh": "人如其食！",
+  "kind": "对话 · 詹妮与丹尼（男女分声）",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 4.2059999999999995,
+      "role": "JENNY",
+      "text": "What would you like to have for lunch, Danny?"
+    },
+    {
+      "start": 4.2059999999999995,
+      "end": 9.276,
+      "role": "DANNY",
+      "text": "Today I would like a salad with many different vegetables."
+    },
+    {
+      "start": 9.276,
+      "end": 15.282,
+      "role": "JENNY",
+      "text": "That's surprising! You don't like vegetables, right?"
+    },
+    {
+      "start": 15.282,
+      "end": 21.336,
+      "role": "DANNY",
+      "text": "Well, vegetables are healthy. They are good for us."
+    },
+    {
+      "start": 21.336,
+      "end": 24.029999999999998,
+      "role": "JENNY",
+      "text": "That's true."
+    },
+    {
+      "start": 24.029999999999998,
+      "end": 30.227999999999998,
+      "role": "DANNY",
+      "text": "To tell you the truth, I decided to change my eating habits last night."
+    },
+    {
+      "start": 30.227999999999998,
+      "end": 33.33,
+      "role": "JENNY",
+      "text": "Really, Danny?"
+    },
+    {
+      "start": 33.33,
+      "end": 39.815999999999995,
+      "role": "DANNY",
+      "text": "Yes. Last night, I ate five donuts as usual."
+    },
+    {
+      "start": 39.815999999999995,
+      "end": 45.581999999999994,
+      "role": "DANNY",
+      "text": "My uncle said to me, \"You shouldn't eat so many donuts at a time."
+    },
+    {
+      "start": 45.581999999999994,
+      "end": 52.06799999999999,
+      "role": "DANNY",
+      "text": "It's not good for your health. You should also eat some vegetables.\""
+    },
+    {
+      "start": 52.06799999999999,
+      "end": 55.21799999999999,
+      "role": "JENNY",
+      "text": "Your uncle is right."
+    },
+    {
+      "start": 55.21799999999999,
+      "end": 62.68799999999999,
+      "role": "DANNY",
+      "text": "He also told me, \"You are what you eat!\" Later that night, I had a dream."
+    },
+    {
+      "start": 62.68799999999999,
+      "end": 69.966,
+      "role": "DANNY",
+      "text": "In the dream I became a big donut and everyone tried to eat me. It was awful!"
+    },
+    {
+      "start": 69.966,
+      "end": 74.36399999999999,
+      "role": "JENNY",
+      "text": "Oh no! Poor Danny!"
+    },
+    {
+      "start": 74.36399999999999,
+      "end": 80.514,
+      "role": "DANNY",
+      "text": "Yeah! Then I woke up and decided to have a balanced diet."
+    },
+    {
+      "start": 80.514,
+      "end": 86.904,
+      "role": "JENNY",
+      "text": "It's a good change, Danny! We all need a balanced diet."
+    }
+  ],
+  "total": 86.904
+}

@@ -1,0 +1,76 @@
+{
+  "key": "U07_CX",
+  "no": "Understanding cultures",
+  "title": "Tai Chi",
+  "title_zh": "太极",
+  "kind": "对话 · 丹尼与刘燕（男女分声）",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 8.693999999999999,
+      "role": "DANNY",
+      "text": "Hey! Liu Yan, you have perfect balance! I want to have good balance too."
+    },
+    {
+      "start": 8.693999999999999,
+      "end": 11.723999999999998,
+      "role": "DANNY",
+      "text": "Please tell me how."
+    },
+    {
+      "start": 11.723999999999998,
+      "end": 18.593999999999998,
+      "role": "LIU YAN",
+      "text": "Well, I practice Tai Chi. It helps me become patient, focused, and relaxed."
+    },
+    {
+      "start": 18.593999999999998,
+      "end": 25.607999999999997,
+      "role": "DANNY",
+      "text": "Cool! That's just what I need! What is Tai Chi then?"
+    },
+    {
+      "start": 25.607999999999997,
+      "end": 30.269999999999996,
+      "role": "LIU YAN",
+      "text": "Tai Chi is an ancient Chinese martial art."
+    },
+    {
+      "start": 30.269999999999996,
+      "end": 37.452,
+      "role": "LIU YAN",
+      "text": "It includes a series of slow and gentle movements. It is good for health."
+    },
+    {
+      "start": 37.452,
+      "end": 41.442,
+      "role": "DANNY",
+      "text": "Can you teach me to practice Tai Chi?"
+    },
+    {
+      "start": 41.442,
+      "end": 50.064,
+      "role": "LIU YAN",
+      "text": "Sure! Let's warm up first. Now take a slow, deep breath like me."
+    },
+    {
+      "start": 50.064,
+      "end": 56.382,
+      "role": "LIU YAN",
+      "text": "You must learn to control your energy. Don't shake your body."
+    },
+    {
+      "start": 56.382,
+      "end": 61.236,
+      "role": "DANNY",
+      "text": "Okay... I'm getting the hang of it."
+    },
+    {
+      "start": 61.236,
+      "end": 66.066,
+      "role": "DANNY",
+      "text": "I think I can become a Tai Chi master one day!"
+    }
+  ],
+  "total": 66.066
+}

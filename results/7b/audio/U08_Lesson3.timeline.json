@@ -1,0 +1,82 @@
+{
+  "key": "U08_Lesson3",
+  "no": "Lesson 3",
+  "title": "The elephants' journey home",
+  "title_zh": "大象回家之旅",
+  "kind": "网页新闻 · 单人朗读",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 6.198,
+      "role": "NARRATOR",
+      "text": "Good news! The Asian elephants are finally back home!"
+    },
+    {
+      "start": 6.198,
+      "end": 12.54,
+      "role": "NARRATOR",
+      "text": "In 2021, 17 elephants left home and headed north."
+    },
+    {
+      "start": 12.54,
+      "end": 19.938,
+      "role": "NARRATOR",
+      "text": "They travelled about 500 kilometres and visited many places in Yunnan, China."
+    },
+    {
+      "start": 19.938,
+      "end": 26.592,
+      "role": "NARRATOR",
+      "text": "They walked through forests, rivers, mountains, and even streets in the cities."
+    },
+    {
+      "start": 26.592,
+      "end": 30.965999999999998,
+      "role": "NARRATOR",
+      "text": "They ate in the fields and slept in the wild."
+    },
+    {
+      "start": 30.966,
+      "end": 37.788000000000004,
+      "role": "NARRATOR",
+      "text": "During their journey, Chinese police officers protected them all along the way."
+    },
+    {
+      "start": 37.788000000000004,
+      "end": 41.562000000000005,
+      "role": "NARRATOR",
+      "text": "Asian elephants are endangered."
+    },
+    {
+      "start": 41.562000000000005,
+      "end": 47.52,
+      "role": "NARRATOR",
+      "text": "Zhang Li, a professor from Beijing Normal University, said,"
+    },
+    {
+      "start": 47.52,
+      "end": 53.382000000000005,
+      "role": "NARRATOR",
+      "text": "Human engineering developments made the lives of elephants difficult."
+    },
+    {
+      "start": 53.382000000000005,
+      "end": 58.644000000000005,
+      "role": "NARRATOR",
+      "text": "However, China works hard to protect elephants."
+    },
+    {
+      "start": 58.644000000000005,
+      "end": 64.986,
+      "role": "NARRATOR",
+      "text": "It provides first-class protection to elephants as well as giant pandas."
+    },
+    {
+      "start": 64.986,
+      "end": 70.00800000000001,
+      "role": "NARRATOR",
+      "text": "China's Yunnan Province is home to Asian elephants."
+    }
+  ],
+  "total": 70.00800000000001
+}

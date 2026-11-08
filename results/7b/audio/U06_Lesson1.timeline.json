@@ -1,0 +1,88 @@
+{
+  "key": "U06_Lesson1",
+  "no": "Lesson 1",
+  "title": "Let's DIY!",
+  "title_zh": "我们动手做吧！",
+  "kind": "手工课对话 · 师生四人分声",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 8.574,
+      "role": "MR GREEN",
+      "text": "It's time for our shop class now. I brought a lot of wood. Let's DIY!"
+    },
+    {
+      "start": 8.574,
+      "end": 12.084,
+      "role": "MR GREEN",
+      "text": "What would you like to do with the wood?"
+    },
+    {
+      "start": 12.084,
+      "end": 16.914,
+      "role": "JENNY",
+      "text": "Hmm... I'd like to make a bird house."
+    },
+    {
+      "start": 16.914,
+      "end": 20.232000000000003,
+      "role": "MR GREEN",
+      "text": "Why do you want to do that?"
+    },
+    {
+      "start": 20.232000000000003,
+      "end": 26.454000000000004,
+      "role": "JENNY",
+      "text": "I want to put it in a tree. It will be a home for wild birds."
+    },
+    {
+      "start": 26.454000000000004,
+      "end": 31.716000000000005,
+      "role": "MR GREEN",
+      "text": "That's great! What about you, Peter?"
+    },
+    {
+      "start": 31.716000000000005,
+      "end": 38.61000000000001,
+      "role": "PETER",
+      "text": "I want to make a small table. It will be a gift for my grandparents."
+    },
+    {
+      "start": 38.61000000000001,
+      "end": 43.36800000000001,
+      "role": "MR GREEN",
+      "text": "Good idea. And you, Tom?"
+    },
+    {
+      "start": 43.36800000000001,
+      "end": 49.42200000000001,
+      "role": "TOM",
+      "text": "I want to make a penguin. I will give it to my little sister."
+    },
+    {
+      "start": 49.42200000000001,
+      "end": 54.22800000000001,
+      "role": "MR GREEN",
+      "text": "Good. How do you plan to make it?"
+    },
+    {
+      "start": 54.22800000000001,
+      "end": 60.81000000000001,
+      "role": "TOM",
+      "text": "I will draw a penguin on the wood. Then, I will cut out the shape."
+    },
+    {
+      "start": 60.81000000000001,
+      "end": 68.06400000000001,
+      "role": "MR GREEN",
+      "text": "I'm looking forward to seeing your great ideas come to life. Let's get started!"
+    },
+    {
+      "start": 68.06400000000001,
+      "end": 75.60600000000001,
+      "role": "NARRATOR",
+      "text": "DIY is short for do-it-yourself. It is quite popular throughout the world."
+    }
+  ],
+  "total": 75.60600000000001
+}

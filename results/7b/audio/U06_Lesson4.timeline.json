@@ -1,0 +1,88 @@
+{
+  "key": "U06_Lesson4",
+  "no": "Lesson 4",
+  "title": "Chinese kites",
+  "title_zh": "中国风筝",
+  "kind": "说明文 · 单人朗读",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 8.91,
+      "role": "NARRATOR",
+      "text": "Kites are a traditional form of art in China. They have a history of about 2,300 years."
+    },
+    {
+      "start": 8.91,
+      "end": 16.86,
+      "role": "NARRATOR",
+      "text": "Traditional kite patterns can mean many things, including good luck, long life, and happiness."
+    },
+    {
+      "start": 16.86,
+      "end": 22.218,
+      "role": "NARRATOR",
+      "text": "People fly kites to express their wishes for a better life."
+    },
+    {
+      "start": 22.218,
+      "end": 27.096,
+      "role": "NARRATOR",
+      "text": "Last week, there was a kite festival at our school."
+    },
+    {
+      "start": 27.096,
+      "end": 34.422,
+      "role": "NARRATOR",
+      "text": "We were happy to be able to make kites ourselves. My group made a special one."
+    },
+    {
+      "start": 34.422,
+      "end": 43.068,
+      "role": "NARRATOR",
+      "text": "First, we got different materials: special paper, a string, bamboo sticks, scissors, and glue."
+    },
+    {
+      "start": 43.068,
+      "end": 47.489999999999995,
+      "role": "NARRATOR",
+      "text": "Next, we cut the paper into a shape."
+    },
+    {
+      "start": 47.489999999999995,
+      "end": 52.727999999999994,
+      "role": "NARRATOR",
+      "text": "Then, we connected the string to the main part of the kite."
+    },
+    {
+      "start": 52.727999999999994,
+      "end": 57.653999999999996,
+      "role": "NARRATOR",
+      "text": "Finally, we drew beautiful patterns on our kite."
+    },
+    {
+      "start": 57.653999999999996,
+      "end": 65.79599999999999,
+      "role": "NARRATOR",
+      "text": "On the day of the festival, we had so much fun. There were many beautiful kites in the sky."
+    },
+    {
+      "start": 65.79599999999999,
+      "end": 69.642,
+      "role": "NARRATOR",
+      "text": "They came in many different shapes."
+    },
+    {
+      "start": 69.642,
+      "end": 76.824,
+      "role": "NARRATOR",
+      "text": "Some kites looked like birds, some looked like butterflies, and some looked like fish."
+    },
+    {
+      "start": 76.824,
+      "end": 85.59,
+      "role": "NARRATOR",
+      "text": "Guess what our kite was. It was a dragon! We won a special award at the festival."
+    }
+  ],
+  "total": 85.59
+}

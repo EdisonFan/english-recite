@@ -1,0 +1,70 @@
+{
+  "key": "U02_Lesson1",
+  "no": "Lesson 1",
+  "title": "How is school going?",
+  "title_zh": "学校生活怎么样？",
+  "kind": "对话 · 詹妮与王梅",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 5.262,
+      "role": "WANG MEI",
+      "text": "Hi, Jenny. How is school going?"
+    },
+    {
+      "start": 5.262,
+      "end": 14.892,
+      "role": "JENNY",
+      "text": "Well, I am a little busy this term. I have six classes every day. How about you, Wang Mei?"
+    },
+    {
+      "start": 14.892,
+      "end": 23.561999999999998,
+      "role": "WANG MEI",
+      "text": "Almost the same. I get up at 6:30. After breakfast, I go to school."
+    },
+    {
+      "start": 23.561999999999998,
+      "end": 34.31999999999999,
+      "role": "WANG MEI",
+      "text": "School starts at 8:00 and ends at 17:00. I am very busy but I am learning about many interesting subjects."
+    },
+    {
+      "start": 34.31999999999999,
+      "end": 37.709999999999994,
+      "role": "JENNY",
+      "text": "What subjects do you have?"
+    },
+    {
+      "start": 37.709999999999994,
+      "end": 45.083999999999996,
+      "role": "WANG MEI",
+      "text": "I have Chinese, English, maths, history, geography and some other subjects."
+    },
+    {
+      "start": 45.083999999999996,
+      "end": 55.866,
+      "role": "WANG MEI",
+      "text": "PE is my favourite. We have a big sports meet twice a year. Last term I won first place in the long jump."
+    },
+    {
+      "start": 55.866,
+      "end": 62.28,
+      "role": "JENNY",
+      "text": "Wow! You're good at the long jump. Good job!"
+    },
+    {
+      "start": 62.28,
+      "end": 67.47,
+      "role": "WANG MEI",
+      "text": "Thank you! What subjects do you have?"
+    },
+    {
+      "start": 67.47,
+      "end": 75.42,
+      "role": "JENNY",
+      "text": "I have social studies, shop, maths, English, Chinese, art... and I like PE too."
+    }
+  ],
+  "total": 75.42
+}

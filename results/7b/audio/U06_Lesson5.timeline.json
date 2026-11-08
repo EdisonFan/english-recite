@@ -1,0 +1,64 @@
+{
+  "key": "U06_Lesson5",
+  "no": "Lesson 5",
+  "title": "How to make a poster",
+  "title_zh": "怎样做海报",
+  "kind": "步骤说明 · 单人朗读",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 5.43,
+      "role": "NARRATOR",
+      "text": "Do you know how to make a poster? Let's try!"
+    },
+    {
+      "start": 5.43,
+      "end": 12.036,
+      "role": "NARRATOR",
+      "text": "Step 1: Choose a subject. You can discuss with your partner."
+    },
+    {
+      "start": 12.036,
+      "end": 17.778,
+      "role": "NARRATOR",
+      "text": "Step 2: Search the internet for information on the subject."
+    },
+    {
+      "start": 17.778,
+      "end": 22.247999999999998,
+      "role": "NARRATOR",
+      "text": "Step 3: Choose an eye-catching title."
+    },
+    {
+      "start": 22.247999999999998,
+      "end": 30.101999999999997,
+      "role": "NARRATOR",
+      "text": "Step 4: Take notes on important points. Make those points clear and short."
+    },
+    {
+      "start": 30.101999999999997,
+      "end": 40.284,
+      "role": "NARRATOR",
+      "text": "Step 5: Prepare materials. Pencils, markers, scissors, paper, and rulers should be on your list."
+    },
+    {
+      "start": 40.284,
+      "end": 51.066,
+      "role": "NARRATOR",
+      "text": "Step 6: Add pictures and words. Draw or cut out some pretty pictures. Write information under the title."
+    },
+    {
+      "start": 51.066,
+      "end": 60.672000000000004,
+      "role": "NARRATOR",
+      "text": "All in all, your poster should have a subject, an eye-catching title, useful information, nice pictures, and a slogan."
+    },
+    {
+      "start": 60.672000000000004,
+      "end": 66.24600000000001,
+      "role": "NARRATOR",
+      "text": "The key to a good poster is to organise the information well."
+    }
+  ],
+  "total": 66.24600000000001
+}

@@ -1,0 +1,100 @@
+{
+  "key": "U04_CX",
+  "no": "Understanding cultures",
+  "title": "High mountains and flowing water",
+  "title_zh": "高山流水",
+  "kind": "文化故事 · 男女分声",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 6.174,
+      "role": "SPEAKER",
+      "text": "Self-interested friendship: Some people use others for their own purposes."
+    },
+    {
+      "start": 6.174,
+      "end": 11.436,
+      "role": "SPEAKER",
+      "text": "Friendship just for fun: All they want is to have a good time."
+    },
+    {
+      "start": 11.436,
+      "end": 16.386,
+      "role": "SPEAKER",
+      "text": "True friendship: They truly love and support each other."
+    },
+    {
+      "start": 16.386,
+      "end": 22.247999999999998,
+      "role": "NARRATOR",
+      "text": "Yu Boya was a famous musician during the Spring and Autumn Period."
+    },
+    {
+      "start": 22.247999999999998,
+      "end": 26.022,
+      "role": "NARRATOR",
+      "text": "He was good at playing the guqin."
+    },
+    {
+      "start": 26.022,
+      "end": 33.948,
+      "role": "NARRATOR",
+      "text": "One day, when Boya was playing his instrument, Zhong Ziqi, a woodcutter stood by quietly."
+    },
+    {
+      "start": 33.948,
+      "end": 37.722,
+      "role": "NARRATOR",
+      "text": "He enjoyed the music so much."
+    },
+    {
+      "start": 37.722,
+      "end": 43.584,
+      "role": "NARRATOR",
+      "text": "When Boya played a piece of music about high mountains, Ziqi said,"
+    },
+    {
+      "start": 43.584,
+      "end": 48.17400000000001,
+      "role": "ZHONG ZIQI",
+      "text": "This is as high and great as Mount Taishan!"
+    },
+    {
+      "start": 48.17400000000001,
+      "end": 53.65200000000001,
+      "role": "NARRATOR",
+      "text": "When Boya played a piece of music about water, Ziqi said,"
+    },
+    {
+      "start": 53.65200000000001,
+      "end": 58.02600000000001,
+      "role": "ZHONG ZIQI",
+      "text": "The music is as great as a flowing river!"
+    },
+    {
+      "start": 58.02600000000001,
+      "end": 66.21600000000001,
+      "role": "NARRATOR",
+      "text": "Boya realised that Ziqi could understand his music. The two became the best friends."
+    },
+    {
+      "start": 66.21600000000001,
+      "end": 74.59800000000001,
+      "role": "NARRATOR",
+      "text": "Years later, Boya went to visit Ziqi. He was sad to find that Ziqi had passed away."
+    },
+    {
+      "start": 74.59800000000001,
+      "end": 82.78800000000001,
+      "role": "NARRATOR",
+      "text": "He played the music High Mountains and Flowing Water for Ziqi. Then he broke his guqin."
+    },
+    {
+      "start": 82.78800000000001,
+      "end": 89.92200000000001,
+      "role": "NARRATOR",
+      "text": "He never played music again because he believed no one could ever get the meaning of his music again."
+    }
+  ],
+  "total": 89.92200000000001
+}

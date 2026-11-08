@@ -1,0 +1,88 @@
+{
+  "key": "U08_CX",
+  "no": "Understanding cultures",
+  "title": "Time on the earth",
+  "title_zh": "地球上的时间",
+  "kind": "科普短文 · 单人朗读",
+  "timeline": [
+    {
+      "start": 0.0,
+      "end": 5.262,
+      "role": "NARRATOR",
+      "text": "Our planet is about 4.6 billion years old."
+    },
+    {
+      "start": 5.262,
+      "end": 12.707999999999998,
+      "role": "NARRATOR",
+      "text": "According to the latest research, humans appeared only 2.5 million years ago."
+    },
+    {
+      "start": 12.707999999999998,
+      "end": 18.954,
+      "role": "NARRATOR",
+      "text": "If we shorten this into one day, humans appeared in the last two minutes."
+    },
+    {
+      "start": 18.954,
+      "end": 21.936,
+      "role": "NARRATOR",
+      "text": "How did that happen?"
+    },
+    {
+      "start": 21.936,
+      "end": 26.982,
+      "role": "NARRATOR",
+      "text": "Midnight on the earth started with a burst of volcanoes."
+    },
+    {
+      "start": 26.982,
+      "end": 32.891999999999996,
+      "role": "NARRATOR",
+      "text": "Around 3 to 4 a.m., life appeared at the bottom of the oceans."
+    },
+    {
+      "start": 32.891999999999996,
+      "end": 39.474,
+      "role": "NARRATOR",
+      "text": "At 6 p.m., water and sunlight began to provide energy for life."
+    },
+    {
+      "start": 39.474,
+      "end": 43.488,
+      "role": "NARRATOR",
+      "text": "All kinds of plants started to grow."
+    },
+    {
+      "start": 43.488,
+      "end": 48.942,
+      "role": "NARRATOR",
+      "text": "At 9 p.m., the earth gave birth to different creatures."
+    },
+    {
+      "start": 48.942,
+      "end": 53.796,
+      "role": "NARRATOR",
+      "text": "At 11:30 p.m., dinosaurs appeared."
+    },
+    {
+      "start": 53.796,
+      "end": 59.034,
+      "role": "NARRATOR",
+      "text": "They were one of the largest creatures in the history of the earth."
+    },
+    {
+      "start": 59.034,
+      "end": 63.96,
+      "role": "NARRATOR",
+      "text": "The last 20 minutes of the day was the \"busiest\" time:"
+    },
+    {
+      "start": 63.96,
+      "end": 71.694,
+      "role": "NARRATOR",
+      "text": "after the age of dinosaurs, it was the age of all kinds of animals, including humans."
+    }
+  ],
+  "total": 71.694
+}
