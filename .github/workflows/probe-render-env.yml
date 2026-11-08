@@ -1,27 +1,60 @@
 name: probe-render-env
 on:
   workflow_dispatch:
+permissions:
+  contents: write
 jobs:
   probe:
     runs-on: ubuntu-latest
-    timeout-minutes: 10
+    timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-        with:
-          sparse-checkout: |
-            .github
-            冀教版/冀教版七年级英语上册(2024秋版)/第一单元/第一课
-      - name: Runner spec
+      - name: Env + ASS subtitle smoke test
         run: |
-          echo "== CPU / MEM / DISK =="
-          nproc; free -h | head -2; df -h / | tail -1
-          echo "== ffmpeg =="
-          ffmpeg -version 2>&1 | head -3
-          echo "== libass filter =="
-          ffmpeg -hide_banner -filters 2>/dev/null | grep -E " (ass|subtitles) " || echo "NO_LIBASS"
-          echo "== Pillow =="
-          python3 -c "import PIL; print('Pillow', PIL.__version__)" 2>&1 || echo "NO_PIL"
-          echo "== CJK font =="
-          fc-list :lang=zh family 2>/dev/null | head -5 || echo "NO_CJK"
-          echo "== private checkout content =="
-          ls -lh "冀教版/冀教版七年级英语上册(2024秋版)/第一单元/第一课/" 2>&1 || echo "CHECKOUT_FAIL"
+          set -e
+          mkdir -p tmp/probe
+          echo "== runner ==" > tmp/probe/env.txt
+          echo "nproc=$(nproc)" >> tmp/probe/env.txt
+          free -h | head -2 >> tmp/probe/env.txt
+          df -h / | tail -1 >> tmp/probe/env.txt
+          echo "ffmpeg: $(ffmpeg -version 2>&1 | head -1)" >> tmp/probe/env.txt
+          echo "libass_count=$(ffmpeg -hide_banner -filters 2>/dev/null | grep -cE ' (ass|subtitles) ' || true)" >> tmp/probe/env.txt
+          echo "Pillow: $(python3 -c 'import PIL;print(PIL.__version__)' 2>&1 || echo MISSING)" >> tmp/probe/env.txt
+          echo "cjk_fonts_before=$(fc-list :lang=zh 2>/dev/null | wc -l)" >> tmp/probe/env.txt
+          if [ "$(fc-list :lang=zh 2>/dev/null | wc -l)" -lt 1 ]; then
+            echo "installing fonts-wqy-microhei ..." >> tmp/probe/env.txt
+            sudo apt-get update -qq && sudo apt-get install -y -qq fonts-wqy-microhei
+            sudo fc-cache -f
+          fi
+          echo "cjk_fonts_after=$(fc-list :lang=zh 2>/dev/null | wc -l)" >> tmp/probe/env.txt
+          echo "font_match=$(fc-match -f '%{file}' ':lang=zh' 2>/dev/null)" >> tmp/probe/env.txt
+          echo "private_checkout:" >> tmp/probe/env.txt
+          ls -lh "冀教版/冀教版七年级英语上册(2024秋版)/第一单元/第一课/" 2>&1 >> tmp/probe/env.txt || true
+
+          cat > /tmp/t.ass <<'ASS'
+          [Script Info]
+          ScriptType: v4.00+
+          PlayResX: 1080
+          PlayResY: 1920
+          WrapStyle: 2
+
+          [V4+ Styles]
+          Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
+          Style: Zh,WenQuanYi Micro Hei,72,&H0056705E,&H000000FF,&H00000000,&H00000000,-1,0,0,0,100,100,0,0,1,2,0,2,60,60,0,1
+
+          [Events]
+          Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
+          Dialogue: 0,0:00:00.00,0:00:03.00,Zh,,0,0,0,,逐句点亮 · 中文译文条 · 蓝竖条
+          ASS
+
+          ffmpeg -y -loglevel error -f lavfi -i color=c=0xE7F2E4:s=1080x1920:r=24:d=3             -f lavfi -i anullsrc=r=44100:cl=mono             -vf "ass=/tmp/t.ass,format=yuv420p"             -c:v libx264 -preset ultrafast -crf 24 -c:a aac -b:a 64k -t 3 -shortest             -movflags +faststart tmp/probe/subtitle_test.mp4
+          echo "smoke_mp4_bytes=$(stat -c%s tmp/probe/subtitle_test.mp4)" >> tmp/probe/env.txt
+          echo "ffmpeg_decode=$(ffmpeg -v error -i tmp/probe/subtitle_test.mp4 -f null - 2>&1 | wc -l)" >> tmp/probe/env.txt
+
+          git config user.name "ci-probe"
+          git config user.email "ci-probe@local"
+          git add -f tmp/probe
+          git commit -m "ci: probe report" || echo "nothing to commit"
+          git push
+      - name: Summary
+        run: cat tmp/probe/env.txt
