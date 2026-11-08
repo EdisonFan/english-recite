@@ -8,7 +8,7 @@ import subprocess
 import sys
 from PIL import Image
 
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
 AUD = os.path.join(ROOT, "results", "7b", "audio")
 VID = os.path.join(ROOT, "results", "7b", "video")
 DATA = json.load(open(os.path.join(os.path.dirname(__file__), "data_7b_u2u8.json"), encoding="utf-8"))

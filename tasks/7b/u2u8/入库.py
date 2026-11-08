@@ -5,7 +5,7 @@ import json
 import os
 import shutil
 
-ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", ".."))
+ROOT = os.path.abspath(os.path.join(os.path.dirname(__file__), "..", "..", ".."))
 VID = os.path.join(ROOT, "results", "7b", "video")
 PREF = os.path.join(ROOT, "冀教版", "冀教版七年级英语下册(2025春版)")
 DATA = json.load(open(os.path.join(os.path.dirname(__file__), "data_7b_u2u8.json"), encoding="utf-8"))
