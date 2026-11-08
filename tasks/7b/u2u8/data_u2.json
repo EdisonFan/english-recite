@@ -1,0 +1,428 @@
+{
+ "lessons": [
+  {
+   "key": "U02_Lesson1",
+   "no": "Lesson 1",
+   "title": "How is school going?",
+   "title_zh": "学校生活怎么样？",
+   "kind": "对话 · 詹妮与王梅",
+   "lines": [
+    {
+     "text": "Hi, Jenny. How is school going?",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Well, I am a little busy this term. I have six classes every day. How about you, Wang Mei?",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Almost the same. I get up at 6:30. After breakfast, I go to school.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "School starts at 8:00 and ends at 17:00. I am very busy but I am learning about many interesting subjects.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "What subjects do you have?",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "I have Chinese, English, maths, history, geography and some other subjects.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "PE is my favourite. We have a big sports meet twice a year. Last term I won first place in the long jump.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Wow! You're good at the long jump. Good job!",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Thank you! What subjects do you have?",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "I have social studies, shop, maths, English, Chinese, art... and I like PE too.",
+     "role": "JENNY",
+     "voice": "en-US-JennyNeural"
+    }
+   ]
+  },
+  {
+   "key": "U02_Lesson2",
+   "no": "Lesson 2",
+   "title": "A report about Sports Day",
+   "title_zh": "运动会报告",
+   "kind": "独白 · 丹尼的运动会报告",
+   "lines": [
+    {
+     "text": "Sports Day was a big success this year!",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "All the students and teachers took part in the sports events.",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "There were ten different events like running, long and high jumps, and ball throwing.",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Everyone worked hard and got some good exercise.",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "There were many winners.",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Kim, from Grade 7, won first place in four events.",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Tony, from Grade 8, won first place in two events and second place in three events.",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "And Mike, from Grade 9, was the champion in three events.",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Well done!",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "I took part in a running event.",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "I ran really hard, but my tail got in the way.",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "So I only got fourth place.",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "I felt a little sad, but then my teammates said, \"Good work, Danny. Winning is not everything. It is important to have fun.\"",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "They were right! We all had lots of fun!",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    },
+    {
+     "text": "Thank you everyone for a great Sports Day.",
+     "role": "DANNY",
+     "voice": "en-GB-RyanNeural"
+    }
+   ]
+  },
+  {
+   "key": "U02_Lesson3",
+   "no": "Lesson 3",
+   "title": "Making a difference",
+   "title_zh": "带来改变",
+   "kind": "独白 · 郝同心",
+   "lines": [
+    {
+     "text": "Hello. My name is Hao Tongxin. I live in a small village. I'm in Grade 7. And I like my school!",
+     "role": "HAO TONGXIN",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Last year, I wanted to give up my studies.",
+     "role": "HAO TONGXIN",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I wanted to stay home and help my family.",
+     "role": "HAO TONGXIN",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "But my teacher said, \"With a good education, you can make a difference. You can make a good life for yourself. And you can help your family, friends, and other people, too.\"",
+     "role": "HAO TONGXIN",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "She gave me hope.",
+     "role": "HAO TONGXIN",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "My teacher is great. She often visits her students and their families.",
+     "role": "HAO TONGXIN",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "She does not want anyone to drop out of school.",
+     "role": "HAO TONGXIN",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "She always helps us in every possible way.",
+     "role": "HAO TONGXIN",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "She is making a big difference in our lives.",
+     "role": "HAO TONGXIN",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Now, I never miss a day of school.",
+     "role": "HAO TONGXIN",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I want to make a difference in the future — just like my teacher.",
+     "role": "HAO TONGXIN",
+     "voice": "en-US-GuyNeural"
+    }
+   ]
+  },
+  {
+   "key": "U02_Lesson4",
+   "no": "Lesson 4",
+   "title": "Running for monitor",
+   "title_zh": "竞选班委",
+   "kind": "演讲 · 李明与王梅竞选班委",
+   "lines": [
+    {
+     "text": "Hello, everyone! I'm Li Ming. I would like to be the class monitor.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "In primary school, I was a good class monitor and got lots of experience.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I'm really kind and friendly. I like to talk with people.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I try to be friends with all my classmates. I can also help the teachers.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I can be a bridge between the teachers and the class.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Choose me for class monitor and we can make our class better.",
+     "role": "LI MING",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Hi, class. I'm Wang Mei. I want to be the learning monitor.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "In the first term of junior high school, I got good grades.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "I like to read books and learn new things.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "I get along well with everyone and I'm always ready to help others.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "I would like to share my learning skills with my classmates.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Choose me and let's make progress together.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U02_Lesson5",
+   "no": "Lesson 5",
+   "title": "A thank-you letter",
+   "title_zh": "一封感谢信",
+   "kind": "书信 · 致张桂梅老师",
+   "lines": [
+    {
+     "text": "Dear Ms Zhang,",
+     "role": "LI LINLIN",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "How time flies! It has been three years since we first met you at Huaping Girls' High School.",
+     "role": "LI LINLIN",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Our time together was short but unforgettable.",
+     "role": "LI LINLIN",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Over the past three years, you took care of everything for us.",
+     "role": "LI LINLIN",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Early in the morning, you would wake us up and turn on the lights in the dormitory building for us.",
+     "role": "LI LINLIN",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "In class, you checked our homework.",
+     "role": "LI LINLIN",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Late at night, you would walk in and around the building for our safety.",
+     "role": "LI LINLIN",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "\"Get up, girls!\" \"Time for early morning reading, girls!\" \"Good night!\" All these will stay with us.",
+     "role": "LI LINLIN",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "We feel so lucky to have you with us.",
+     "role": "LI LINLIN",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Your deep love will light our way for the rest of our lives.",
+     "role": "LI LINLIN",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Thank you, Ms Zhang, for everything! We will miss you.",
+     "role": "LI LINLIN",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Forever yours, Li Linlin.",
+     "role": "LI LINLIN",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U02_CX",
+   "no": "Understanding cultures",
+   "title": "Different countries, similar school life",
+   "title_zh": "不同国家，相似的校园生活",
+   "kind": "短文 · 澳英两国校园生活",
+   "lines": [
+    {
+     "text": "My name is Alice. I am in Year 7 at Box Hill High School, Melbourne, Australia.",
+     "role": "ALICE",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "There are many amazing classes such as art and PE, and we have lots of fun activities.",
+     "role": "ALICE",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "At the start of the year, every group plans a play, and the group leaders choose the main characters.",
+     "role": "ALICE",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "We then practice during lunchtime.",
+     "role": "ALICE",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "After the play, the winning group gets a prize.",
+     "role": "ALICE",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "This is one of the most exciting events of the year.",
+     "role": "ALICE",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "My name is Lisa. I am in Year 7 at City of London School in England.",
+     "role": "LISA",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "It is a girls' school. There are only girl students here.",
+     "role": "LISA",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "We have many fun classes, but art is my favourite.",
+     "role": "LISA",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "When I have time, I go outside and find a quiet place to draw pictures.",
+     "role": "LISA",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "We have an art show every year in our school.",
+     "role": "LISA",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "We draw about our own lives, so we get to learn more about our classmates through art.",
+     "role": "LISA",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "I love this activity a lot.",
+     "role": "LISA",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Every time, I try my best to draw a nice picture.",
+     "role": "LISA",
+     "voice": "en-US-JennyNeural"
+    }
+   ]
+  }
+ ]
+}

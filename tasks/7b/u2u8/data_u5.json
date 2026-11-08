@@ -1,0 +1,378 @@
+{
+ "lessons": [
+  {
+   "key": "U05_Lesson1",
+   "no": "Lesson 1",
+   "title": "My neighbourhood",
+   "title_zh": "我的社区",
+   "kind": "对话 · 李琳与王梅（两女生分声）",
+   "lines": [
+    {
+     "text": "Hi, Wang Mei. I moved to your neighbourhood last Sunday.",
+     "role": "LI LIN",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "We are neighbours now.",
+     "role": "LI LIN",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Great! We can go to school together.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "What do you think of the neighbourhood? Do you like it?",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Yes. It seems very nice. It's clean.",
+     "role": "LI LIN",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "There are trees and flowers everywhere. And there is a nice big square.",
+     "role": "LI LIN",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "I like that square. I often play jianzi there with friends on weekends.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "My grandpa practices Tai Chi and my grandma dances in the square.",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Can you teach me to play jianzi?",
+     "role": "LI LIN",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Sure, no problem. How about this Saturday morning?",
+     "role": "WANG MEI",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "It's a deal.",
+     "role": "LI LIN",
+     "voice": "en-US-JennyNeural"
+    }
+   ]
+  },
+  {
+   "key": "U05_Lesson2",
+   "no": "Lesson 2",
+   "title": "A friendly neighbourhood",
+   "title_zh": "友好的社区",
+   "kind": "采访短文 · 旁白与两位受访者分声",
+   "lines": [
+    {
+     "text": "I did a fun project in my neighbourhood yesterday.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "The topic was How do you like your neighbourhood? Our teacher asked us to interview people with different jobs.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "First, I went to Mr Wang's tailor shop. He was busy but still answered my questions.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "I like my job and I like this neighbourhood. I have many friends here.",
+     "role": "MR WANG",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "People help one another in this neighbourhood. This is a friendly place.",
+     "role": "MR WANG",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "My second stop was Ms Li's bakery. It was warm inside and full of yummy treats.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "I get up at 5:00 a.m. every day",
+     "role": "MS LI",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "to make bread. It is ready by 6:30 a.m. I am busy but happy. The people here are kind and polite.",
+     "role": "MS LI",
+     "voice": "en-GB-SoniaNeural"
+    },
+    {
+     "text": "After the bakery, I visited a grocery store, a flower shop, a bookstore, and a clothing shop.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "I learned a lot about the people in my neighbourhood.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "They think this neighbourhood is nice and clean. Doing the interviews was fun.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U05_Lesson3",
+   "no": "Lesson 3",
+   "title": "My hometown",
+   "title_zh": "我的家乡",
+   "kind": "描写文 · 单人朗读",
+   "lines": [
+    {
+     "text": "This is my hometown. It is on a hill. It has a long history.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "My town is not big, but it is beautiful.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "There are colourful flowers and green grass all year round.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "My school is in the middle of the town. Behind the school, there is a small river.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "It snakes its way across the town.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "The people here live a simple life. They are friendly and kind.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Men and women go farming in the fields during the day and children play in the streets.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "We all know each other. We are all neighbours.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Dogs and hens run here and there. Grandmas sit in a circle under a big tree. They talk and laugh.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "The people here grow their own vegetables so they can have fresh and healthy food.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "People share special food and many other things with each other.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  },
+  {
+   "key": "U05_Lesson4",
+   "no": "Lesson 4",
+   "title": "Changes in the neighbourhood",
+   "title_zh": "社区的变化",
+   "kind": "祖孙对话 · 两代女声分声",
+   "lines": [
+    {
+     "text": "Today, Shanshan is visiting her grandma.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Hi, Grandma! I missed you.",
+     "role": "SHANSHAN",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "I missed you, too.",
+     "role": "GRANDMA",
+     "voice": "en-US-EmmaMultilingualNeural"
+    },
+    {
+     "text": "How are your knees these days, Grandma?",
+     "role": "SHANSHAN",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Much better. We have the lifts. They help a lot.",
+     "role": "GRANDMA",
+     "voice": "en-US-EmmaMultilingualNeural"
+    },
+    {
+     "text": "That's great!",
+     "role": "SHANSHAN",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Many old apartment buildings in my neighbourhood have lifts now.",
+     "role": "GRANDMA",
+     "voice": "en-US-EmmaMultilingualNeural"
+    },
+    {
+     "text": "There are so many changes. The roads are wider, too.",
+     "role": "SHANSHAN",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "Yes, they were indeed narrow in the past.",
+     "role": "GRANDMA",
+     "voice": "en-US-EmmaMultilingualNeural"
+    },
+    {
+     "text": "And I can see there is a new park on the street corner.",
+     "role": "SHANSHAN",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "There will be a big mall and a new subway. The subway will lead to the railway station.",
+     "role": "GRANDMA",
+     "voice": "en-US-EmmaMultilingualNeural"
+    },
+    {
+     "text": "Really? That's wonderful!",
+     "role": "SHANSHAN",
+     "voice": "en-US-JennyNeural"
+    },
+    {
+     "text": "We are so happy with these changes.",
+     "role": "GRANDMA",
+     "voice": "en-US-EmmaMultilingualNeural"
+    }
+   ]
+  },
+  {
+   "key": "U05_Lesson5",
+   "no": "Lesson 5",
+   "title": "A good neighbourhood",
+   "title_zh": "好社区",
+   "kind": "自述 · Michael 男声朗读",
+   "lines": [
+    {
+     "text": "My name is Michael and I live in Highland Village.",
+     "role": "MICHAEL",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "There is a pond near my house. During the winter, it freezes, and I can play hockey on it with my friends.",
+     "role": "MICHAEL",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "There is also a new shopping centre in my neighbourhood. It's only three blocks from my house.",
+     "role": "MICHAEL",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "It has a grocery store, a bank, a bookstore, and a movie theatre.",
+     "role": "MICHAEL",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "My mum and dad shop at the grocery store. Sometimes I go with them.",
+     "role": "MICHAEL",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "My favourite place in the neighbourhood is the bookstore.",
+     "role": "MICHAEL",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "I like to go there on weekends. It's quiet and the chairs are very comfortable.",
+     "role": "MICHAEL",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "Sometimes I read for the whole afternoon.",
+     "role": "MICHAEL",
+     "voice": "en-US-GuyNeural"
+    },
+    {
+     "text": "My neighbours are kind and polite. It seems everyone enjoys a nice life here.",
+     "role": "MICHAEL",
+     "voice": "en-US-GuyNeural"
+    }
+   ]
+  },
+  {
+   "key": "U05_CX",
+   "no": "Understanding cultures",
+   "title": "The six-foot lane",
+   "title_zh": "六尺巷",
+   "kind": "文化故事 · 单人朗读",
+   "lines": [
+    {
+     "text": "In the Qing Dynasty, there was a famous family in Tongcheng, Anhui — the Zhang family.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Zhang Ying was a Daxueshi in Beijing. He held great power.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "The Zhangs' house neighboured on the Wus'. There was a narrow lane between the two houses.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "The Wus planned to build their house and take up this lane.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "The Zhangs wrote a letter to Zhang Ying. They asked Zhang Ying to deal with this problem.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "Zhang Ying wrote back a few lines.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "He asked his family to give away their three feet of land to their neighbour.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "The Wu family felt ashamed. They also gave their three feet away.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    },
+    {
+     "text": "This is why there is now the historic six-foot lane.",
+     "role": "NARRATOR",
+     "voice": "en-US-AriaNeural"
+    }
+   ]
+  }
+ ]
+}

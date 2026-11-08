@@ -1,0 +1,1664 @@
+{
+ "book": {
+  "title_zh": "冀教版英语 · 七年级下册（2024年12月第1版）"
+ },
+ "voices": {
+  "JENNY": {
+   "voice": "en-US-JennyNeural",
+   "sex": "F"
+  },
+  "WANG MEI": {
+   "voice": "en-US-AriaNeural",
+   "sex": "F"
+  },
+  "MRS SMITH": {
+   "voice": "en-US-EmmaMultilingualNeural",
+   "sex": "F"
+  },
+  "MS MARTIN": {
+   "voice": "en-GB-SoniaNeural",
+   "sex": "F"
+  },
+  "GUIDE": {
+   "voice": "en-US-AriaNeural",
+   "sex": "F"
+  },
+  "NARRATOR": {
+   "voice": "en-US-AriaNeural",
+   "sex": "F"
+  },
+  "LI MING": {
+   "voice": "en-US-GuyNeural",
+   "sex": "M"
+  },
+  "DANNY": {
+   "voice": "en-GB-RyanNeural",
+   "sex": "M"
+  },
+  "JACK": {
+   "voice": "en-GB-RyanNeural",
+   "sex": "M"
+  },
+  "MR SMITH": {
+   "voice": "en-US-GuyNeural",
+   "sex": "M"
+  },
+  "MR FRANKLIN": {
+   "voice": "en-GB-RyanNeural",
+   "sex": "M"
+  },
+  "SPEAKER": {
+   "voice": "en-US-GuyNeural",
+   "sex": "M"
+  },
+  "HAO TONGXIN": {
+   "voice": "en-US-GuyNeural",
+   "sex": "M"
+  },
+  "ALICE": {
+   "voice": "en-GB-SoniaNeural",
+   "sex": "F"
+  },
+  "LISA": {
+   "voice": "en-US-JennyNeural",
+   "sex": "F"
+  },
+  "LI LINLIN": {
+   "voice": "en-US-AriaNeural",
+   "sex": "F"
+  },
+  "MS LIU": {
+   "voice": "en-GB-SoniaNeural",
+   "sex": "F"
+  },
+  "SONG HUA": {
+   "voice": "en-US-GuyNeural",
+   "sex": "M"
+  },
+  "LI LIN": {
+   "voice": "en-US-JennyNeural",
+   "sex": "F"
+  },
+  "SAM": {
+   "voice": "en-US-GuyNeural",
+   "sex": "M"
+  },
+  "BOB": {
+   "voice": "en-GB-RyanNeural",
+   "sex": "M"
+  },
+  "CLAIRE": {
+   "voice": "en-US-AriaNeural",
+   "sex": "F"
+  },
+  "DAVID": {
+   "voice": "en-US-GuyNeural",
+   "sex": "M"
+  },
+  "EMMA": {
+   "voice": "en-US-EmmaMultilingualNeural",
+   "sex": "F"
+  },
+  "LEE": {
+   "voice": "en-US-GuyNeural",
+   "sex": "M"
+  },
+  "JIM": {
+   "voice": "en-GB-RyanNeural",
+   "sex": "M"
+  },
+  "LIU PING": {
+   "voice": "en-US-GuyNeural",
+   "sex": "M"
+  },
+  "ZHONG ZIQI": {
+   "voice": "en-GB-RyanNeural",
+   "sex": "M"
+  },
+  "NIUNIU": {
+   "voice": "en-US-JennyNeural",
+   "sex": "F"
+  },
+  "MR WANG": {
+   "voice": "en-US-GuyNeural",
+   "sex": "M"
+  },
+  "MS LI": {
+   "voice": "en-GB-SoniaNeural",
+   "sex": "F"
+  },
+  "SHANSHAN": {
+   "voice": "en-US-JennyNeural",
+   "sex": "F"
+  },
+  "GRANDMA": {
+   "voice": "en-US-EmmaMultilingualNeural",
+   "sex": "F"
+  },
+  "MICHAEL": {
+   "voice": "en-US-GuyNeural",
+   "sex": "M"
+  },
+  "MR GREEN": {
+   "voice": "en-GB-RyanNeural",
+   "sex": "M"
+  },
+  "PETER": {
+   "voice": "en-US-GuyNeural",
+   "sex": "M"
+  },
+  "TOM": {
+   "voice": "en-GB-RyanNeural",
+   "sex": "M"
+  },
+  "TIM": {
+   "voice": "en-US-GuyNeural",
+   "sex": "M"
+  },
+  "LIU YAN": {
+   "voice": "en-US-AriaNeural",
+   "sex": "F"
+  },
+  "BEN": {
+   "voice": "en-US-GuyNeural",
+   "sex": "M"
+  },
+  "MARY GREEN": {
+   "voice": "en-US-EmmaMultilingualNeural",
+   "sex": "F"
+  },
+  "ZHANG LI": {
+   "voice": "en-GB-RyanNeural",
+   "sex": "M"
+  }
+ },
+ "lessons": [
+  {
+   "key": "U02_Lesson1",
+   "unit": 2,
+   "no": "Lesson 1",
+   "title": "How is school going?",
+   "title_zh": "学校生活怎么样？",
+   "kind": "对话 · 詹妮与王梅",
+   "en": [
+    "Hi, Jenny. How is school going?",
+    "Well, I am a little busy this term. I have six classes every day. How about you, Wang Mei?",
+    "Almost the same. I get up at 6:30. After breakfast, I go to school.",
+    "School starts at 8:00 and ends at 17:00. I am very busy but I am learning about many interesting subjects.",
+    "What subjects do you have?",
+    "I have Chinese, English, maths, history, geography and some other subjects.",
+    "PE is my favourite. We have a big sports meet twice a year. Last term I won first place in the long jump.",
+    "Wow! You're good at the long jump. Good job!",
+    "Thank you! What subjects do you have?",
+    "I have social studies, shop, maths, English, Chinese, art... and I like PE too."
+   ],
+   "zh": [
+    "嗨，詹妮。学校生活怎么样？",
+    "嗯，这学期我有点忙，每天六节课。你呢，王梅？",
+    "差不多。我六点半起床，吃完早饭就去上学。",
+    "八点上课，五点放学。我很忙，但学到很多有趣的科目。",
+    "你有哪些科目？",
+    "我有语文、英语、数学、历史、地理，还有别的科目。",
+    "我最喜欢体育。我们一年开两次运动会，上学期我跳远拿了第一。",
+    "哇！你跳远真厉害，太棒了！",
+    "谢谢！你有哪些科目呢？",
+    "我有社会、劳技、数学、英语、语文、美术……我也喜欢体育。"
+   ]
+  },
+  {
+   "key": "U02_Lesson2",
+   "unit": 2,
+   "no": "Lesson 2",
+   "title": "A report about Sports Day",
+   "title_zh": "运动会报告",
+   "kind": "独白 · 丹尼的运动会报告",
+   "en": [
+    "Sports Day was a big success this year!",
+    "All the students and teachers took part in the sports events.",
+    "There were ten different events like running, long and high jumps, and ball throwing.",
+    "Everyone worked hard and got some good exercise.",
+    "There were many winners.",
+    "Kim, from Grade 7, won first place in four events.",
+    "Tony, from Grade 8, won first place in two events and second place in three events.",
+    "And Mike, from Grade 9, was the champion in three events.",
+    "Well done!",
+    "I took part in a running event.",
+    "I ran really hard, but my tail got in the way.",
+    "So I only got fourth place.",
+    "I felt a little sad, but then my teammates said, \"Good work, Danny. Winning is not everything. It is important to have fun.\"",
+    "They were right! We all had lots of fun!",
+    "Thank you everyone for a great Sports Day."
+   ],
+   "zh": [
+    "今年的运动会办得非常成功！",
+    "全体师生都参加了比赛项目。",
+    "有十个项目：跑步、跳远、跳高、投球等等。",
+    "大家都很拼，也好好锻炼了一回。",
+    "获奖的人不少。",
+    "七年级的金拿了四个项目第一。",
+    "八年级的托尼两个第一、三个第二。",
+    "九年级的迈克是三个项目的冠军。",
+    "干得漂亮！",
+    "我参加了一个跑步项目。",
+    "我跑得特别卖力，可尾巴碍事了。",
+    "所以只拿了第四名。",
+    "我有点难过，可队友们说：「丹尼，跑得好。赢不是一切，开心才重要。」",
+    "他们说得对！我们都玩得特别开心！",
+    "谢谢大家，成就了这么棒的运动会。"
+   ]
+  },
+  {
+   "key": "U02_Lesson3",
+   "unit": 2,
+   "no": "Lesson 3",
+   "title": "Making a difference",
+   "title_zh": "带来改变",
+   "kind": "独白 · 郝同心",
+   "en": [
+    "Hello. My name is Hao Tongxin. I live in a small village. I'm in Grade 7. And I like my school!",
+    "Last year, I wanted to give up my studies.",
+    "I wanted to stay home and help my family.",
+    "But my teacher said, \"With a good education, you can make a difference. You can make a good life for yourself. And you can help your family, friends, and other people, too.\"",
+    "She gave me hope.",
+    "My teacher is great. She often visits her students and their families.",
+    "She does not want anyone to drop out of school.",
+    "She always helps us in every possible way.",
+    "She is making a big difference in our lives.",
+    "Now, I never miss a day of school.",
+    "I want to make a difference in the future — just like my teacher."
+   ],
+   "zh": [
+    "你好，我叫郝同心，住在一个小村子里，上七年级，我喜欢我的学校！",
+    "去年，我曾经想放弃学业。",
+    "想留在家里帮家里干活。",
+    "可老师说：「好好读书，你就能带来改变，能过上好日子，还能帮家人、朋友和更多人。」",
+    "是她给了我希望。",
+    "我的老师特别好，常去学生家里家访。",
+    "她不想让任何一个孩子辍学。",
+    "她总想尽一切办法帮我们。",
+    "她正悄悄改变着我们的人生。",
+    "现在我一天课都不落。",
+    "将来我也想成为能带来改变的人，就像我的老师。"
+   ]
+  },
+  {
+   "key": "U02_Lesson4",
+   "unit": 2,
+   "no": "Lesson 4",
+   "title": "Running for monitor",
+   "title_zh": "竞选班委",
+   "kind": "演讲 · 李明与王梅竞选班委",
+   "en": [
+    "Hello, everyone! I'm Li Ming. I would like to be the class monitor.",
+    "In primary school, I was a good class monitor and got lots of experience.",
+    "I'm really kind and friendly. I like to talk with people.",
+    "I try to be friends with all my classmates. I can also help the teachers.",
+    "I can be a bridge between the teachers and the class.",
+    "Choose me for class monitor and we can make our class better.",
+    "Hi, class. I'm Wang Mei. I want to be the learning monitor.",
+    "In the first term of junior high school, I got good grades.",
+    "I like to read books and learn new things.",
+    "I get along well with everyone and I'm always ready to help others.",
+    "I would like to share my learning skills with my classmates.",
+    "Choose me and let's make progress together."
+   ],
+   "zh": [
+    "大家好！我是李明，想竞选班长。",
+    "小学时我当过班长，攒了不少经验。",
+    "我待人友善，喜欢和大家聊天。",
+    "我想和每位同学做朋友，也能帮老师做事。",
+    "我能当老师和班级之间的桥梁。",
+    "选我当班长，咱们一起把班级变得更好。",
+    "同学们好，我是王梅，想竞选学习委员。",
+    "初一上学期我成绩不错。",
+    "我爱读书，爱学新东西。",
+    "我和谁都合得来，也随时乐意帮人。",
+    "我想把学习方法分享给同学。",
+    "选我吧，我们一起进步。"
+   ]
+  },
+  {
+   "key": "U02_Lesson5",
+   "unit": 2,
+   "no": "Lesson 5",
+   "title": "A thank-you letter",
+   "title_zh": "一封感谢信",
+   "kind": "书信 · 致张桂梅老师",
+   "en": [
+    "Dear Ms Zhang,",
+    "How time flies! It has been three years since we first met you at Huaping Girls' High School.",
+    "Our time together was short but unforgettable.",
+    "Over the past three years, you took care of everything for us.",
+    "Early in the morning, you would wake us up and turn on the lights in the dormitory building for us.",
+    "In class, you checked our homework.",
+    "Late at night, you would walk in and around the building for our safety.",
+    "\"Get up, girls!\" \"Time for early morning reading, girls!\" \"Good night!\" All these will stay with us.",
+    "We feel so lucky to have you with us.",
+    "Your deep love will light our way for the rest of our lives.",
+    "Thank you, Ms Zhang, for everything! We will miss you.",
+    "Forever yours, Li Linlin."
+   ],
+   "zh": [
+    "亲爱的张老师：",
+    "时间过得真快！在华坪女高初见您，已经三年了。",
+    "相处的时间不长，却终生难忘。",
+    "这三年，您把我们的大小事都操心到了。",
+    "清晨您叫我们起床，替我们打开宿舍楼的灯。",
+    "课堂上，您一笔一笔查我们的作业。",
+    "深夜您还在楼里楼外巡查，守着我们平安。",
+    "「姑娘们，起床啦！」「该早读啦！」「晚安！」这些话我们都记着。",
+    "有您陪着，我们特别幸运。",
+    "您沉沉的爱，会照亮我们往后的人生路。",
+    "谢谢您，张老师，谢谢一切！我们会想您的。",
+    "永远爱您的，李琳琳。"
+   ]
+  },
+  {
+   "key": "U02_CX",
+   "unit": 2,
+   "no": "Understanding cultures",
+   "title": "Different countries, similar school life",
+   "title_zh": "不同国家，相似的校园生活",
+   "kind": "短文 · 澳英两国校园生活",
+   "en": [
+    "My name is Alice. I am in Year 7 at Box Hill High School, Melbourne, Australia.",
+    "There are many amazing classes such as art and PE, and we have lots of fun activities.",
+    "At the start of the year, every group plans a play, and the group leaders choose the main characters.",
+    "We then practice during lunchtime.",
+    "After the play, the winning group gets a prize.",
+    "This is one of the most exciting events of the year.",
+    "My name is Lisa. I am in Year 7 at City of London School in England.",
+    "It is a girls' school. There are only girl students here.",
+    "We have many fun classes, but art is my favourite.",
+    "When I have time, I go outside and find a quiet place to draw pictures.",
+    "We have an art show every year in our school.",
+    "We draw about our own lives, so we get to learn more about our classmates through art.",
+    "I love this activity a lot.",
+    "Every time, I try my best to draw a nice picture."
+   ],
+   "zh": [
+    "我叫爱丽丝，在澳大利亚墨尔本博士山中学读七年级。",
+    "有美术、体育等特别棒的课，还有好多好玩的活动。",
+    "学年一开始，每个小组排一出戏，组长挑主演。",
+    "之后我们利用午休排练。",
+    "演出结束，获胜组会拿到奖品。",
+    "这是一年里最让人期待的活动之一。",
+    "我叫丽莎，在英国伦敦城市学校读七年级。",
+    "这是一所女校，这里只有女生。",
+    "课都很有意思，但我最爱美术。",
+    "一有空，我就去外面找个安静角落画画。",
+    "学校每年办一次画展。",
+    "我们画自己的生活，也就借着画更懂了同学。",
+    "我特别喜欢这个活动。",
+    "每一次，我都尽力画出一幅好看的画。"
+   ]
+  },
+  {
+   "key": "U03_Lesson1",
+   "unit": 3,
+   "no": "Lesson 1",
+   "title": "Let's play chess!",
+   "title_zh": "我们下棋吧！",
+   "kind": "对话 · 杰克与李明（男声分角色）",
+   "en": [
+    "Would you like to play chess with me after school tomorrow?",
+    "Sorry, Jack. I'd love to, but I can't.",
+    "I practice ping-pong on Tuesdays.",
+    "How about Wednesday?",
+    "Hmm... Wednesday is not good for me.",
+    "I am going to the swimming club after school.",
+    "How about Thursday?",
+    "My uncle will teach me to play the erhu this Thursday.",
+    "Maybe Friday?",
+    "I visit my grandparents on Fridays.",
+    "Well, what are you going to do this evening?",
+    "Nothing! Let's play chess tonight.",
+    "Sounds good!"
+   ],
+   "zh": [
+    "明天放学后陪我下棋好吗？",
+    "抱歉，杰克，我很想，可不行。",
+    "我周二要练乒乓球。",
+    "那周三呢？",
+    "嗯……周三我也不方便。",
+    "放学后我要去游泳社团。",
+    "周四怎么样？",
+    "这周四叔叔要教我拉二胡。",
+    "要不周五？",
+    "周五我去看爷爷奶奶。",
+    "那今晚你有什么安排？",
+    "没安排！今晚就下棋吧。",
+    "好呀！"
+   ]
+  },
+  {
+   "key": "U03_Lesson2",
+   "unit": 3,
+   "no": "Lesson 2",
+   "title": "A visit to a farm",
+   "title_zh": "参观农场",
+   "kind": "对话 · 李明、王梅与农场（男女分声）",
+   "en": [
+    "Li Ming is visiting his uncle's farm. His friend Wang Mei is with him.",
+    "Wow, Li Ming! The countryside is nice and quiet. This farm is beautiful!",
+    "I love visiting the farm! But it's far from the city.",
+    "What do you like to do here?",
+    "I like to feed the animals and pick vegetables and fruit. Come on! Let's feed the animals!",
+    "Hmm... I'm afraid of animals.",
+    "Don't worry! The animals are friendly. You will be fine. Come on! We can feed the cows.",
+    "Okay!",
+    "Li Ming and Wang Mei are feeding the cows.",
+    "You are doing a good job, Wang Mei! The cows are happy.",
+    "Yes! They are eating very quickly.",
+    "This is my favourite cow. Her name is Niuniu.",
+    "Hello, Niuniu. Are you hungry?",
+    "Moo...",
+    "She answered me! This is fun!"
+   ],
+   "zh": [
+    "李明在参观叔叔的农场，朋友王梅也一起。",
+    "哇，李明！乡下又安静又舒服，这农场真美！",
+    "我可爱来农场了！就是离城有点远。",
+    "你在这儿喜欢做什么？",
+    "我喜欢喂动物、摘蔬菜水果。走！咱们喂动物去！",
+    "嗯……我有点怕动物。",
+    "别怕！动物都很温顺，没事的。走！我们去喂牛。",
+    "好吧！",
+    "李明和王梅正在喂牛。",
+    "王梅，你喂得真好！牛可开心了。",
+    "是呀！它们吃得飞快。",
+    "这是我最喜欢的牛，叫妞妞。",
+    "你好，妞妞，饿了吗？",
+    "哞……",
+    "它答我啦！真好玩！"
+   ]
+  },
+  {
+   "key": "U03_Lesson3",
+   "unit": 3,
+   "no": "Lesson 3",
+   "title": "Colourful activities",
+   "title_zh": "丰富多彩的活动",
+   "kind": "调查问卷 · 单人朗读",
+   "en": [
+    "A survey about clubs",
+    "Do you get enough exercise?",
+    "Always! I love sports.",
+    "Sometimes. But I often listen to music and relax.",
+    "Seldom. I usually draw pictures in my free time.",
+    "Never. I like to read books and exercise my mind.",
+    "What is your favourite school subject?",
+    "PE. I like to be active.",
+    "Music. I like to play an instrument.",
+    "Art. I love to draw and paint.",
+    "Chinese. I enjoy reading and writing.",
+    "What do you do on a cold, snowy day?",
+    "I can't sit still. I always do something active inside.",
+    "I usually listen to music or play an instrument.",
+    "I often paint or draw a picture.",
+    "I usually read a book or write a story.",
+    "You are going on a trip, but you can only take one thing with you. What would you take?",
+    "Running shoes. I can't go anywhere without them.",
+    "My earphones. I can't live without music.",
+    "Some paper and a pencil. I always draw pictures on the way.",
+    "A good book. I feel bored without a book."
+   ],
+   "zh": [
+    "社团小调查",
+    "你运动量够吗？",
+    "总是够！我超爱运动。",
+    "有时候。不过我更常听音乐放松。",
+    "很少。空下来我一般画画。",
+    "从不。我爱读书，给脑子做做操。",
+    "你最喜欢哪门课？",
+    "体育，我爱动起来。",
+    "音乐，我爱摆弄乐器。",
+    "美术，我爱画、爱涂色。",
+    "语文，我爱读也爱写。",
+    "又冷又下雪的日子你做什么？",
+    "我坐不住，总在屋里找点活动做。",
+    "我一般听音乐，或者弹会儿乐器。",
+    "我常涂色或画一幅画。",
+    "我一般读本书，或者写个小故事。",
+    "要去旅行，只能带一样东西，你带什么？",
+    "跑鞋。没它我哪儿都去不了。",
+    "耳机。没音乐我活不了。",
+    "几张纸和一支铅笔，路上我总要画画。",
+    "一本好书。没书我会闷得慌。"
+   ]
+  },
+  {
+   "key": "U03_Lesson4",
+   "unit": 3,
+   "no": "Lesson 4",
+   "title": "Join us!",
+   "title_zh": "加入我们吧！",
+   "kind": "社团海报 · 男女分声",
+   "en": [
+    "Welcome to the Acting Group",
+    "Acting is fun and useful. You can meet many new people and improve your social skills.",
+    "We do lots of role-play games in our classes.",
+    "Everyone can learn to act. Join our club and be a star!",
+    "We meet at the school theatre every Friday after school.",
+    "If you would like to be one of us, please fill in the form and give it to Mary Brown on a weekday.",
+    "Join Our Swim Team",
+    "Swimming isn't just good exercise — it's also fun!",
+    "You can stay in shape and have a good time.",
+    "We have lessons for different levels.",
+    "We meet at the school gym every Thursday after school.",
+    "If you want to join us, just come to the swimming pool!"
+   ],
+   "zh": [
+    "欢迎加入表演社",
+    "表演又好玩又有用，能认识新朋友，还能练交往能力。",
+    "课上我们常做角色扮演游戏。",
+    "谁都能学会表演。来社团，当颗小星星！",
+    "每周五放学后在学校剧场集合。",
+    "想加入就填好表，工作日交给玛丽·布朗。",
+    "加入游泳队吧",
+    "游泳不只是锻炼，还特别好玩！",
+    "既能保持体型，又能玩得开心。",
+    "我们按不同水平分班上课。",
+    "每周四放学后在学校体育馆集合。",
+    "想加入，直接来游泳池就行！"
+   ]
+  },
+  {
+   "key": "U03_Lesson5",
+   "unit": 3,
+   "no": "Lesson 5",
+   "title": "A plan for mountain climbing",
+   "title_zh": "登山计划",
+   "kind": "活动计划 · 单人朗读",
+   "en": [
+    "Plan for mountain climbing",
+    "Date: May 1",
+    "Place: Baiyun Mountain",
+    "Goals: To get good exercise",
+    "To be close to nature",
+    "To develop friendships",
+    "Schedule:",
+    "13:00 meet at the school gate and take the school bus to Baiyun Mountain",
+    "13:30 arrive at the foot of the mountain; students get tickets from the teacher; mountain climbing begins",
+    "16:00 meet at the ticket office and return to school",
+    "16:30 arrive at school",
+    "Bring a jacket and a raincoat.",
+    "Follow the team leader all the way."
+   ],
+   "zh": [
+    "登山计划",
+    "日期：5 月 1 日",
+    "地点：白云山",
+    "目标：好好锻炼",
+    "亲近自然",
+    "增进友谊",
+    "日程：",
+    "13:00 校门口集合，乘校车前往白云山",
+    "13:30 到山脚，向老师领票，开始登山",
+    "16:00 售票处集合，返校",
+    "16:30 到达学校",
+    "带一件外套和一件雨衣。",
+    "全程听从领队。"
+   ]
+  },
+  {
+   "key": "U03_CX",
+   "unit": 3,
+   "no": "Understanding cultures",
+   "title": "The Little Prince",
+   "title_zh": "《小王子》",
+   "kind": "书评 · 单人朗读",
+   "en": [
+    "I like reading very much. I am in a reading club and often read books after school.",
+    "I am reading The Little Prince by a French writer. The book is about a little prince.",
+    "He travels from his small planet. His planet is as small as a house.",
+    "He is the only person on it.",
+    "He meets a talking rose. They fall in love.",
+    "But the little prince leaves the planet",
+    "and travels to other places. He goes to many planets. He meets many different people.",
+    "In the end, the boy wants to return home, but nobody knows what happens to him.",
+    "I love the story. It's about loneliness, friendship, love, and loss."
+   ],
+   "zh": [
+    "我特别爱读书，加入了阅读社，放学后常看书。",
+    "我在读法国作家写的《小王子》，讲的是一位小王子。",
+    "他从自己的小星球出发，那星球只有房子那么大。",
+    "上面只住着他一个人。",
+    "他遇见一朵会说话的玫瑰，两人相爱了。",
+    "可小王子还是离开了星球，",
+    "去了别处。他走过许多星球，遇见形形色色的人。",
+    "最后，男孩想回家，却没人知道他后来怎样了。",
+    "我好喜欢这个故事，它讲孤独、友谊、爱与失去。"
+   ]
+  },
+  {
+   "key": "U04_Lesson1",
+   "unit": 4,
+   "no": "Lesson 1",
+   "title": "What is a friend?",
+   "title_zh": "什么是朋友？",
+   "kind": "课堂对话 · 师生男女分声",
+   "en": [
+    "Ms Liu picks up a piece of chalk and writes a word on the blackboard.",
+    "Hello, class! Today, we are going to talk about friends.",
+    "What are \"friends\"? Do you have any ideas?",
+    "They may love to play the same sports as you.",
+    "They may like the same subjects at school.",
+    "A friend is a second self.",
+    "So friends have the same interests?",
+    "Not always. My friend and I have different hobbies.",
+    "I agree. And a friend cares about you.",
+    "My friends help me out in hard times. They make me happy.",
+    "I think all of you understand the meaning of \"friendship\".",
+    "You can find out more meanings of \"friendship\" with your friends."
+   ],
+   "zh": [
+    "刘老师拿起粉笔，在黑板上写下一个词。",
+    "同学们好！今天咱们聊聊「朋友」。",
+    "什么是「朋友」？你们有什么想法？",
+    "他们可能和你爱一样的运动。",
+    "也可能在学校喜欢同样的科目。",
+    "朋友是另一个自己。",
+    "那朋友就得兴趣相同吗？",
+    "不一定。我和朋友爱好就不一样。",
+    "我同意。而且朋友会在意你。",
+    "难的时候朋友拉我一把，让我开心。",
+    "我想你们都懂「友谊」的意思了。",
+    "还可以和朋友一起，找出友谊更多的含义。"
+   ]
+  },
+  {
+   "key": "U04_Lesson2",
+   "unit": 4,
+   "no": "Lesson 2",
+   "title": "A story of friendship",
+   "title_zh": "友谊的故事",
+   "kind": "故事 · 旁白与人物分声",
+   "en": [
+    "Lee and Jim were good friends. One day, they were going through a desert.",
+    "On the way, they had an argument. And Lee hit Jim. Jim felt hurt.",
+    "He said nothing but wrote in the sand, \"Today, my best friend hit me.\"",
+    "They kept on walking and got to a small lake. They decided to take a bath.",
+    "They jumped into the lake. But all of a sudden, Jim couldn't move.",
+    "Something caught him in the water. He had trouble breathing. He cried, \"Help!\"",
+    "Luckily, Lee heard him in time and saved him.",
+    "Jim wrote on a flat stone, \"Today, my best friend saved my life.\"",
+    "Lee asked him,",
+    "You wrote in the sand then and you write on a stone now. Why?",
+    "When someone does something hurtful, we should write it down in the sand. The wind can blow it away.",
+    "When someone does something good for us, we should write it down on a stone. No wind can erase it."
+   ],
+   "zh": [
+    "李和吉姆是好朋友。一天，两人正穿过沙漠。",
+    "路上起了争执，李打了吉姆，吉姆心里很难受。",
+    "他什么也没说，只在沙上写：「今天，我最好的朋友打了我。」",
+    "他们继续走，到了小湖边，决定下去洗个澡。",
+    "刚跳进湖里，吉姆忽然动不了了。",
+    "水里有什么缠住了他，他喘不上气，喊：「救命！」",
+    "幸好李及时听见，把他救了上来。",
+    "吉姆在平石上写：「今天，我最好的朋友救了我的命。」",
+    "李问他：",
+    "上次写在沙上，这次写在石上，为什么？",
+    "别人伤了我们，就写在沙上，让风吹散它。",
+    "别人待我们好，就刻在石上，风再也抹不掉。"
+   ]
+  },
+  {
+   "key": "U04_Lesson3",
+   "unit": 4,
+   "no": "Lesson 3",
+   "title": "We are with you!",
+   "title_zh": "我们和你在一起！",
+   "kind": "记叙文 · 旁白与人物分声",
+   "en": [
+    "On the first day of school, something terrible happened.",
+    "Liu Ping and his family lost everything in a big house fire. It was a very hard time for them.",
+    "Liu Ping's classmates heard the bad news. They wanted to help him and said, \"Don't be afraid. We are with you.\"",
+    "The next day, many students brought clothes and food from their homes.",
+    "Some students even donated their lucky money. In just three days, the school raised 20,000 yuan.",
+    "Yesterday, the school gave the money to Liu Ping's family. Liu Ping said,",
+    "Thank you, my dear teachers and classmates. My family and I will never forget this."
+   ],
+   "zh": [
+    "开学第一天，出了件不幸的事。",
+    "刘平家在一场大火里什么都没了，那段日子特别难。",
+    "同学们听到消息都想帮他，说：「别怕，我们和你在一起。」",
+    "第二天，很多同学从家里带来衣物和吃的。",
+    "有人连压岁钱都捐了。短短三天，全校筹了两万元。",
+    "昨天学校把钱送到刘平家。刘平说：",
+    "谢谢亲爱的老师和同学，我们一家永远不会忘记。"
+   ]
+  },
+  {
+   "key": "U04_Lesson4",
+   "unit": 4,
+   "no": "Lesson 4",
+   "title": "Giving advice",
+   "title_zh": "给出建议",
+   "kind": "网络回帖 · 五人分声",
+   "en": [
+    "In primary school, I had many friends and we had a good time. But things changed.",
+    "Now I am afraid of the new things in junior high school.",
+    "I don't get along well with my classmates. I don't have any friends. This makes me sad. What should I do?",
+    "Don't be sad. And don't be shy. You are a new student, and other students are new, too. Everything will be okay.",
+    "You need to work on yourself. I once experienced the same problem. I felt lonely.",
+    "It was a hard time for me. I tried many ways to develop friendships. Smiling worked best.",
+    "I feel the same as you! Can you play ping-pong? We can have fun after school.",
+    "What is your hobby? You can join some clubs in your school. I think that's an easy way to make friends!"
+   ],
+   "zh": [
+    "小学时我朋友很多，过得挺开心，可后来变了。",
+    "现在我对初中的新环境有点怕。",
+    "和同学处不好，一个朋友也没有，我很难过，该怎么办？",
+    "别难过，也别害羞。你是新生，别人也是，一切都会好起来的。",
+    "得先从自己做起。我也遇到过，当时很孤单。",
+    "那段不好过。我试了好多办法交朋友，最管用的是微笑。",
+    "我懂你！你会打乒乓球吗？放学后可以一起玩。",
+    "你有什么爱好？参加学校社团吧，我觉得这样交朋友最轻松！"
+   ]
+  },
+  {
+   "key": "U04_Lesson5",
+   "unit": 4,
+   "no": "Lesson 5",
+   "title": "Icebreakers",
+   "title_zh": "破冰游戏",
+   "kind": "活动说明 · 单人朗读",
+   "en": [
+    "Li Ming wants to learn more about working well in groups. So he joins a club.",
+    "The club gets students to play some icebreaker games to help them get to know one another.",
+    "Work in groups. Brainstorm words to describe a person and write them in a table.",
+    "Choose and circle one word to describe yourself.",
+    "See if the three words your group members circled can make a line. If so, Bingo!"
+   ],
+   "zh": [
+    "李明想学学怎么做好团队配合，就加入了一个社团。",
+    "社团让大家玩破冰游戏，互相熟悉起来。",
+    "分组，脑暴出形容人的词，填进表格。",
+    "挑一个词圈出来形容自己。",
+    "看组员圈的三个词能不能连成一条线，能就 Bingo！"
+   ]
+  },
+  {
+   "key": "U04_CX",
+   "unit": 4,
+   "no": "Understanding cultures",
+   "title": "High mountains and flowing water",
+   "title_zh": "高山流水",
+   "kind": "文化故事 · 男女分声",
+   "en": [
+    "Self-interested friendship: Some people use others for their own purposes.",
+    "Friendship just for fun: All they want is to have a good time.",
+    "True friendship: They truly love and support each other.",
+    "Yu Boya was a famous musician during the Spring and Autumn Period.",
+    "He was good at playing the guqin.",
+    "One day, when Boya was playing his instrument, Zhong Ziqi, a woodcutter stood by quietly.",
+    "He enjoyed the music so much.",
+    "When Boya played a piece of music about high mountains, Ziqi said,",
+    "This is as high and great as Mount Taishan!",
+    "When Boya played a piece of music about water, Ziqi said,",
+    "The music is as great as a flowing river!",
+    "Boya realised that Ziqi could understand his music. The two became the best friends.",
+    "Years later, Boya went to visit Ziqi. He was sad to find that Ziqi had passed away.",
+    "He played the music High Mountains and Flowing Water for Ziqi. Then he broke his guqin.",
+    "He never played music again because he believed no one could ever get the meaning of his music again."
+   ],
+   "zh": [
+    "利己之交：有人只为私利利用别人。",
+    "玩乐之交：图的就是一起开心。",
+    "知己之交：真心相待，彼此扶持。",
+    "春秋时期有位著名琴师，叫俞伯牙。",
+    "他古琴弹得极好。",
+    "一天伯牙抚琴，樵夫钟子期静静站在一旁。",
+    "他听得入了迷。",
+    "伯牙弹到高山，子期说：",
+    "巍巍乎，像泰山一样高！",
+    "伯牙弹到流水，子期说：",
+    "洋洋乎，像奔流的江河！",
+    "伯牙知道子期懂他的琴，两人成了知己。",
+    "多年后伯牙去访子期，却痛悉他已离世。",
+    "他为子期弹了《高山流水》，随后把琴摔断。",
+    "此后不再抚琴，因为再没人懂他的琴意了。"
+   ]
+  },
+  {
+   "key": "U05_Lesson1",
+   "unit": 5,
+   "no": "Lesson 1",
+   "title": "My neighbourhood",
+   "title_zh": "我的社区",
+   "kind": "对话 · 李琳与王梅（两女生分声）",
+   "en": [
+    "Hi, Wang Mei. I moved to your neighbourhood last Sunday.",
+    "We are neighbours now.",
+    "Great! We can go to school together.",
+    "What do you think of the neighbourhood? Do you like it?",
+    "Yes. It seems very nice. It's clean.",
+    "There are trees and flowers everywhere. And there is a nice big square.",
+    "I like that square. I often play jianzi there with friends on weekends.",
+    "My grandpa practices Tai Chi and my grandma dances in the square.",
+    "Can you teach me to play jianzi?",
+    "Sure, no problem. How about this Saturday morning?",
+    "It's a deal."
+   ],
+   "zh": [
+    "嗨，王梅，上周日我搬到你这个社区啦。",
+    "我们现在是邻居了。",
+    "太好了！可以一起上学。",
+    "你觉得这社区怎么样，喜欢吗？",
+    "喜欢，看着挺好，很干净。",
+    "到处是树和花，还有个挺棒的大广场。",
+    "我就爱那个广场，周末常和朋友在那儿踢毽子。",
+    "爷爷在那儿打太极，奶奶在那儿跳舞。",
+    "你能教我踢毽子吗？",
+    "当然没问题，这周六上午怎么样？",
+    "一言为定。"
+   ]
+  },
+  {
+   "key": "U05_Lesson2",
+   "unit": 5,
+   "no": "Lesson 2",
+   "title": "A friendly neighbourhood",
+   "title_zh": "友好的社区",
+   "kind": "采访短文 · 旁白与两位受访者分声",
+   "en": [
+    "I did a fun project in my neighbourhood yesterday.",
+    "The topic was How do you like your neighbourhood? Our teacher asked us to interview people with different jobs.",
+    "First, I went to Mr Wang's tailor shop. He was busy but still answered my questions.",
+    "I like my job and I like this neighbourhood. I have many friends here.",
+    "People help one another in this neighbourhood. This is a friendly place.",
+    "My second stop was Ms Li's bakery. It was warm inside and full of yummy treats.",
+    "I get up at 5:00 a.m. every day",
+    "to make bread. It is ready by 6:30 a.m. I am busy but happy. The people here are kind and polite.",
+    "After the bakery, I visited a grocery store, a flower shop, a bookstore, and a clothing shop.",
+    "I learned a lot about the people in my neighbourhood.",
+    "They think this neighbourhood is nice and clean. Doing the interviews was fun."
+   ],
+   "zh": [
+    "昨天我在社区做了个有意思的小课题。",
+    "题目是「你觉得社区怎么样」，老师让我们采访不同职业的人。",
+    "先去了王师傅的裁缝店，他挺忙，还是答了我的问题。",
+    "我爱这活儿，也爱这社区，这儿朋友多。",
+    "街坊互相照应，是个有人情味的地方。",
+    "第二站是李女士的面包房，屋里暖烘烘，满是香喷喷的点心。",
+    "我每天早上五点起床，",
+    "烤面包，六点半前就出炉了。忙是忙，可高兴。这儿的人又和气又讲礼。",
+    "之后又走了杂货店、花店、书店和服装店。",
+    "我因此认识了社区里好多人。",
+    "大家都说这儿又干净又舒心，采访本身也挺好玩。"
+   ]
+  },
+  {
+   "key": "U05_Lesson3",
+   "unit": 5,
+   "no": "Lesson 3",
+   "title": "My hometown",
+   "title_zh": "我的家乡",
+   "kind": "描写文 · 单人朗读",
+   "en": [
+    "This is my hometown. It is on a hill. It has a long history.",
+    "My town is not big, but it is beautiful.",
+    "There are colourful flowers and green grass all year round.",
+    "My school is in the middle of the town. Behind the school, there is a small river.",
+    "It snakes its way across the town.",
+    "The people here live a simple life. They are friendly and kind.",
+    "Men and women go farming in the fields during the day and children play in the streets.",
+    "We all know each other. We are all neighbours.",
+    "Dogs and hens run here and there. Grandmas sit in a circle under a big tree. They talk and laugh.",
+    "The people here grow their own vegetables so they can have fresh and healthy food.",
+    "People share special food and many other things with each other."
+   ],
+   "zh": [
+    "这是我的家乡，建在山坡上，历史悠久。",
+    "镇子不大，却很美。",
+    "一年四季都有鲜花和绿草。",
+    "学校在镇中央，校后有一条小河。",
+    "小河弯弯绕绕穿过全镇。",
+    "这儿的人过得朴素，待人和气。",
+    "白天大人下地，孩子在街上玩耍。",
+    "大家都认识，都是街坊。",
+    "狗和鸡到处跑，老奶奶们围坐在大树下说说笑笑。",
+    "自家种菜，吃得上新鲜又健康的饭菜。",
+    "谁家做了好吃的、有了好东西，都拿出来分。"
+   ]
+  },
+  {
+   "key": "U05_Lesson4",
+   "unit": 5,
+   "no": "Lesson 4",
+   "title": "Changes in the neighbourhood",
+   "title_zh": "社区的变化",
+   "kind": "祖孙对话 · 两代女声分声",
+   "en": [
+    "Today, Shanshan is visiting her grandma.",
+    "Hi, Grandma! I missed you.",
+    "I missed you, too.",
+    "How are your knees these days, Grandma?",
+    "Much better. We have the lifts. They help a lot.",
+    "That's great!",
+    "Many old apartment buildings in my neighbourhood have lifts now.",
+    "There are so many changes. The roads are wider, too.",
+    "Yes, they were indeed narrow in the past.",
+    "And I can see there is a new park on the street corner.",
+    "There will be a big mall and a new subway. The subway will lead to the railway station.",
+    "Really? That's wonderful!",
+    "We are so happy with these changes."
+   ],
+   "zh": [
+    "今天，姗姗去看奶奶。",
+    "奶奶好！我想您啦。",
+    "我也想你呀。",
+    "奶奶，您膝盖最近怎么样？",
+    "好多了，装了电梯，帮了大忙。",
+    "那太好了！",
+    "我们小区好多老楼现在都装电梯了。",
+    "变化真不少，路也宽了。",
+    "是啊，以前确实窄。",
+    "我还看见街角新修了个公园。",
+    "还要建大商场和新地铁，地铁直通火车站。",
+    "真的？太棒啦！",
+    "这些变化，我们打心眼里高兴。"
+   ]
+  },
+  {
+   "key": "U05_Lesson5",
+   "unit": 5,
+   "no": "Lesson 5",
+   "title": "A good neighbourhood",
+   "title_zh": "好社区",
+   "kind": "自述 · Michael 男声朗读",
+   "en": [
+    "My name is Michael and I live in Highland Village.",
+    "There is a pond near my house. During the winter, it freezes, and I can play hockey on it with my friends.",
+    "There is also a new shopping centre in my neighbourhood. It's only three blocks from my house.",
+    "It has a grocery store, a bank, a bookstore, and a movie theatre.",
+    "My mum and dad shop at the grocery store. Sometimes I go with them.",
+    "My favourite place in the neighbourhood is the bookstore.",
+    "I like to go there on weekends. It's quiet and the chairs are very comfortable.",
+    "Sometimes I read for the whole afternoon.",
+    "My neighbours are kind and polite. It seems everyone enjoys a nice life here."
+   ],
+   "zh": [
+    "我叫迈克尔，住在高地村。",
+    "家边有片池塘，冬天结冰，能和朋友在上面打冰球。",
+    "社区里还新开了购物中心，离家才三个街区。",
+    "里有杂货店、银行、书店和电影院。",
+    "爸妈常去那家杂货店，我有时跟着。",
+    "社区里我最爱的是书店。",
+    "周末爱去，安静，椅子还特别舒服。",
+    "一读就是一下午。",
+    "邻居和气有礼，看着人人都过得舒坦。"
+   ]
+  },
+  {
+   "key": "U05_CX",
+   "unit": 5,
+   "no": "Understanding cultures",
+   "title": "The six-foot lane",
+   "title_zh": "六尺巷",
+   "kind": "文化故事 · 单人朗读",
+   "en": [
+    "In the Qing Dynasty, there was a famous family in Tongcheng, Anhui — the Zhang family.",
+    "Zhang Ying was a Daxueshi in Beijing. He held great power.",
+    "The Zhangs' house neighboured on the Wus'. There was a narrow lane between the two houses.",
+    "The Wus planned to build their house and take up this lane.",
+    "The Zhangs wrote a letter to Zhang Ying. They asked Zhang Ying to deal with this problem.",
+    "Zhang Ying wrote back a few lines.",
+    "He asked his family to give away their three feet of land to their neighbour.",
+    "The Wu family felt ashamed. They also gave their three feet away.",
+    "This is why there is now the historic six-foot lane."
+   ],
+   "zh": [
+    "清代安徽桐城有户望族，张家。",
+    "张英在京任大学士，位高权重。",
+    "张宅与吴宅相邻，中间留着一条窄巷。",
+    "吴家要翻修房子，想占这条巷。",
+    "张家写信进京，请张英出面。",
+    "张英只回了几行字。",
+    "他让家里把自家三尺地让给邻居。",
+    "吴家惭愧，也退让了三尺。",
+    "这便是如今那段有名的六尺巷。"
+   ]
+  },
+  {
+   "key": "U06_Lesson1",
+   "unit": 6,
+   "no": "Lesson 1",
+   "title": "Let's DIY!",
+   "title_zh": "我们动手做吧！",
+   "kind": "手工课对话 · 师生四人分声",
+   "en": [
+    "It's time for our shop class now. I brought a lot of wood. Let's DIY!",
+    "What would you like to do with the wood?",
+    "Hmm... I'd like to make a bird house.",
+    "Why do you want to do that?",
+    "I want to put it in a tree. It will be a home for wild birds.",
+    "That's great! What about you, Peter?",
+    "I want to make a small table. It will be a gift for my grandparents.",
+    "Good idea. And you, Tom?",
+    "I want to make a penguin. I will give it to my little sister.",
+    "Good. How do you plan to make it?",
+    "I will draw a penguin on the wood. Then, I will cut out the shape.",
+    "I'm looking forward to seeing your great ideas come to life. Let's get started!",
+    "DIY is short for do-it-yourself. It is quite popular throughout the world."
+   ],
+   "zh": [
+    "该上劳技课啦，我带了好多木料，咱们动手做！",
+    "你想用木头做点什么？",
+    "嗯……我想做个鸟窝。",
+    "为什么想做这个？",
+    "想挂到树上，给野鸟安个家。",
+    "真棒！你呢，彼得？",
+    "我想做张小桌子，送给爷爷奶奶。",
+    "好主意。汤姆，你呢？",
+    "我想做只企鹅，送给妹妹。",
+    "好，打算怎么做？",
+    "先在木板上画企鹅，再把形状锯下来。",
+    "等着看你们的好点子成型，开工吧！",
+    "DIY 就是「自己动手」，在全世界都很流行。"
+   ]
+  },
+  {
+   "key": "U06_Lesson2",
+   "unit": 6,
+   "no": "Lesson 2",
+   "title": "Paper cutting",
+   "title_zh": "剪纸",
+   "kind": "说明文 · 单人朗读",
+   "en": [
+    "Paper cutting is a traditional art form in China. I love it!",
+    "When I was a child, I watched my grandma turn paper into flowers, trees, humans, animals and almost anything else.",
+    "She has magic hands. Her works are lively and beautiful.",
+    "Later Grandma gave me a pair of scissors and taught me to make different paper-cuts.",
+    "We make paper-cuts with red paper to welcome the Chinese New Year.",
+    "We put them on the walls and windows.",
+    "We hope they bring us good luck and happiness in the coming year.",
+    "Paper cutting is creative. Do you want to do a paper-cut by yourself?",
+    "You can use your imagination in your paper-cuts. Try it now!"
+   ],
+   "zh": [
+    "剪纸是中国传统艺术，我特别喜欢！",
+    "小时候看奶奶把纸变成花、树、人物、动物，几乎什么都剪得出来。",
+    "她有一双巧手，作品又活又美。",
+    "后来奶奶给我一把剪刀，教我剪各种花样。",
+    "我们用红纸剪窗花，迎新年。",
+    "贴在墙上、窗上。",
+    "盼着来年好运又欢喜。",
+    "剪纸最讲创意，想自己试一幅吗？",
+    "尽管把想象剪进去，现在就试试！"
+   ]
+  },
+  {
+   "key": "U06_Lesson3",
+   "unit": 6,
+   "no": "Lesson 3",
+   "title": "What is in the box?",
+   "title_zh": "盒子里是什么？",
+   "kind": "对话 · 王梅与李琳（两女生分声）",
+   "en": [
+    "What's in the box?",
+    "Can you guess?",
+    "No idea. Come on! What is it?",
+    "Let's open the box together.",
+    "Wow! It's a cute monkey and some costumes!",
+    "I made the monkey out of clay. I painted it myself.",
+    "That's wonderful. Did you make the costumes by yourself?",
+    "Yes, I used some old cloth. It's easy.",
+    "That's great. Can I put the costumes on the monkey?",
+    "Go ahead.",
+    "Done! Let's see... It's the Monkey King!",
+    "The Dragon Boat Festival is coming. Let's make some small dragon boats by ourselves.",
+    "We can give them to our friends.",
+    "Good idea! DIY is fun and creative."
+   ],
+   "zh": [
+    "盒子里是什么？",
+    "你猜猜？",
+    "猜不着。快说呀，到底是什么？",
+    "咱们一起打开吧。",
+    "哇！一只小猴子和几套小戏服！",
+    "猴子是我用黏土捏的，自己上的色。",
+    "太棒了，戏服也是你做的？",
+    "对，用了些旧布，挺简单。",
+    "真好，我能给猴子穿上吗？",
+    "穿吧。",
+    "好啦！瞧……是美猴王！",
+    "端午快到了，咱们自己做几只小龙舟吧。",
+    "可以送给朋友。",
+    "好主意！自己动手又好玩又有创意。"
+   ]
+  },
+  {
+   "key": "U06_Lesson4",
+   "unit": 6,
+   "no": "Lesson 4",
+   "title": "Chinese kites",
+   "title_zh": "中国风筝",
+   "kind": "说明文 · 单人朗读",
+   "en": [
+    "Kites are a traditional form of art in China. They have a history of about 2,300 years.",
+    "Traditional kite patterns can mean many things, including good luck, long life, and happiness.",
+    "People fly kites to express their wishes for a better life.",
+    "Last week, there was a kite festival at our school.",
+    "We were happy to be able to make kites ourselves. My group made a special one.",
+    "First, we got different materials: special paper, a string, bamboo sticks, scissors, and glue.",
+    "Next, we cut the paper into a shape.",
+    "Then, we connected the string to the main part of the kite.",
+    "Finally, we drew beautiful patterns on our kite.",
+    "On the day of the festival, we had so much fun. There were many beautiful kites in the sky.",
+    "They came in many different shapes.",
+    "Some kites looked like birds, some looked like butterflies, and some looked like fish.",
+    "Guess what our kite was. It was a dragon! We won a special award at the festival."
+   ],
+   "zh": [
+    "风筝是中国传统工艺，约有两千三百年历史。",
+    "老花样讲究多：吉利、长寿、喜气都在里头。",
+    "放风筝，是把好日子的心愿放上天。",
+    "上周学校办了风筝节。",
+    "能自己扎风筝，大家特高兴，我们组做了一只特别的。",
+    "先备料：专用纸、线、竹条、剪刀、胶水。",
+    "再把纸裁成形状。",
+    "然后把线系到风筝骨架上。",
+    "最后在面上画好看的纹样。",
+    "风筝节那天玩疯了，满天都是漂亮风筝。",
+    "形状各式各样。",
+    "有的像鸟，有的像蝶，有的像鱼。",
+    "猜我们做的是什么？一条龙！还拿了特别奖。"
+   ]
+  },
+  {
+   "key": "U06_Lesson5",
+   "unit": 6,
+   "no": "Lesson 5",
+   "title": "How to make a poster",
+   "title_zh": "怎样做海报",
+   "kind": "步骤说明 · 单人朗读",
+   "en": [
+    "Do you know how to make a poster? Let's try!",
+    "Step 1: Choose a subject. You can discuss with your partner.",
+    "Step 2: Search the internet for information on the subject.",
+    "Step 3: Choose an eye-catching title.",
+    "Step 4: Take notes on important points. Make those points clear and short.",
+    "Step 5: Prepare materials. Pencils, markers, scissors, paper, and rulers should be on your list.",
+    "Step 6: Add pictures and words. Draw or cut out some pretty pictures. Write information under the title.",
+    "All in all, your poster should have a subject, an eye-catching title, useful information, nice pictures, and a slogan.",
+    "The key to a good poster is to organise the information well."
+   ],
+   "zh": [
+    "会做海报吗？试试看！",
+    "第一步：定主题，可以和搭档商量。",
+    "第二步：上网查这个主题的资料。",
+    "第三步：起个抓眼的标题。",
+    "第四步：记要点，写清楚、写简短。",
+    "第五步：备材料——铅笔、马克笔、剪刀、纸、尺子都列上。",
+    "第六步：配图配文，画或剪些好看的图，标题下写信息。",
+    "总之要有主题、亮眼标题、有用信息、好看的图，再加一句口号。",
+    "好海报的诀窍，是把信息排明白。"
+   ]
+  },
+  {
+   "key": "U06_CX",
+   "unit": 6,
+   "no": "Understanding cultures",
+   "title": "Lu Ban — the legendary master carpenter",
+   "title_zh": "鲁班——传奇木匠大师",
+   "kind": "人物故事 · 单人朗读",
+   "en": [
+    "Lu Ban, or Gongshu Ban, was born in the State of Lu.",
+    "When he was young, Lu Ban worked with his family. He was a quick learner.",
+    "He was also creative. He had great interest in inventing new tools.",
+    "One day, Lu Ban cut his finger on a leaf. He saw that the leaf had teeth on its edges.",
+    "He realised that a toothed edge could make cutting easier.",
+    "In the following days, Lu Ban invented the first saw in history.",
+    "Lu Ban invented many other things, such as grappling hooks and rams for fighting on boats and the cloud ladder for attacking walled towns.",
+    "He also helped build many bridges and palaces in the State of Lu and other states.",
+    "He made a big difference in China."
+   ],
+   "zh": [
+    "鲁班，又名公输班，生在鲁国。",
+    "年轻时跟着家里干活，学得特别快。",
+    "他还有巧思，最爱琢磨新工具。",
+    "一天，他被一片叶子划破手指，发现叶缘长着小齿。",
+    "他想到：带齿的边，割起来更省劲。",
+    "没几天，他造出了历史上第一把锯。",
+    "他还发明了许多东西：水战用的钩拒、撞具，攻城用的云梯。",
+    "鲁国和别国的许多桥、宫殿，也有他一份力。",
+    "他实实在在改变了中国。"
+   ]
+  },
+  {
+   "key": "U07_Lesson1",
+   "unit": 7,
+   "no": "Lesson 1",
+   "title": "You are what you eat!",
+   "title_zh": "人如其食！",
+   "kind": "对话 · 詹妮与丹尼（男女分声）",
+   "en": [
+    "What would you like to have for lunch, Danny?",
+    "Today I would like a salad with many different vegetables.",
+    "That's surprising! You don't like vegetables, right?",
+    "Well, vegetables are healthy. They are good for us.",
+    "That's true.",
+    "To tell you the truth, I decided to change my eating habits last night.",
+    "Really, Danny?",
+    "Yes. Last night, I ate five donuts as usual.",
+    "My uncle said to me, \"You shouldn't eat so many donuts at a time.",
+    "It's not good for your health. You should also eat some vegetables.\"",
+    "Your uncle is right.",
+    "He also told me, \"You are what you eat!\" Later that night, I had a dream.",
+    "In the dream I became a big donut and everyone tried to eat me. It was awful!",
+    "Oh no! Poor Danny!",
+    "Yeah! Then I woke up and decided to have a balanced diet.",
+    "It's a good change, Danny! We all need a balanced diet."
+   ],
+   "zh": [
+    "丹尼，午饭想吃什么？",
+    "今天想要一份蔬菜多多的大拌菜。",
+    "真稀奇！你不是不爱吃菜吗？",
+    "嗯，蔬菜健康，对身体好。",
+    "这倒没错。",
+    "说实话，昨晚我决定改改饮食习惯。",
+    "真的吗，丹尼？",
+    "真的。昨晚照旧吃了五个甜甜圈。",
+    "叔叔对我说：「一次别吃这么多甜甜圈，",
+    "对健康不好，也得吃点菜。」",
+    "你叔叔说得对。",
+    "他还说「人如其食」！当晚我就做了个梦。",
+    "梦里我变成一个大甜甜圈，人人都来咬我，太吓人了！",
+    "哎呀，可怜的丹尼！",
+    "可不是！醒来我就决定好好均衡饮食。",
+    "这改变好，丹尼！谁都得吃得均衡。"
+   ]
+  },
+  {
+   "key": "U07_Lesson2",
+   "unit": 7,
+   "no": "Lesson 2",
+   "title": "Exercising more",
+   "title_zh": "多运动",
+   "kind": "短文与小诗 · 单人朗读",
+   "en": [
+    "Ben and Tim are good friends. They used to exercise a lot together.",
+    "They ran after school. They played sports outdoors.",
+    "But now Tim watches too many videos on his phone and plays lots of computer games.",
+    "And he is putting on weight. Ben worries about Tim. He sends his friend a poem:",
+    "Don't be a couch potato all day.",
+    "And I think there is another way!",
+    "Play a game and have fun.",
+    "Ride a bike and stay in the sun!",
+    "Tim arrives home from school. There is a letter at his front door. It's Ben's poem!",
+    "He reads the poem and smiles. He decides to make a change.",
+    "Tim exercises more. He plays sports almost every day.",
+    "He often goes for a walk and plays badminton or tennis with Ben.",
+    "He is becoming healthy again. Ben is happy for him."
+   ],
+   "zh": [
+    "本和蒂姆是好朋友，以前常一起运动。",
+    "放学后跑步，在户外打球。",
+    "可如今蒂姆手机刷个没完，还老打电脑游戏。",
+    "人也胖了。本替他担心，寄去一首小诗：",
+    "别整天瘫在沙发上，",
+    "我看还有别的活法！",
+    "去打场球，乐一乐。",
+    "骑上车，晒晒太阳！",
+    "蒂姆放学回家，门口有封信，正是本的诗！",
+    "读完他笑了，决定改一改。",
+    "蒂姆动得多了，几乎天天运动。",
+    "常和本散步、打羽毛球或网球。",
+    "他又结实起来了，本替他高兴。"
+   ]
+  },
+  {
+   "key": "U07_Lesson3",
+   "unit": 7,
+   "no": "Lesson 3",
+   "title": "Good sleep for good health",
+   "title_zh": "好睡眠，好身体",
+   "kind": "说明文 · 单人朗读",
+   "en": [
+    "Getting enough sleep is important for your health.",
+    "Sleep gives you time to rest and helps you feel refreshed in the morning.",
+    "When you don't sleep well, you may feel sleepy all day.",
+    "You can't think or work well. Sometimes, you may have trouble getting along with others.",
+    "What can you do to sleep well?",
+    "Don't stay up late. Go to bed at the same time every night.",
+    "Don't spend too much time on your phone before going to bed. Your brain needs to calm down.",
+    "The light from the screen can keep you awake.",
+    "Put your phone away 30 minutes or more before bedtime.",
+    "Keep your room dark and quiet.",
+    "This will help you sleep well all night.",
+    "Remember the saying: early to bed and early to rise makes us healthy, wealthy, and wise."
+   ],
+   "zh": [
+    "睡够，对身体很重要。",
+    "睡觉让身体歇过来，早上才有精神。",
+    "睡不好，一整天都犯困。",
+    "脑子转不动，做事也差，有时还容易跟人处不好。",
+    "怎样才能睡好？",
+    "别熬夜，每天固定时间上床。",
+    "睡前别刷太久手机，大脑得静下来。",
+    "屏幕的光会让人睡不着。",
+    "睡前至少半小时把手机放远。",
+    "房间保持暗、保持静。",
+    "这样一整夜都睡得踏实。",
+    "记住老话：早睡早起，健康、富足又聪明。"
+   ]
+  },
+  {
+   "key": "U07_Lesson4",
+   "unit": 7,
+   "no": "Lesson 4",
+   "title": "Tim's healthy lifestyle",
+   "title_zh": "蒂姆的健康生活方式",
+   "kind": "日记 · Tim 男声朗读",
+   "en": [
+    "Dear Diary,",
+    "Good exercise, enough sleep, and a balanced diet can help us build a strong body.",
+    "A healthy body helps me live a better life.",
+    "Thanks to Ben's efforts, he and I exercise every day after school.",
+    "Sometimes we go for a walk; sometimes we play badminton or tennis.",
+    "Physical activity helps me feel better and happier.",
+    "I cut down on my video and game time. I'm getting nine hours of sleep a night.",
+    "Having enough sleep is very important. It helps me do well in school.",
+    "I am developing healthier eating habits.",
+    "Healthy foods include vegetables, fruits, milk, eggs, meat, and fish.",
+    "Of course, I drink plenty of water every single day. I love pizza but I eat it less often.",
+    "A healthy lifestyle is about healthy choices. Drink water instead of soft drinks.",
+    "Eat fruit instead of sweets. Simple choices can make a huge difference!"
+   ],
+   "zh": [
+    "亲爱的日记：",
+    "多运动、睡够、吃得均衡，身子才结实。",
+    "身体好，日子才过得更好。",
+    "多亏本拉着，我俩每天放学后都锻炼。",
+    "有时散步，有时打羽毛球或网球。",
+    "动一动，人舒服了，也开心了。",
+    "我少刷视频、少打游戏，现在每晚睡九小时。",
+    "睡够特别要紧，功课也跟着上来了。",
+    "我正养成更健康的吃法。",
+    "健康食物有蔬菜、水果、奶、蛋、肉和鱼。",
+    "当然每天都喝够水。披萨仍爱，只是少吃了。",
+    "健康生活就是选对：喝水，不喝汽水。",
+    "吃水果，不吃糖。小小的选择，差别可大啦！"
+   ]
+  },
+  {
+   "key": "U07_Lesson5",
+   "unit": 7,
+   "no": "Lesson 5",
+   "title": "A lifestyle survey",
+   "title_zh": "生活方式调查",
+   "kind": "调查播报 · 单人朗读",
+   "en": [
+    "Hello. This is the Health Channel.",
+    "Today we are going to present you a health survey from the UK.",
+    "Do you keep a healthy and balanced diet? In the UK, 40% of the interviewees say yes.",
+    "However, 3% of the interviewees never have healthy food. Most of them are overweight.",
+    "How often do you play sports or exercise? 13% of the interviewees do sports or exercise every day.",
+    "They are happy and energetic. 2% of the interviewees exercise once a month.",
+    "How are your sleeping habits? 1 in 10 British people only get 2 to 4 hours of sleep per night.",
+    "Only 33% get 7 to 8 hours of sleep per night.",
+    "Health is a matter of great importance to us. Do you have a healthy lifestyle?"
+   ],
+   "zh": [
+    "您好，这里是健康频道。",
+    "今天为您带来一份英国的健康调查。",
+    "饮食均衡吗？英国受访者里 40% 说是。",
+    "但也有 3% 从不吃健康食物，多数偏胖。",
+    "多久运动一次？13% 的人天天动。",
+    "他们快活又有劲；另有 2% 一个月才动一回。",
+    "睡眠呢？每十个英国人里就有一个每晚只睡 2 到 4 小时。",
+    "只有 33% 能睡够 7 到 8 小时。",
+    "健康是头等大事，你的生活方式健康吗？"
+   ]
+  },
+  {
+   "key": "U07_CX",
+   "unit": 7,
+   "no": "Understanding cultures",
+   "title": "Tai Chi",
+   "title_zh": "太极",
+   "kind": "对话 · 丹尼与刘燕（男女分声）",
+   "en": [
+    "Hey! Liu Yan, you have perfect balance! I want to have good balance too.",
+    "Please tell me how.",
+    "Well, I practice Tai Chi. It helps me become patient, focused, and relaxed.",
+    "Cool! That's just what I need! What is Tai Chi then?",
+    "Tai Chi is an ancient Chinese martial art.",
+    "It includes a series of slow and gentle movements. It is good for health.",
+    "Can you teach me to practice Tai Chi?",
+    "Sure! Let's warm up first. Now take a slow, deep breath like me.",
+    "You must learn to control your energy. Don't shake your body.",
+    "Okay... I'm getting the hang of it.",
+    "I think I can become a Tai Chi master one day!"
+   ],
+   "zh": [
+    "嘿！刘岩，你平衡感真好，我也想练出来。",
+    "教教我呗。",
+    "我练太极，它让我有耐心、能专注、也放松。",
+    "酷！正合我需！太极到底是什么？",
+    "太极是中国一门古老的武术。",
+    "一套缓慢柔和的动作，对身体很好。",
+    "你能教我练吗？",
+    "当然！先热身，跟着我慢慢深吸一口气。",
+    "得学会收着劲儿，身子别晃。",
+    "好……我好像摸着门道了。",
+    "说不定哪天我也能成太极高手！"
+   ]
+  },
+  {
+   "key": "U08_Lesson1",
+   "unit": 8,
+   "no": "Lesson 1",
+   "title": "Why are plants important?",
+   "title_zh": "植物为什么重要？",
+   "kind": "对话 · 李明与王梅（男女分声）",
+   "en": [
+    "I love the forest. There are so many trees here. The air is fresh.",
+    "Trees and other plants are important for us.",
+    "Yes, you are right. Plants clean the air.",
+    "They give us food like fruits and vegetables.",
+    "Some medicine and clothing are also made from plants.",
+    "The forest is important for animals, too.",
+    "Many animals live in the forest and eat leaves and fruits from the trees.",
+    "Plants also play a part in the water cycle.",
+    "And they cover the soil. That way, the wind and water don't carry the soil away.",
+    "Plants make the world look beautiful.",
+    "Indeed, we can't live without plants!"
+   ],
+   "zh": [
+    "我爱森林，这儿树好多，空气真清新。",
+    "树木花草对我们很重要。",
+    "没错，植物能净化空气。",
+    "还给我们水果、蔬菜这样的食物。",
+    "有些药和布料也来自植物。",
+    "森林对动物同样要紧。",
+    "许多动物住在林子里，吃树上的叶和果。",
+    "植物还参与水循环。",
+    "它们盖住土壤，风和水就冲不走泥土。",
+    "植物把世界打扮得好看。",
+    "真的，离了植物我们活不了！"
+   ]
+  },
+  {
+   "key": "U08_Lesson2",
+   "unit": 8,
+   "no": "Lesson 2",
+   "title": "Gardening with Mary",
+   "title_zh": "与玛丽一起园艺",
+   "kind": "节目介绍 · 单人朗读",
+   "en": [
+    "Do you like gardening? Don't miss out on Gardening with Mary on Saturday afternoons.",
+    "Mary Green will show you the best ways to grow all kinds of plants.",
+    "She has lots of good advice for every gardener!",
+    "What kinds of flowers will grow best in your garden?",
+    "When is the best time to plant vegetables? How much water do new trees need?",
+    "Mary knows. She has all the answers!",
+    "Gardening is a very enjoyable hobby, says Mary Green.",
+    "First, you have fun working in your garden. I just love to dig in the soil!",
+    "Then, you can enjoy nice flowers and fresh fruits and vegetables from your own garden.",
+    "Mary Green wrote many popular books about gardening. Now she has a TV show!",
+    "Watch Mary at work in her own garden. She will plant an apple tree.",
+    "She will show you the best place to grow potatoes.",
+    "She will tell you about her favourite flowers: roses.",
+    "Log onto our website and post your questions there.",
+    "During the show, she will read the posts and answer your questions."
+   ],
+   "zh": [
+    "喜欢园艺吗？周六下午别错过《和玛丽学园艺》。",
+    "玛丽·格林教你怎么把各类花草种得最好。",
+    "每个爱种花的人，她都有好主意！",
+    "你家园子里什么花长得最旺？",
+    "菜什么时候种最好？新栽的树要浇多少水？",
+    "玛丽都知道，答案全在她那儿！",
+    "玛丽说，园艺是件特别享受的爱好。",
+    "先是在园子里干活就开心，我就爱翻土！",
+    "接着还能赏自家的花、吃自家新鲜果蔬。",
+    "她写过好多畅销园艺书，如今有了电视节目！",
+    "看她在自家花园忙活，她要种一棵苹果树。",
+    "还会告诉你哪儿种土豆最合适。",
+    "也聊聊她最爱的花：玫瑰。",
+    "上我们网站把问题留下来。",
+    "节目里她会读留言，一一作答。"
+   ]
+  },
+  {
+   "key": "U08_Lesson3",
+   "unit": 8,
+   "no": "Lesson 3",
+   "title": "The elephants' journey home",
+   "title_zh": "大象回家之旅",
+   "kind": "网页新闻 · 单人朗读",
+   "en": [
+    "Good news! The Asian elephants are finally back home!",
+    "In 2021, 17 elephants left home and headed north.",
+    "They travelled about 500 kilometres and visited many places in Yunnan, China.",
+    "They walked through forests, rivers, mountains, and even streets in the cities.",
+    "They ate in the fields and slept in the wild.",
+    "During their journey, Chinese police officers protected them all along the way.",
+    "Asian elephants are endangered.",
+    "Zhang Li, a professor from Beijing Normal University, said,",
+    "Human engineering developments made the lives of elephants difficult.",
+    "However, China works hard to protect elephants.",
+    "It provides first-class protection to elephants as well as giant pandas.",
+    "China's Yunnan Province is home to Asian elephants."
+   ],
+   "zh": [
+    "好消息！亚洲象终于回家啦！",
+    "2021 年，17 头大象离家北上。",
+    "走了约五百公里，逛过中国云南好多地方。",
+    "穿过森林、河流、山岭，连城里街道也走过。",
+    "在田里吃，在野外睡。",
+    "一路都有中国民警护着。",
+    "亚洲象是濒危动物。",
+    "北京师范大学张立教授说：",
+    "人类工程建设让大象的日子变难了。",
+    "不过中国一直在努力保护它们。",
+    "给大象和大熊猫一样最高级别的保护。",
+    "中国云南，就是亚洲象的家。"
+   ]
+  },
+  {
+   "key": "U08_Lesson4",
+   "unit": 8,
+   "no": "Lesson 4",
+   "title": "It's time to protect them!",
+   "title_zh": "该保护它们了！",
+   "kind": "说明文 · 单人朗读",
+   "en": [
+    "Endangered animals are those that are at risk of dying out.",
+    "They must be protected to keep our environment balanced.",
+    "Loss of wildlife can happen naturally.",
+    "Dinosaurs, for example, died out about 65 million years ago.",
+    "Loss of wildlife can happen because of human activity.",
+    "Expanding housing, industry, and farming harms wildlife.",
+    "A study from 2016 shows that nearly 72% of the endangered animals are at risk because of hunting and fishing.",
+    "Nearly 62% are endangered by farming, 35% by city development, and 27% by diseases.",
+    "For example, long-nosed monkeys live in Southeast Asia. They are famous for their large noses.",
+    "But now, they become endangered because of habitat loss, pollution, and hunting."
+   ],
+   "zh": [
+    "濒危动物，就是有灭绝危险的那些。",
+    "必须保护它们，环境才平衡。",
+    "物种消失也可能是自然发生的。",
+    "比如恐龙，约六千五百万年前灭绝。",
+    "也可能因人类活动而起。",
+    "住房、工厂、农田越扩，野生动物越受伤。",
+    "2016 年研究显示，近 72% 的濒危动物受猎捕和捕捞威胁。",
+    "近 62% 因农耕、35% 因城市扩张、27% 因疾病。",
+    "比如东南亚的长鼻猴，以大鼻子出名。",
+    "如今却因栖息地减少、污染和猎捕而濒危。"
+   ]
+  },
+  {
+   "key": "U08_Lesson5",
+   "unit": 8,
+   "no": "Lesson 5",
+   "title": "A national park",
+   "title_zh": "一座国家公园",
+   "kind": "新闻 · 单人朗读",
+   "en": [
+    "In the national park of the Qilian Mountains in China, people discovered over 70 kinds of wildlife.",
+    "The park is on the list of the country's key protection projects.",
+    "The Qilian Mountain National Park is in Gansu Province in northwest China.",
+    "The local government began setting up the park to protect wildlife in 2017.",
+    "But the protection of the wildlife and food chain started in early 2011.",
+    "The food chain for wild animals here is becoming complete, says Ma Duifang.",
+    "Ma is head of the Animal Management Division at the national park.",
+    "He believes that protecting the food chain is important.",
+    "It can increase the number of wild animals."
+   ],
+   "zh": [
+    "中国祁连山国家公园里，人们发现了七十多种野生动物。",
+    "公园列进了国家重点保护工程。",
+    "祁连山国家公园在中国西北的甘肃。",
+    "当地政府 2017 年着手建园护兽。",
+    "而对野生动物和食物链的保护，2011 年初就开始了。",
+    "马堆芳说，这里野生动物的食物链正越来越完整。",
+    "他是公园动物管理科负责人。",
+    "他认为护住食物链很关键。",
+    "野生动物数量就能多起来。"
+   ]
+  },
+  {
+   "key": "U08_CX",
+   "unit": 8,
+   "no": "Understanding cultures",
+   "title": "Time on the earth",
+   "title_zh": "地球上的时间",
+   "kind": "科普短文 · 单人朗读",
+   "en": [
+    "Our planet is about 4.6 billion years old.",
+    "According to the latest research, humans appeared only 2.5 million years ago.",
+    "If we shorten this into one day, humans appeared in the last two minutes.",
+    "How did that happen?",
+    "Midnight on the earth started with a burst of volcanoes.",
+    "Around 3 to 4 a.m., life appeared at the bottom of the oceans.",
+    "At 6 p.m., water and sunlight began to provide energy for life.",
+    "All kinds of plants started to grow.",
+    "At 9 p.m., the earth gave birth to different creatures.",
+    "At 11:30 p.m., dinosaurs appeared.",
+    "They were one of the largest creatures in the history of the earth.",
+    "The last 20 minutes of the day was the \"busiest\" time:",
+    "after the age of dinosaurs, it was the age of all kinds of animals, including humans."
+   ],
+   "zh": [
+    "我们的星球约四十六亿岁了。",
+    "最新研究说，人类直到二百五十万年前才出现。",
+    "若压成一天，人类出现在最后两分钟。",
+    "这是怎么排的？",
+    "地球的「零点」，从一阵火山喷发开始。",
+    "凌晨三四点，海底有了生命。",
+    "傍晚六点，水和阳光开始养活生命。",
+    "各类植物长了起来。",
+    "晚上九点，地球迎来万千生灵。",
+    "十一点半，恐龙登场。",
+    "它们是地球史上最庞大的生命之一。",
+    "最后二十分钟最「热闹」：",
+    "恐龙时代之后，轮到各类动物，也包括人类。"
+   ]
+  }
+ ],
+ "source": "七下 U2–U8 定稿版式 · 云端端到端（与 U1 同版式）"
+}
