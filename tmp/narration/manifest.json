@@ -1,0 +1,234 @@
+[
+  {
+    "file": "form1_00.mp3",
+    "form": "form1",
+    "scene": 0,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "text": "这一课，我们讲 Lesson 1 Hello! 里的四个语法点。",
+    "bytes": 29952
+  },
+  {
+    "file": "form1_01.mp3",
+    "form": "form1",
+    "scene": 1,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "text": "先看 be 动词三兄弟。I 用 am，单数用 is，you、we 和复数用 are。",
+    "bytes": 45792
+  },
+  {
+    "file": "form1_02.mp3",
+    "form": "form1",
+    "scene": 2,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "text": "看课文里的这三句，红笔划出的就是 be 动词。",
+    "bytes": 28656
+  },
+  {
+    "file": "form1_03.mp3",
+    "form": "form1",
+    "scene": 3,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "text": "再看物主代词 my 和 your。后面必须跟名词，不能单独使用。",
+    "bytes": 38736
+  },
+  {
+    "file": "form1_04.mp3",
+    "form": "form1",
+    "scene": 4,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "text": "问名字用 What's your name? What's 就是 What is 的缩写。回答可以说 My name is，也可以说 I'm。",
+    "bytes": 54432
+  },
+  {
+    "file": "form1_05.mp3",
+    "form": "form1",
+    "scene": 5,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "text": "把 be 动词提到句首，就成了一般疑问句。Are you from China?",
+    "bytes": 36144
+  },
+  {
+    "file": "form1_06.mp3",
+    "form": "form1",
+    "scene": 6,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "text": "特别注意这一处：肯定简答要说 Yes, I am，不能说 Yes, I'm。",
+    "bytes": 40032
+  },
+  {
+    "file": "form1_07.mp3",
+    "form": "form1",
+    "scene": 7,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "text": "记一句就够：我用 am，你用 are，is 跟着他、她、它；单数 is，复数 are。本课完。",
+    "bytes": 55008
+  },
+  {
+    "file": "form2_00.mp3",
+    "form": "form2",
+    "scene": 0,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "text": "第一单元语法精讲，Lesson 1 Hello!。请跟着讲义，从上往下看。",
+    "bytes": 39456
+  },
+  {
+    "file": "form2_01.mp3",
+    "form": "form2",
+    "scene": 1,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "text": "第一块，be 动词与主语一致。I 用 am，单数用 is，you、we、复数用 are。下面三条例句都来自课文。",
+    "bytes": 67248
+  },
+  {
+    "file": "form2_02.mp3",
+    "form": "form2",
+    "scene": 2,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "text": "第二块，形容词性物主代词。my、your 后面必须跟名词，对照表里列出了人称变化。",
+    "bytes": 54576
+  },
+  {
+    "file": "form2_03.mp3",
+    "form": "form2",
+    "scene": 3,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "text": "第三块，问名字。What's 等于 What is，结构是 What 加 is 加 your name。",
+    "bytes": 44496
+  },
+  {
+    "file": "form2_04.mp3",
+    "form": "form2",
+    "scene": 4,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "text": "第四块，一般疑问句与简答，以及后面这条易错警示，考试常考。",
+    "bytes": 39312
+  },
+  {
+    "file": "form2_05.mp3",
+    "form": "form2",
+    "scene": 5,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "text": "最后是随堂检测。先自己做，再对下面的参考答案。",
+    "bytes": 35280
+  },
+  {
+    "file": "form3_00.mp3",
+    "form": "form3",
+    "scene": 0,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "text": "Hello! 里的语法小剧场，开演。",
+    "bytes": 24768
+  },
+  {
+    "file": "form3_01.mp3",
+    "form": "form3",
+    "scene": 1,
+    "voice": "en-US-GuyNeural",
+    "text": "Hello! I'm Li Ming. What's your name?",
+    "bytes": 31536
+  },
+  {
+    "file": "form3_02.mp3",
+    "form": "form3",
+    "scene": 2,
+    "voice": "en-US-JennyNeural",
+    "text": "My name is Wang Mei. Nice to meet you!",
+    "bytes": 25344
+  },
+  {
+    "file": "form3_03.mp3",
+    "form": "form3",
+    "scene": 3,
+    "voice": "zh-CN-YunxiNeural",
+    "text": "咦？一个说 I'm，一个说 My name is，到底哪个对呀？",
+    "bytes": 40176
+  },
+  {
+    "file": "form3_04.mp3",
+    "form": "form3",
+    "scene": 4,
+    "voice": "en-US-GuyNeural",
+    "text": "Hi, Wang Mei. Are you from China?  Yes, I am.",
+    "bytes": 38736
+  },
+  {
+    "file": "form3_05.mp3",
+    "form": "form3",
+    "scene": 5,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "text": "两种回答都对！I'm 等于 I am，主语是 I，所以用 am；My name is 的主语是 name，是单数，所以用 is。",
+    "bytes": 61344
+  },
+  {
+    "file": "form3_06.mp3",
+    "form": "form3",
+    "scene": 6,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "text": "还要记住：肯定简答要说 Yes, I am，不能缩写成 Yes, I'm。",
+    "bytes": 39744
+  },
+  {
+    "file": "form4_00.mp3",
+    "form": "form4",
+    "scene": 0,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "text": "先找主语，再选 be 动词。主语是 I，就用 am。",
+    "bytes": 33696
+  },
+  {
+    "file": "form4_01.mp3",
+    "form": "form4",
+    "scene": 1,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "text": "换个主语就换 be：单数用 is，复数用 are。我用 am，你用 are，is 跟着他、她、它。",
+    "bytes": 53424
+  },
+  {
+    "file": "form4_02.mp3",
+    "form": "form4",
+    "scene": 2,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "text": "问句把 be 提到句首。肯定简答要说 Yes, I am，别说 Yes, I'm。",
+    "bytes": 43200
+  },
+  {
+    "file": "form5_00.mp3",
+    "form": "form5",
+    "scene": 0,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "text": "一张图，看懂 Lesson 1 的自我介绍句型。",
+    "bytes": 24768
+  },
+  {
+    "file": "form5_01.mp3",
+    "form": "form5",
+    "scene": 1,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "text": "第一条分支，说自己：I am Li Ming，I'm Jenny，My name is Danny。",
+    "bytes": 38160
+  },
+  {
+    "file": "form5_02.mp3",
+    "form": "form5",
+    "scene": 2,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "text": "第二条分支，问对方：What's your name? Are you from China? How are you doing?",
+    "bytes": 44064
+  },
+  {
+    "file": "form5_03.mp3",
+    "form": "form5",
+    "scene": 3,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "text": "第三条分支，回答和介绍：Yes, I am。还有 This is my friend Danny。",
+    "bytes": 45072
+  },
+  {
+    "file": "form5_04.mp3",
+    "form": "form5",
+    "scene": 4,
+    "voice": "zh-CN-XiaoxiaoNeural",
+    "text": "最后记一句：I 用 am，单数 is，复数 are；肯定简答不缩写。",
+    "bytes": 39456
+  }
+]
