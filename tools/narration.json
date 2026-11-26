@@ -1,0 +1,70 @@
+{
+  "note": "五种形式 × 分屏口播稿。每段对应一个画面场景，视频时长由该段语音时长决定，天然音画同步。",
+  "voices": {
+    "zh_f": "zh-CN-XiaoxiaoNeural",
+    "zh_m": "zh-CN-YunxiNeural",
+    "en_f": "en-US-JennyNeural",
+    "en_m": "en-US-GuyNeural"
+  },
+  "forms": [
+    {
+      "id": "form1",
+      "name": "板书卡片",
+      "scenes": [
+        {"t": "这一课，我们讲 Lesson 1 Hello! 里的四个语法点。", "v": "zh_f"},
+        {"t": "先看 be 动词三兄弟。I 用 am，单数用 is，you、we 和复数用 are。", "v": "zh_f"},
+        {"t": "看课文里的这三句，红笔划出的就是 be 动词。", "v": "zh_f"},
+        {"t": "再看物主代词 my 和 your。后面必须跟名词，不能单独使用。", "v": "zh_f"},
+        {"t": "问名字用 What's your name? What's 就是 What is 的缩写。回答可以说 My name is，也可以说 I'm。", "v": "zh_f"},
+        {"t": "把 be 动词提到句首，就成了一般疑问句。Are you from China?", "v": "zh_f"},
+        {"t": "特别注意这一处：肯定简答要说 Yes, I am，不能说 Yes, I'm。", "v": "zh_f"},
+        {"t": "记一句就够：我用 am，你用 are，is 跟着他、她、它；单数 is，复数 are。本课完。", "v": "zh_f"}
+      ]
+    },
+    {
+      "id": "form2",
+      "name": "教辅讲义",
+      "scenes": [
+        {"t": "第一单元语法精讲，Lesson 1 Hello!。请跟着讲义，从上往下看。", "v": "zh_f"},
+        {"t": "第一块，be 动词与主语一致。I 用 am，单数用 is，you、we、复数用 are。下面三条例句都来自课文。", "v": "zh_f"},
+        {"t": "第二块，形容词性物主代词。my、your 后面必须跟名词，对照表里列出了人称变化。", "v": "zh_f"},
+        {"t": "第三块，问名字。What's 等于 What is，结构是 What 加 is 加 your name。", "v": "zh_f"},
+        {"t": "第四块，一般疑问句与简答，以及后面这条易错警示，考试常考。", "v": "zh_f"},
+        {"t": "最后是随堂检测。先自己做，再对下面的参考答案。", "v": "zh_f"}
+      ]
+    },
+    {
+      "id": "form3",
+      "name": "对话漫画",
+      "scenes": [
+        {"t": "Hello! 里的语法小剧场，开演。", "v": "zh_f"},
+        {"t": "Hello! I'm Li Ming. What's your name?", "v": "en_m"},
+        {"t": "My name is Wang Mei. Nice to meet you!", "v": "en_f"},
+        {"t": "咦？一个说 I'm，一个说 My name is，到底哪个对呀？", "v": "zh_m"},
+        {"t": "Hi, Wang Mei. Are you from China?  Yes, I am.", "v": "en_m"},
+        {"t": "两种回答都对！I'm 等于 I am，主语是 I，所以用 am；My name is 的主语是 name，是单数，所以用 is。", "v": "zh_f"},
+        {"t": "还要记住：肯定简答要说 Yes, I am，不能缩写成 Yes, I'm。", "v": "zh_f"}
+      ]
+    },
+    {
+      "id": "form4",
+      "name": "短视频分镜",
+      "scenes": [
+        {"t": "先找主语，再选 be 动词。主语是 I，就用 am。", "v": "zh_f"},
+        {"t": "换个主语就换 be：单数用 is，复数用 are。我用 am，你用 are，is 跟着他、她、它。", "v": "zh_f"},
+        {"t": "问句把 be 提到句首。肯定简答要说 Yes, I am，别说 Yes, I'm。", "v": "zh_f"}
+      ]
+    },
+    {
+      "id": "form5",
+      "name": "思维导图",
+      "scenes": [
+        {"t": "一张图，看懂 Lesson 1 的自我介绍句型。", "v": "zh_f"},
+        {"t": "第一条分支，说自己：I am Li Ming，I'm Jenny，My name is Danny。", "v": "zh_f"},
+        {"t": "第二条分支，问对方：What's your name? Are you from China? How are you doing?", "v": "zh_f"},
+        {"t": "第三条分支，回答和介绍：Yes, I am。还有 This is my friend Danny。", "v": "zh_f"},
+        {"t": "最后记一句：I 用 am，单数 is，复数 are；肯定简答不缩写。", "v": "zh_f"}
+      ]
+    }
+  ]
+}
