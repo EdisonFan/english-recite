@@ -1,0 +1,233 @@
+{
+  "voices": {
+    "zh_f": "zh-CN-XiaoxiaoNeural",
+    "en_f": "en-US-JennyNeural",
+    "en_m": "en-US-GuyNeural"
+  },
+  "segments": [
+    {
+      "id": "cover",
+      "scene": "cover",
+      "layer": 1,
+      "voice": "zh_f",
+      "text": "这一课，我们从 Hello! 里挑出十个必会单词。一张一张过：先听读，再看意思，最后回到课文原句。"
+    },
+    {
+      "id": "w01_a",
+      "scene": "w01",
+      "layer": 1,
+      "voice": "en_f",
+      "text": "Name. N-A-M-E, name."
+    },
+    {
+      "id": "w01_b",
+      "scene": "w01",
+      "layer": 2,
+      "voice": "zh_f",
+      "text": "名词，名字。我的名字，my name；你的名字，your name。"
+    },
+    {
+      "id": "w01_c",
+      "scene": "w01",
+      "layer": 3,
+      "voice": "en_m",
+      "text": "Hello! My name is Danny."
+    },
+    {
+      "id": "w02_a",
+      "scene": "w02",
+      "layer": 1,
+      "voice": "en_f",
+      "text": "Friend. F-R-I-E-N-D, friend."
+    },
+    {
+      "id": "w02_b",
+      "scene": "w02",
+      "layer": 2,
+      "voice": "zh_f",
+      "text": "名词，朋友。介绍身边的人，可以说 this is my friend。"
+    },
+    {
+      "id": "w02_c",
+      "scene": "w02",
+      "layer": 3,
+      "voice": "en_m",
+      "text": "Wang Mei, this is my friend Danny."
+    },
+    {
+      "id": "w03_a",
+      "scene": "w03",
+      "layer": 1,
+      "voice": "en_f",
+      "text": "Class. C-L-A-S-S, class."
+    },
+    {
+      "id": "w03_b",
+      "scene": "w03",
+      "layer": 2,
+      "voice": "zh_f",
+      "text": "名词，班级，也可以指一节课。in the same class，在同一个班。"
+    },
+    {
+      "id": "w03_c",
+      "scene": "w03",
+      "layer": 3,
+      "voice": "en_m",
+      "text": "Wow! We are in the same class!"
+    },
+    {
+      "id": "w04_a",
+      "scene": "w04",
+      "layer": 1,
+      "voice": "en_f",
+      "text": "Same. S-A-M-E, same."
+    },
+    {
+      "id": "w04_b",
+      "scene": "w04",
+      "layer": 2,
+      "voice": "zh_f",
+      "text": "形容词，相同的。注意前面一般要加 the，the same class，同一个班。"
+    },
+    {
+      "id": "w04_c",
+      "scene": "w04",
+      "layer": 3,
+      "voice": "en_m",
+      "text": "Wow! We are in the same class!"
+    },
+    {
+      "id": "w05_a",
+      "scene": "w05",
+      "layer": 1,
+      "voice": "en_f",
+      "text": "Teacher. T-E-A-C-H-E-R, teacher."
+    },
+    {
+      "id": "w05_b",
+      "scene": "w05",
+      "layer": 2,
+      "voice": "zh_f",
+      "text": "名词，老师。English teacher，英语老师；称呼女老师用 Ms 加姓。"
+    },
+    {
+      "id": "w05_c",
+      "scene": "w05",
+      "layer": 3,
+      "voice": "en_m",
+      "text": "Good morning, boys and girls! My name is Liu Ling. I'm your English teacher."
+    },
+    {
+      "id": "w06_a",
+      "scene": "w06",
+      "layer": 1,
+      "voice": "en_f",
+      "text": "English. E-N-G-L-I-S-H, English."
+    },
+    {
+      "id": "w06_b",
+      "scene": "w06",
+      "layer": 2,
+      "voice": "zh_f",
+      "text": "英语，或者英语的。注意首字母 E 永远要大写。"
+    },
+    {
+      "id": "w06_c",
+      "scene": "w06",
+      "layer": 3,
+      "voice": "en_m",
+      "text": "Good morning, boys and girls! My name is Liu Ling. I'm your English teacher."
+    },
+    {
+      "id": "w07_a",
+      "scene": "w07",
+      "layer": 1,
+      "voice": "en_f",
+      "text": "Meet. M-E-E-T, meet."
+    },
+    {
+      "id": "w07_b",
+      "scene": "w07",
+      "layer": 2,
+      "voice": "zh_f",
+      "text": "动词，遇见、认识。初次见面说 Nice to meet you。"
+    },
+    {
+      "id": "w07_c",
+      "scene": "w07",
+      "layer": 3,
+      "voice": "en_m",
+      "text": "My name is Wang Mei. Nice to meet you!"
+    },
+    {
+      "id": "w08_a",
+      "scene": "w08",
+      "layer": 1,
+      "voice": "en_f",
+      "text": "From. F-R-O-M, from."
+    },
+    {
+      "id": "w08_b",
+      "scene": "w08",
+      "layer": 2,
+      "voice": "zh_f",
+      "text": "介词，来自。be from 等于 come from。Are you from China，你来自中国吗。"
+    },
+    {
+      "id": "w08_c",
+      "scene": "w08",
+      "layer": 3,
+      "voice": "en_m",
+      "text": "Hi, Wang Mei. Are you from China?"
+    },
+    {
+      "id": "w09_a",
+      "scene": "w09",
+      "layer": 1,
+      "voice": "en_f",
+      "text": "China. C-H-I-N-A, China."
+    },
+    {
+      "id": "w09_b",
+      "scene": "w09",
+      "layer": 2,
+      "voice": "zh_f",
+      "text": "名词，中国。国家名的首字母要大写；Chinese 是中国的、中国人、汉语。"
+    },
+    {
+      "id": "w09_c",
+      "scene": "w09",
+      "layer": 3,
+      "voice": "en_m",
+      "text": "Hi, Wang Mei. Are you from China?"
+    },
+    {
+      "id": "w10_a",
+      "scene": "w10",
+      "layer": 1,
+      "voice": "en_f",
+      "text": "Morning. M-O-R-N-I-N-G, morning."
+    },
+    {
+      "id": "w10_b",
+      "scene": "w10",
+      "layer": 2,
+      "voice": "zh_f",
+      "text": "名词，早晨、上午。上午见面说 Good morning，下午说 Good afternoon。"
+    },
+    {
+      "id": "w10_c",
+      "scene": "w10",
+      "layer": 3,
+      "voice": "en_m",
+      "text": "Good morning, Ms Liu!"
+    },
+    {
+      "id": "end",
+      "scene": "end",
+      "layer": 1,
+      "voice": "zh_f",
+      "text": "十个单词都过了一遍。跟着课文再读一次，记得更牢。本课完。"
+    }
+  ]
+}
