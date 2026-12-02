@@ -1,0 +1,178 @@
+[
+  {
+    "id": "intro",
+    "voice_key": "zh_m_low",
+    "voice": "zh-CN-YunjianNeural",
+    "rate": "-10%",
+    "text": "七年级上册，第一单元，第一课，单词听写。共十个单词，每个读两遍。读完有两秒倒计时，请把听到的单词写下来。",
+    "bytes": 79920
+  },
+  {
+    "id": "w01_a",
+    "voice_key": "en_gb",
+    "voice": "en-GB-RyanNeural",
+    "rate": "-18%",
+    "text": "Name.",
+    "bytes": 11232
+  },
+  {
+    "id": "w01_b",
+    "voice_key": "en_gb",
+    "voice": "en-GB-RyanNeural",
+    "rate": "-18%",
+    "text": "Name.",
+    "bytes": 11232
+  },
+  {
+    "id": "w02_a",
+    "voice_key": "en_gb",
+    "voice": "en-GB-RyanNeural",
+    "rate": "-18%",
+    "text": "Friend.",
+    "bytes": 11808
+  },
+  {
+    "id": "w02_b",
+    "voice_key": "en_gb",
+    "voice": "en-GB-RyanNeural",
+    "rate": "-18%",
+    "text": "Friend.",
+    "bytes": 11808
+  },
+  {
+    "id": "w03_a",
+    "voice_key": "en_gb",
+    "voice": "en-GB-RyanNeural",
+    "rate": "-18%",
+    "text": "Class.",
+    "bytes": 11808
+  },
+  {
+    "id": "w03_b",
+    "voice_key": "en_gb",
+    "voice": "en-GB-RyanNeural",
+    "rate": "-18%",
+    "text": "Class.",
+    "bytes": 11808
+  },
+  {
+    "id": "w04_a",
+    "voice_key": "en_gb",
+    "voice": "en-GB-RyanNeural",
+    "rate": "-18%",
+    "text": "Same.",
+    "bytes": 11376
+  },
+  {
+    "id": "w04_b",
+    "voice_key": "en_gb",
+    "voice": "en-GB-RyanNeural",
+    "rate": "-18%",
+    "text": "Same.",
+    "bytes": 11376
+  },
+  {
+    "id": "w05_a",
+    "voice_key": "en_gb",
+    "voice": "en-GB-RyanNeural",
+    "rate": "-18%",
+    "text": "Teacher.",
+    "bytes": 11232
+  },
+  {
+    "id": "w05_b",
+    "voice_key": "en_gb",
+    "voice": "en-GB-RyanNeural",
+    "rate": "-18%",
+    "text": "Teacher.",
+    "bytes": 11232
+  },
+  {
+    "id": "w06_a",
+    "voice_key": "en_gb",
+    "voice": "en-GB-RyanNeural",
+    "rate": "-18%",
+    "text": "English.",
+    "bytes": 11664
+  },
+  {
+    "id": "w06_b",
+    "voice_key": "en_gb",
+    "voice": "en-GB-RyanNeural",
+    "rate": "-18%",
+    "text": "English.",
+    "bytes": 11664
+  },
+  {
+    "id": "w07_a",
+    "voice_key": "en_gb",
+    "voice": "en-GB-RyanNeural",
+    "rate": "-18%",
+    "text": "Meet.",
+    "bytes": 11232
+  },
+  {
+    "id": "w07_b",
+    "voice_key": "en_gb",
+    "voice": "en-GB-RyanNeural",
+    "rate": "-18%",
+    "text": "Meet.",
+    "bytes": 11232
+  },
+  {
+    "id": "w08_a",
+    "voice_key": "en_gb",
+    "voice": "en-GB-RyanNeural",
+    "rate": "-18%",
+    "text": "From.",
+    "bytes": 11232
+  },
+  {
+    "id": "w08_b",
+    "voice_key": "en_gb",
+    "voice": "en-GB-RyanNeural",
+    "rate": "-18%",
+    "text": "From.",
+    "bytes": 11232
+  },
+  {
+    "id": "w09_a",
+    "voice_key": "en_gb",
+    "voice": "en-GB-RyanNeural",
+    "rate": "-18%",
+    "text": "China.",
+    "bytes": 11376
+  },
+  {
+    "id": "w09_b",
+    "voice_key": "en_gb",
+    "voice": "en-GB-RyanNeural",
+    "rate": "-18%",
+    "text": "China.",
+    "bytes": 11376
+  },
+  {
+    "id": "w10_a",
+    "voice_key": "en_gb",
+    "voice": "en-GB-RyanNeural",
+    "rate": "-18%",
+    "text": "Morning.",
+    "bytes": 11232
+  },
+  {
+    "id": "w10_b",
+    "voice_key": "en_gb",
+    "voice": "en-GB-RyanNeural",
+    "rate": "-18%",
+    "text": "Morning.",
+    "bytes": 11232
+  },
+  {
+    "id": "check",
+    "voice_key": "en_gb",
+    "voice": "en-GB-RyanNeural",
+    "rate": "-18%",
+    "text": "Check your answers.",
+    "bytes": 15696
+  }
+]
