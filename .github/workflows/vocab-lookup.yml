@@ -1,0 +1,26 @@
+name: Vocab Lookup (temp)
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  lookup:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Lookup words in ECDICT
+        run: python tools/lookup_vocab.py
+      - name: Commit dictionary back
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f tmp/vocab_dict.json
+          git commit -m "chore: vocab dictionary (temp)" || echo "no changes"
+          git push
