@@ -1,0 +1,30 @@
+name: Unit Dictation TTS Shards (temp)
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  synth:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6, 7]
+      fail-fast: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install edge-tts
+        run: pip install --quiet edge-tts==7.3.1
+      - name: Synthesize shard
+        run: python tools/tts_shards.py ${{ matrix.shard }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tts-${{ matrix.shard }}
+          path: tmp/shards/
+          retention-days: 1
