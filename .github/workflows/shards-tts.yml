@@ -28,3 +28,22 @@ jobs:
           name: tts-${{ matrix.shard }}
           path: tmp/shards/
           retention-days: 1
+
+  collect:
+    needs: synth
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/download-artifact@v4
+        with:
+          path: tmp/shards
+          merge-multiple: true
+      - name: Commit audio back once
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f tmp/shards
+          git commit -m "chore: unit dictation audio shards (temp)" || echo "no changes"
+          git push
