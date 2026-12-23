@@ -1,0 +1,4172 @@
+{
+ "shards": [
+  {
+   "key": "8a_U01",
+   "segments": [
+    {
+     "id": "intro",
+     "voice": "cn_low",
+     "text": "八年级上册，第一单元，单词听写。"
+    },
+    {
+     "id": "w01_a",
+     "voice": "en_gb",
+     "text": "chat."
+    },
+    {
+     "id": "w01_b",
+     "voice": "en_gb",
+     "text": "chat."
+    },
+    {
+     "id": "w02_a",
+     "voice": "en_gb",
+     "text": "consider."
+    },
+    {
+     "id": "w02_b",
+     "voice": "en_gb",
+     "text": "consider."
+    },
+    {
+     "id": "w03_a",
+     "voice": "en_gb",
+     "text": "embarrassed."
+    },
+    {
+     "id": "w03_b",
+     "voice": "en_gb",
+     "text": "embarrassed."
+    },
+    {
+     "id": "w04_a",
+     "voice": "en_gb",
+     "text": "engineer."
+    },
+    {
+     "id": "w04_b",
+     "voice": "en_gb",
+     "text": "engineer."
+    },
+    {
+     "id": "w05_a",
+     "voice": "en_gb",
+     "text": "exactly."
+    },
+    {
+     "id": "w05_b",
+     "voice": "en_gb",
+     "text": "exactly."
+    },
+    {
+     "id": "w06_a",
+     "voice": "en_gb",
+     "text": "interested."
+    },
+    {
+     "id": "w06_b",
+     "voice": "en_gb",
+     "text": "interested."
+    },
+    {
+     "id": "w07_a",
+     "voice": "en_gb",
+     "text": "introduce."
+    },
+    {
+     "id": "w07_b",
+     "voice": "en_gb",
+     "text": "introduce."
+    },
+    {
+     "id": "w08_a",
+     "voice": "en_gb",
+     "text": "online."
+    },
+    {
+     "id": "w08_b",
+     "voice": "en_gb",
+     "text": "online."
+    },
+    {
+     "id": "w09_a",
+     "voice": "en_gb",
+     "text": "perhaps."
+    },
+    {
+     "id": "w09_b",
+     "voice": "en_gb",
+     "text": "perhaps."
+    },
+    {
+     "id": "w10_a",
+     "voice": "en_gb",
+     "text": "physics."
+    },
+    {
+     "id": "w10_b",
+     "voice": "en_gb",
+     "text": "physics."
+    },
+    {
+     "id": "w11_a",
+     "voice": "en_gb",
+     "text": "require."
+    },
+    {
+     "id": "w11_b",
+     "voice": "en_gb",
+     "text": "require."
+    },
+    {
+     "id": "w12_a",
+     "voice": "en_gb",
+     "text": "similar."
+    },
+    {
+     "id": "w12_b",
+     "voice": "en_gb",
+     "text": "similar."
+    },
+    {
+     "id": "w13_a",
+     "voice": "en_gb",
+     "text": "talented."
+    },
+    {
+     "id": "w13_b",
+     "voice": "en_gb",
+     "text": "talented."
+    },
+    {
+     "id": "w14_a",
+     "voice": "en_gb",
+     "text": "yet."
+    },
+    {
+     "id": "w14_b",
+     "voice": "en_gb",
+     "text": "yet."
+    },
+    {
+     "id": "w15_a",
+     "voice": "en_gb",
+     "text": "experiment."
+    },
+    {
+     "id": "w15_b",
+     "voice": "en_gb",
+     "text": "experiment."
+    },
+    {
+     "id": "w16_a",
+     "voice": "en_gb",
+     "text": "net."
+    },
+    {
+     "id": "w16_b",
+     "voice": "en_gb",
+     "text": "net."
+    },
+    {
+     "id": "w17_a",
+     "voice": "en_gb",
+     "text": "tie."
+    },
+    {
+     "id": "w17_b",
+     "voice": "en_gb",
+     "text": "tie."
+    },
+    {
+     "id": "w18_a",
+     "voice": "en_gb",
+     "text": "until."
+    },
+    {
+     "id": "w18_b",
+     "voice": "en_gb",
+     "text": "until."
+    },
+    {
+     "id": "w19_a",
+     "voice": "en_gb",
+     "text": "airplane."
+    },
+    {
+     "id": "w19_b",
+     "voice": "en_gb",
+     "text": "airplane."
+    },
+    {
+     "id": "w20_a",
+     "voice": "en_gb",
+     "text": "burn."
+    },
+    {
+     "id": "w20_b",
+     "voice": "en_gb",
+     "text": "burn."
+    },
+    {
+     "id": "w21_a",
+     "voice": "en_gb",
+     "text": "design."
+    },
+    {
+     "id": "w21_b",
+     "voice": "en_gb",
+     "text": "design."
+    },
+    {
+     "id": "w22_a",
+     "voice": "en_gb",
+     "text": "exact."
+    },
+    {
+     "id": "w22_b",
+     "voice": "en_gb",
+     "text": "exact."
+    },
+    {
+     "id": "w23_a",
+     "voice": "en_gb",
+     "text": "fear."
+    },
+    {
+     "id": "w23_b",
+     "voice": "en_gb",
+     "text": "fear."
+    },
+    {
+     "id": "w24_a",
+     "voice": "en_gb",
+     "text": "few."
+    },
+    {
+     "id": "w24_b",
+     "voice": "en_gb",
+     "text": "few."
+    },
+    {
+     "id": "w25_a",
+     "voice": "en_gb",
+     "text": "fuel."
+    },
+    {
+     "id": "w25_b",
+     "voice": "en_gb",
+     "text": "fuel."
+    },
+    {
+     "id": "w26_a",
+     "voice": "en_gb",
+     "text": "model."
+    },
+    {
+     "id": "w26_b",
+     "voice": "en_gb",
+     "text": "model."
+    },
+    {
+     "id": "w27_a",
+     "voice": "en_gb",
+     "text": "overcome."
+    },
+    {
+     "id": "w27_b",
+     "voice": "en_gb",
+     "text": "overcome."
+    },
+    {
+     "id": "w28_a",
+     "voice": "en_gb",
+     "text": "owing."
+    },
+    {
+     "id": "w28_b",
+     "voice": "en_gb",
+     "text": "owing."
+    },
+    {
+     "id": "w29_a",
+     "voice": "en_gb",
+     "text": "pilot."
+    },
+    {
+     "id": "w29_b",
+     "voice": "en_gb",
+     "text": "pilot."
+    },
+    {
+     "id": "w30_a",
+     "voice": "en_gb",
+     "text": "realise."
+    },
+    {
+     "id": "w30_b",
+     "voice": "en_gb",
+     "text": "realise."
+    },
+    {
+     "id": "w31_a",
+     "voice": "en_gb",
+     "text": "reunion."
+    },
+    {
+     "id": "w31_b",
+     "voice": "en_gb",
+     "text": "reunion."
+    },
+    {
+     "id": "w32_a",
+     "voice": "en_gb",
+     "text": "someday."
+    },
+    {
+     "id": "w32_b",
+     "voice": "en_gb",
+     "text": "someday."
+    },
+    {
+     "id": "w33_a",
+     "voice": "en_gb",
+     "text": "step."
+    },
+    {
+     "id": "w33_b",
+     "voice": "en_gb",
+     "text": "step."
+    },
+    {
+     "id": "w34_a",
+     "voice": "en_gb",
+     "text": "though."
+    },
+    {
+     "id": "w34_b",
+     "voice": "en_gb",
+     "text": "though."
+    },
+    {
+     "id": "w35_a",
+     "voice": "en_gb",
+     "text": "type."
+    },
+    {
+     "id": "w35_b",
+     "voice": "en_gb",
+     "text": "type."
+    },
+    {
+     "id": "w36_a",
+     "voice": "en_gb",
+     "text": "cheat."
+    },
+    {
+     "id": "w36_b",
+     "voice": "en_gb",
+     "text": "cheat."
+    },
+    {
+     "id": "w37_a",
+     "voice": "en_gb",
+     "text": "copy."
+    },
+    {
+     "id": "w37_b",
+     "voice": "en_gb",
+     "text": "copy."
+    },
+    {
+     "id": "w38_a",
+     "voice": "en_gb",
+     "text": "following."
+    },
+    {
+     "id": "w38_b",
+     "voice": "en_gb",
+     "text": "following."
+    },
+    {
+     "id": "w39_a",
+     "voice": "en_gb",
+     "text": "hold."
+    },
+    {
+     "id": "w39_b",
+     "voice": "en_gb",
+     "text": "hold."
+    },
+    {
+     "id": "w40_a",
+     "voice": "en_gb",
+     "text": "immediately."
+    },
+    {
+     "id": "w40_b",
+     "voice": "en_gb",
+     "text": "immediately."
+    },
+    {
+     "id": "w41_a",
+     "voice": "en_gb",
+     "text": "lend."
+    },
+    {
+     "id": "w41_b",
+     "voice": "en_gb",
+     "text": "lend."
+    },
+    {
+     "id": "w42_a",
+     "voice": "en_gb",
+     "text": "pea."
+    },
+    {
+     "id": "w42_b",
+     "voice": "en_gb",
+     "text": "pea."
+    },
+    {
+     "id": "w43_a",
+     "voice": "en_gb",
+     "text": "pod."
+    },
+    {
+     "id": "w43_b",
+     "voice": "en_gb",
+     "text": "pod."
+    },
+    {
+     "id": "w44_a",
+     "voice": "en_gb",
+     "text": "surprise."
+    },
+    {
+     "id": "w44_b",
+     "voice": "en_gb",
+     "text": "surprise."
+    },
+    {
+     "id": "w45_a",
+     "voice": "en_gb",
+     "text": "concert."
+    },
+    {
+     "id": "w45_b",
+     "voice": "en_gb",
+     "text": "concert."
+    },
+    {
+     "id": "w46_a",
+     "voice": "en_gb",
+     "text": "fantastic."
+    },
+    {
+     "id": "w46_b",
+     "voice": "en_gb",
+     "text": "fantastic."
+    },
+    {
+     "id": "w47_a",
+     "voice": "en_gb",
+     "text": "guitar."
+    },
+    {
+     "id": "w47_b",
+     "voice": "en_gb",
+     "text": "guitar."
+    },
+    {
+     "id": "w48_a",
+     "voice": "en_gb",
+     "text": "postcard."
+    },
+    {
+     "id": "w48_b",
+     "voice": "en_gb",
+     "text": "postcard."
+    },
+    {
+     "id": "w49_a",
+     "voice": "en_gb",
+     "text": "score."
+    },
+    {
+     "id": "w49_b",
+     "voice": "en_gb",
+     "text": "score."
+    },
+    {
+     "id": "w50_a",
+     "voice": "en_gb",
+     "text": "super."
+    },
+    {
+     "id": "w50_b",
+     "voice": "en_gb",
+     "text": "super."
+    },
+    {
+     "id": "w51_a",
+     "voice": "en_gb",
+     "text": "vacation."
+    },
+    {
+     "id": "w51_b",
+     "voice": "en_gb",
+     "text": "vacation."
+    },
+    {
+     "id": "w52_a",
+     "voice": "en_gb",
+     "text": "volunteer."
+    },
+    {
+     "id": "w52_b",
+     "voice": "en_gb",
+     "text": "volunteer."
+    },
+    {
+     "id": "w53_a",
+     "voice": "en_gb",
+     "text": "wonder."
+    },
+    {
+     "id": "w53_b",
+     "voice": "en_gb",
+     "text": "wonder."
+    },
+    {
+     "id": "w54_a",
+     "voice": "en_gb",
+     "text": "break."
+    },
+    {
+     "id": "w54_b",
+     "voice": "en_gb",
+     "text": "break."
+    },
+    {
+     "id": "check",
+     "voice": "en_gb",
+     "text": "Check your answers."
+    }
+   ]
+  },
+  {
+   "key": "8a_U02",
+   "segments": [
+    {
+     "id": "intro",
+     "voice": "cn_low",
+     "text": "八年级上册，第二单元，单词听写。"
+    },
+    {
+     "id": "w01_a",
+     "voice": "en_gb",
+     "text": "ceremony."
+    },
+    {
+     "id": "w01_b",
+     "voice": "en_gb",
+     "text": "ceremony."
+    },
+    {
+     "id": "w02_a",
+     "voice": "en_gb",
+     "text": "double."
+    },
+    {
+     "id": "w02_b",
+     "voice": "en_gb",
+     "text": "double."
+    },
+    {
+     "id": "w03_a",
+     "voice": "en_gb",
+     "text": "firework."
+    },
+    {
+     "id": "w03_b",
+     "voice": "en_gb",
+     "text": "firework."
+    },
+    {
+     "id": "w04_a",
+     "voice": "en_gb",
+     "text": "flag."
+    },
+    {
+     "id": "w04_b",
+     "voice": "en_gb",
+     "text": "flag."
+    },
+    {
+     "id": "w05_a",
+     "voice": "en_gb",
+     "text": "labour."
+    },
+    {
+     "id": "w05_b",
+     "voice": "en_gb",
+     "text": "labour."
+    },
+    {
+     "id": "w06_a",
+     "voice": "en_gb",
+     "text": "lantern."
+    },
+    {
+     "id": "w06_b",
+     "voice": "en_gb",
+     "text": "lantern."
+    },
+    {
+     "id": "w07_a",
+     "voice": "en_gb",
+     "text": "mid."
+    },
+    {
+     "id": "w07_b",
+     "voice": "en_gb",
+     "text": "mid."
+    },
+    {
+     "id": "w08_a",
+     "voice": "en_gb",
+     "text": "national."
+    },
+    {
+     "id": "w08_b",
+     "voice": "en_gb",
+     "text": "national."
+    },
+    {
+     "id": "w09_a",
+     "voice": "en_gb",
+     "text": "quite."
+    },
+    {
+     "id": "w09_b",
+     "voice": "en_gb",
+     "text": "quite."
+    },
+    {
+     "id": "w10_a",
+     "voice": "en_gb",
+     "text": "research."
+    },
+    {
+     "id": "w10_b",
+     "voice": "en_gb",
+     "text": "research."
+    },
+    {
+     "id": "w11_a",
+     "voice": "en_gb",
+     "text": "apart."
+    },
+    {
+     "id": "w11_b",
+     "voice": "en_gb",
+     "text": "apart."
+    },
+    {
+     "id": "w12_a",
+     "voice": "en_gb",
+     "text": "believe."
+    },
+    {
+     "id": "w12_b",
+     "voice": "en_gb",
+     "text": "believe."
+    },
+    {
+     "id": "w13_a",
+     "voice": "en_gb",
+     "text": "bright."
+    },
+    {
+     "id": "w13_b",
+     "voice": "en_gb",
+     "text": "bright."
+    },
+    {
+     "id": "w14_a",
+     "voice": "en_gb",
+     "text": "celebrate."
+    },
+    {
+     "id": "w14_b",
+     "voice": "en_gb",
+     "text": "celebrate."
+    },
+    {
+     "id": "w15_a",
+     "voice": "en_gb",
+     "text": "cultural."
+    },
+    {
+     "id": "w15_b",
+     "voice": "en_gb",
+     "text": "cultural."
+    },
+    {
+     "id": "w16_a",
+     "voice": "en_gb",
+     "text": "gain."
+    },
+    {
+     "id": "w16_b",
+     "voice": "en_gb",
+     "text": "gain."
+    },
+    {
+     "id": "w17_a",
+     "voice": "en_gb",
+     "text": "gratitude."
+    },
+    {
+     "id": "w17_b",
+     "voice": "en_gb",
+     "text": "gratitude."
+    },
+    {
+     "id": "w18_a",
+     "voice": "en_gb",
+     "text": "harvest."
+    },
+    {
+     "id": "w18_b",
+     "voice": "en_gb",
+     "text": "harvest."
+    },
+    {
+     "id": "w19_a",
+     "voice": "en_gb",
+     "text": "mirror."
+    },
+    {
+     "id": "w19_b",
+     "voice": "en_gb",
+     "text": "mirror."
+    },
+    {
+     "id": "w20_a",
+     "voice": "en_gb",
+     "text": "moment."
+    },
+    {
+     "id": "w20_b",
+     "voice": "en_gb",
+     "text": "moment."
+    },
+    {
+     "id": "w21_a",
+     "voice": "en_gb",
+     "text": "poet."
+    },
+    {
+     "id": "w21_b",
+     "voice": "en_gb",
+     "text": "poet."
+    },
+    {
+     "id": "w22_a",
+     "voice": "en_gb",
+     "text": "round."
+    },
+    {
+     "id": "w22_b",
+     "voice": "en_gb",
+     "text": "round."
+    },
+    {
+     "id": "w23_a",
+     "voice": "en_gb",
+     "text": "symbol."
+    },
+    {
+     "id": "w23_b",
+     "voice": "en_gb",
+     "text": "symbol."
+    },
+    {
+     "id": "w24_a",
+     "voice": "en_gb",
+     "text": "thousand."
+    },
+    {
+     "id": "w24_b",
+     "voice": "en_gb",
+     "text": "thousand."
+    },
+    {
+     "id": "w25_a",
+     "voice": "en_gb",
+     "text": "while."
+    },
+    {
+     "id": "w25_b",
+     "voice": "en_gb",
+     "text": "while."
+    },
+    {
+     "id": "w26_a",
+     "voice": "en_gb",
+     "text": "whole."
+    },
+    {
+     "id": "w26_b",
+     "voice": "en_gb",
+     "text": "whole."
+    },
+    {
+     "id": "w27_a",
+     "voice": "en_gb",
+     "text": "couplet."
+    },
+    {
+     "id": "w27_b",
+     "voice": "en_gb",
+     "text": "couplet."
+    },
+    {
+     "id": "w28_a",
+     "voice": "en_gb",
+     "text": "custom."
+    },
+    {
+     "id": "w28_b",
+     "voice": "en_gb",
+     "text": "custom."
+    },
+    {
+     "id": "w29_a",
+     "voice": "en_gb",
+     "text": "drive."
+    },
+    {
+     "id": "w29_b",
+     "voice": "en_gb",
+     "text": "drive."
+    },
+    {
+     "id": "w30_a",
+     "voice": "en_gb",
+     "text": "eve."
+    },
+    {
+     "id": "w30_b",
+     "voice": "en_gb",
+     "text": "eve."
+    },
+    {
+     "id": "w31_a",
+     "voice": "en_gb",
+     "text": "fair."
+    },
+    {
+     "id": "w31_b",
+     "voice": "en_gb",
+     "text": "fair."
+    },
+    {
+     "id": "w32_a",
+     "voice": "en_gb",
+     "text": "firecracker."
+    },
+    {
+     "id": "w32_b",
+     "voice": "en_gb",
+     "text": "firecracker."
+    },
+    {
+     "id": "w33_a",
+     "voice": "en_gb",
+     "text": "gather."
+    },
+    {
+     "id": "w33_b",
+     "voice": "en_gb",
+     "text": "gather."
+    },
+    {
+     "id": "w34_a",
+     "voice": "en_gb",
+     "text": "hang."
+    },
+    {
+     "id": "w34_b",
+     "voice": "en_gb",
+     "text": "hang."
+    },
+    {
+     "id": "w35_a",
+     "voice": "en_gb",
+     "text": "legend."
+    },
+    {
+     "id": "w35_b",
+     "voice": "en_gb",
+     "text": "legend."
+    },
+    {
+     "id": "w36_a",
+     "voice": "en_gb",
+     "text": "loud."
+    },
+    {
+     "id": "w36_b",
+     "voice": "en_gb",
+     "text": "loud."
+    },
+    {
+     "id": "w37_a",
+     "voice": "en_gb",
+     "text": "midnight."
+    },
+    {
+     "id": "w37_b",
+     "voice": "en_gb",
+     "text": "midnight."
+    },
+    {
+     "id": "w38_a",
+     "voice": "en_gb",
+     "text": "monster."
+    },
+    {
+     "id": "w38_b",
+     "voice": "en_gb",
+     "text": "monster."
+    },
+    {
+     "id": "w39_a",
+     "voice": "en_gb",
+     "text": "noise."
+    },
+    {
+     "id": "w39_b",
+     "voice": "en_gb",
+     "text": "noise."
+    },
+    {
+     "id": "w40_a",
+     "voice": "en_gb",
+     "text": "northern."
+    },
+    {
+     "id": "w40_b",
+     "voice": "en_gb",
+     "text": "northern."
+    },
+    {
+     "id": "w41_a",
+     "voice": "en_gb",
+     "text": "opportunity."
+    },
+    {
+     "id": "w41_b",
+     "voice": "en_gb",
+     "text": "opportunity."
+    },
+    {
+     "id": "w42_a",
+     "voice": "en_gb",
+     "text": "prepare."
+    },
+    {
+     "id": "w42_b",
+     "voice": "en_gb",
+     "text": "prepare."
+    },
+    {
+     "id": "w43_a",
+     "voice": "en_gb",
+     "text": "temple."
+    },
+    {
+     "id": "w43_b",
+     "voice": "en_gb",
+     "text": "temple."
+    },
+    {
+     "id": "w44_a",
+     "voice": "en_gb",
+     "text": "admire."
+    },
+    {
+     "id": "w44_b",
+     "voice": "en_gb",
+     "text": "admire."
+    },
+    {
+     "id": "w45_a",
+     "voice": "en_gb",
+     "text": "bank."
+    },
+    {
+     "id": "w45_b",
+     "voice": "en_gb",
+     "text": "bank."
+    },
+    {
+     "id": "w46_a",
+     "voice": "en_gb",
+     "text": "beat."
+    },
+    {
+     "id": "w46_b",
+     "voice": "en_gb",
+     "text": "beat."
+    },
+    {
+     "id": "w47_a",
+     "voice": "en_gb",
+     "text": "cheer."
+    },
+    {
+     "id": "w47_b",
+     "voice": "en_gb",
+     "text": "cheer."
+    },
+    {
+     "id": "w48_a",
+     "voice": "en_gb",
+     "text": "colourful."
+    },
+    {
+     "id": "w48_b",
+     "voice": "en_gb",
+     "text": "colourful."
+    },
+    {
+     "id": "w49_a",
+     "voice": "en_gb",
+     "text": "local."
+    },
+    {
+     "id": "w49_b",
+     "voice": "en_gb",
+     "text": "local."
+    },
+    {
+     "id": "w50_a",
+     "voice": "en_gb",
+     "text": "pay."
+    },
+    {
+     "id": "w50_b",
+     "voice": "en_gb",
+     "text": "pay."
+    },
+    {
+     "id": "w51_a",
+     "voice": "en_gb",
+     "text": "pork."
+    },
+    {
+     "id": "w51_b",
+     "voice": "en_gb",
+     "text": "pork."
+    },
+    {
+     "id": "w52_a",
+     "voice": "en_gb",
+     "text": "race."
+    },
+    {
+     "id": "w52_b",
+     "voice": "en_gb",
+     "text": "race."
+    },
+    {
+     "id": "w53_a",
+     "voice": "en_gb",
+     "text": "respect."
+    },
+    {
+     "id": "w53_b",
+     "voice": "en_gb",
+     "text": "respect."
+    },
+    {
+     "id": "w54_a",
+     "voice": "en_gb",
+     "text": "trace."
+    },
+    {
+     "id": "w54_b",
+     "voice": "en_gb",
+     "text": "trace."
+    },
+    {
+     "id": "w55_a",
+     "voice": "en_gb",
+     "text": "wave."
+    },
+    {
+     "id": "w55_b",
+     "voice": "en_gb",
+     "text": "wave."
+    },
+    {
+     "id": "check",
+     "voice": "en_gb",
+     "text": "Check your answers."
+    }
+   ]
+  },
+  {
+   "key": "8a_U03",
+   "segments": [
+    {
+     "id": "intro",
+     "voice": "cn_low",
+     "text": "八年级上册，第三单元，单词听写。"
+    },
+    {
+     "id": "w01_a",
+     "voice": "en_gb",
+     "text": "bit."
+    },
+    {
+     "id": "w01_b",
+     "voice": "en_gb",
+     "text": "bit."
+    },
+    {
+     "id": "w02_a",
+     "voice": "en_gb",
+     "text": "challenging."
+    },
+    {
+     "id": "w02_b",
+     "voice": "en_gb",
+     "text": "challenging."
+    },
+    {
+     "id": "w03_a",
+     "voice": "en_gb",
+     "text": "championship."
+    },
+    {
+     "id": "w03_b",
+     "voice": "en_gb",
+     "text": "championship."
+    },
+    {
+     "id": "w04_a",
+     "voice": "en_gb",
+     "text": "describe."
+    },
+    {
+     "id": "w04_b",
+     "voice": "en_gb",
+     "text": "describe."
+    },
+    {
+     "id": "w05_a",
+     "voice": "en_gb",
+     "text": "musical."
+    },
+    {
+     "id": "w05_b",
+     "voice": "en_gb",
+     "text": "musical."
+    },
+    {
+     "id": "w06_a",
+     "voice": "en_gb",
+     "text": "person."
+    },
+    {
+     "id": "w06_b",
+     "voice": "en_gb",
+     "text": "person."
+    },
+    {
+     "id": "w07_a",
+     "voice": "en_gb",
+     "text": "personal."
+    },
+    {
+     "id": "w07_b",
+     "voice": "en_gb",
+     "text": "personal."
+    },
+    {
+     "id": "w08_a",
+     "voice": "en_gb",
+     "text": "proud."
+    },
+    {
+     "id": "w08_b",
+     "voice": "en_gb",
+     "text": "proud."
+    },
+    {
+     "id": "w09_a",
+     "voice": "en_gb",
+     "text": "strength."
+    },
+    {
+     "id": "w09_b",
+     "voice": "en_gb",
+     "text": "strength."
+    },
+    {
+     "id": "w10_a",
+     "voice": "en_gb",
+     "text": "talent."
+    },
+    {
+     "id": "w10_b",
+     "voice": "en_gb",
+     "text": "talent."
+    },
+    {
+     "id": "w11_a",
+     "voice": "en_gb",
+     "text": "unique."
+    },
+    {
+     "id": "w11_b",
+     "voice": "en_gb",
+     "text": "unique."
+    },
+    {
+     "id": "w12_a",
+     "voice": "en_gb",
+     "text": "ability."
+    },
+    {
+     "id": "w12_b",
+     "voice": "en_gb",
+     "text": "ability."
+    },
+    {
+     "id": "w13_a",
+     "voice": "en_gb",
+     "text": "advantage."
+    },
+    {
+     "id": "w13_b",
+     "voice": "en_gb",
+     "text": "advantage."
+    },
+    {
+     "id": "w14_a",
+     "voice": "en_gb",
+     "text": "against."
+    },
+    {
+     "id": "w14_b",
+     "voice": "en_gb",
+     "text": "against."
+    },
+    {
+     "id": "w15_a",
+     "voice": "en_gb",
+     "text": "basket."
+    },
+    {
+     "id": "w15_b",
+     "voice": "en_gb",
+     "text": "basket."
+    },
+    {
+     "id": "w16_a",
+     "voice": "en_gb",
+     "text": "born."
+    },
+    {
+     "id": "w16_b",
+     "voice": "en_gb",
+     "text": "born."
+    },
+    {
+     "id": "w17_a",
+     "voice": "en_gb",
+     "text": "continue."
+    },
+    {
+     "id": "w17_b",
+     "voice": "en_gb",
+     "text": "continue."
+    },
+    {
+     "id": "w18_a",
+     "voice": "en_gb",
+     "text": "final."
+    },
+    {
+     "id": "w18_b",
+     "voice": "en_gb",
+     "text": "final."
+    },
+    {
+     "id": "w19_a",
+     "voice": "en_gb",
+     "text": "gradually."
+    },
+    {
+     "id": "w19_b",
+     "voice": "en_gb",
+     "text": "gradually."
+    },
+    {
+     "id": "w20_a",
+     "voice": "en_gb",
+     "text": "nobody."
+    },
+    {
+     "id": "w20_b",
+     "voice": "en_gb",
+     "text": "nobody."
+    },
+    {
+     "id": "w21_a",
+     "voice": "en_gb",
+     "text": "olympic."
+    },
+    {
+     "id": "w21_b",
+     "voice": "en_gb",
+     "text": "olympic."
+    },
+    {
+     "id": "w22_a",
+     "voice": "en_gb",
+     "text": "perfect."
+    },
+    {
+     "id": "w22_b",
+     "voice": "en_gb",
+     "text": "perfect."
+    },
+    {
+     "id": "w23_a",
+     "voice": "en_gb",
+     "text": "shoot."
+    },
+    {
+     "id": "w23_b",
+     "voice": "en_gb",
+     "text": "shoot."
+    },
+    {
+     "id": "w24_a",
+     "voice": "en_gb",
+     "text": "shooter."
+    },
+    {
+     "id": "w24_b",
+     "voice": "en_gb",
+     "text": "shooter."
+    },
+    {
+     "id": "w25_a",
+     "voice": "en_gb",
+     "text": "strict."
+    },
+    {
+     "id": "w25_b",
+     "voice": "en_gb",
+     "text": "strict."
+    },
+    {
+     "id": "w26_a",
+     "voice": "en_gb",
+     "text": "alone."
+    },
+    {
+     "id": "w26_b",
+     "voice": "en_gb",
+     "text": "alone."
+    },
+    {
+     "id": "w27_a",
+     "voice": "en_gb",
+     "text": "central."
+    },
+    {
+     "id": "w27_b",
+     "voice": "en_gb",
+     "text": "central."
+    },
+    {
+     "id": "w28_a",
+     "voice": "en_gb",
+     "text": "confident."
+    },
+    {
+     "id": "w28_b",
+     "voice": "en_gb",
+     "text": "confident."
+    },
+    {
+     "id": "w29_a",
+     "voice": "en_gb",
+     "text": "encourage."
+    },
+    {
+     "id": "w29_b",
+     "voice": "en_gb",
+     "text": "encourage."
+    },
+    {
+     "id": "w30_a",
+     "voice": "en_gb",
+     "text": "finish."
+    },
+    {
+     "id": "w30_b",
+     "voice": "en_gb",
+     "text": "finish."
+    },
+    {
+     "id": "w31_a",
+     "voice": "en_gb",
+     "text": "heart."
+    },
+    {
+     "id": "w31_b",
+     "voice": "en_gb",
+     "text": "heart."
+    },
+    {
+     "id": "w32_a",
+     "voice": "en_gb",
+     "text": "nervous."
+    },
+    {
+     "id": "w32_b",
+     "voice": "en_gb",
+     "text": "nervous."
+    },
+    {
+     "id": "w33_a",
+     "voice": "en_gb",
+     "text": "opera."
+    },
+    {
+     "id": "w33_b",
+     "voice": "en_gb",
+     "text": "opera."
+    },
+    {
+     "id": "w34_a",
+     "voice": "en_gb",
+     "text": "organise."
+    },
+    {
+     "id": "w34_b",
+     "voice": "en_gb",
+     "text": "organise."
+    },
+    {
+     "id": "w35_a",
+     "voice": "en_gb",
+     "text": "perform."
+    },
+    {
+     "id": "w35_b",
+     "voice": "en_gb",
+     "text": "perform."
+    },
+    {
+     "id": "w36_a",
+     "voice": "en_gb",
+     "text": "performance."
+    },
+    {
+     "id": "w36_b",
+     "voice": "en_gb",
+     "text": "performance."
+    },
+    {
+     "id": "w37_a",
+     "voice": "en_gb",
+     "text": "stage."
+    },
+    {
+     "id": "w37_b",
+     "voice": "en_gb",
+     "text": "stage."
+    },
+    {
+     "id": "w38_a",
+     "voice": "en_gb",
+     "text": "although."
+    },
+    {
+     "id": "w38_b",
+     "voice": "en_gb",
+     "text": "although."
+    },
+    {
+     "id": "w39_a",
+     "voice": "en_gb",
+     "text": "except."
+    },
+    {
+     "id": "w39_b",
+     "voice": "en_gb",
+     "text": "except."
+    },
+    {
+     "id": "w40_a",
+     "voice": "en_gb",
+     "text": "impossible."
+    },
+    {
+     "id": "w40_b",
+     "voice": "en_gb",
+     "text": "impossible."
+    },
+    {
+     "id": "w41_a",
+     "voice": "en_gb",
+     "text": "teenage."
+    },
+    {
+     "id": "w41_b",
+     "voice": "en_gb",
+     "text": "teenage."
+    },
+    {
+     "id": "w42_a",
+     "voice": "en_gb",
+     "text": "weak."
+    },
+    {
+     "id": "w42_b",
+     "voice": "en_gb",
+     "text": "weak."
+    },
+    {
+     "id": "check",
+     "voice": "en_gb",
+     "text": "Check your answers."
+    }
+   ]
+  },
+  {
+   "key": "8a_U04",
+   "segments": [
+    {
+     "id": "intro",
+     "voice": "cn_low",
+     "text": "八年级上册，第四单元，单词听写。"
+    },
+    {
+     "id": "w01_a",
+     "voice": "en_gb",
+     "text": "follow."
+    },
+    {
+     "id": "w01_b",
+     "voice": "en_gb",
+     "text": "follow."
+    },
+    {
+     "id": "w02_a",
+     "voice": "en_gb",
+     "text": "force."
+    },
+    {
+     "id": "w02_b",
+     "voice": "en_gb",
+     "text": "force."
+    },
+    {
+     "id": "w03_a",
+     "voice": "en_gb",
+     "text": "fully."
+    },
+    {
+     "id": "w03_b",
+     "voice": "en_gb",
+     "text": "fully."
+    },
+    {
+     "id": "w04_a",
+     "voice": "en_gb",
+     "text": "reasonable."
+    },
+    {
+     "id": "w04_b",
+     "voice": "en_gb",
+     "text": "reasonable."
+    },
+    {
+     "id": "w05_a",
+     "voice": "en_gb",
+     "text": "surprised."
+    },
+    {
+     "id": "w05_b",
+     "voice": "en_gb",
+     "text": "surprised."
+    },
+    {
+     "id": "w06_a",
+     "voice": "en_gb",
+     "text": "busy."
+    },
+    {
+     "id": "w06_b",
+     "voice": "en_gb",
+     "text": "busy."
+    },
+    {
+     "id": "w07_a",
+     "voice": "en_gb",
+     "text": "centre."
+    },
+    {
+     "id": "w07_b",
+     "voice": "en_gb",
+     "text": "centre."
+    },
+    {
+     "id": "w08_a",
+     "voice": "en_gb",
+     "text": "challenge."
+    },
+    {
+     "id": "w08_b",
+     "voice": "en_gb",
+     "text": "challenge."
+    },
+    {
+     "id": "w09_a",
+     "voice": "en_gb",
+     "text": "compare."
+    },
+    {
+     "id": "w09_b",
+     "voice": "en_gb",
+     "text": "compare."
+    },
+    {
+     "id": "w10_a",
+     "voice": "en_gb",
+     "text": "concept."
+    },
+    {
+     "id": "w10_b",
+     "voice": "en_gb",
+     "text": "concept."
+    },
+    {
+     "id": "w11_a",
+     "voice": "en_gb",
+     "text": "focus."
+    },
+    {
+     "id": "w11_b",
+     "voice": "en_gb",
+     "text": "focus."
+    },
+    {
+     "id": "w12_a",
+     "voice": "en_gb",
+     "text": "gravity."
+    },
+    {
+     "id": "w12_b",
+     "voice": "en_gb",
+     "text": "gravity."
+    },
+    {
+     "id": "w13_a",
+     "voice": "en_gb",
+     "text": "ground."
+    },
+    {
+     "id": "w13_b",
+     "voice": "en_gb",
+     "text": "ground."
+    },
+    {
+     "id": "w14_a",
+     "voice": "en_gb",
+     "text": "key."
+    },
+    {
+     "id": "w14_b",
+     "voice": "en_gb",
+     "text": "key."
+    },
+    {
+     "id": "w15_a",
+     "voice": "en_gb",
+     "text": "pull."
+    },
+    {
+     "id": "w15_b",
+     "voice": "en_gb",
+     "text": "pull."
+    },
+    {
+     "id": "w16_a",
+     "voice": "en_gb",
+     "text": "related."
+    },
+    {
+     "id": "w16_b",
+     "voice": "en_gb",
+     "text": "related."
+    },
+    {
+     "id": "w17_a",
+     "voice": "en_gb",
+     "text": "similarity."
+    },
+    {
+     "id": "w17_b",
+     "voice": "en_gb",
+     "text": "similarity."
+    },
+    {
+     "id": "w18_a",
+     "voice": "en_gb",
+     "text": "towards."
+    },
+    {
+     "id": "w18_b",
+     "voice": "en_gb",
+     "text": "towards."
+    },
+    {
+     "id": "w19_a",
+     "voice": "en_gb",
+     "text": "add."
+    },
+    {
+     "id": "w19_b",
+     "voice": "en_gb",
+     "text": "add."
+    },
+    {
+     "id": "w20_a",
+     "voice": "en_gb",
+     "text": "amaze."
+    },
+    {
+     "id": "w20_b",
+     "voice": "en_gb",
+     "text": "amaze."
+    },
+    {
+     "id": "w21_a",
+     "voice": "en_gb",
+     "text": "comb."
+    },
+    {
+     "id": "w21_b",
+     "voice": "en_gb",
+     "text": "comb."
+    },
+    {
+     "id": "w22_a",
+     "voice": "en_gb",
+     "text": "deep."
+    },
+    {
+     "id": "w22_b",
+     "voice": "en_gb",
+     "text": "deep."
+    },
+    {
+     "id": "w23_a",
+     "voice": "en_gb",
+     "text": "explain."
+    },
+    {
+     "id": "w23_b",
+     "voice": "en_gb",
+     "text": "explain."
+    },
+    {
+     "id": "w24_a",
+     "voice": "en_gb",
+     "text": "jasmine."
+    },
+    {
+     "id": "w24_b",
+     "voice": "en_gb",
+     "text": "jasmine."
+    },
+    {
+     "id": "w25_a",
+     "voice": "en_gb",
+     "text": "mine."
+    },
+    {
+     "id": "w25_b",
+     "voice": "en_gb",
+     "text": "mine."
+    },
+    {
+     "id": "w26_a",
+     "voice": "en_gb",
+     "text": "remind."
+    },
+    {
+     "id": "w26_b",
+     "voice": "en_gb",
+     "text": "remind."
+    },
+    {
+     "id": "w27_a",
+     "voice": "en_gb",
+     "text": "sunflower."
+    },
+    {
+     "id": "w27_b",
+     "voice": "en_gb",
+     "text": "sunflower."
+    },
+    {
+     "id": "w28_a",
+     "voice": "en_gb",
+     "text": "actually."
+    },
+    {
+     "id": "w28_b",
+     "voice": "en_gb",
+     "text": "actually."
+    },
+    {
+     "id": "w29_a",
+     "voice": "en_gb",
+     "text": "ad."
+    },
+    {
+     "id": "w29_b",
+     "voice": "en_gb",
+     "text": "ad."
+    },
+    {
+     "id": "w30_a",
+     "voice": "en_gb",
+     "text": "aloud."
+    },
+    {
+     "id": "w30_b",
+     "voice": "en_gb",
+     "text": "aloud."
+    },
+    {
+     "id": "w31_a",
+     "voice": "en_gb",
+     "text": "confidence."
+    },
+    {
+     "id": "w31_b",
+     "voice": "en_gb",
+     "text": "confidence."
+    },
+    {
+     "id": "w32_a",
+     "voice": "en_gb",
+     "text": "contest."
+    },
+    {
+     "id": "w32_b",
+     "voice": "en_gb",
+     "text": "contest."
+    },
+    {
+     "id": "w33_a",
+     "voice": "en_gb",
+     "text": "daily."
+    },
+    {
+     "id": "w33_b",
+     "voice": "en_gb",
+     "text": "daily."
+    },
+    {
+     "id": "w34_a",
+     "voice": "en_gb",
+     "text": "explore."
+    },
+    {
+     "id": "w34_b",
+     "voice": "en_gb",
+     "text": "explore."
+    },
+    {
+     "id": "w35_a",
+     "voice": "en_gb",
+     "text": "forum."
+    },
+    {
+     "id": "w35_b",
+     "voice": "en_gb",
+     "text": "forum."
+    },
+    {
+     "id": "w36_a",
+     "voice": "en_gb",
+     "text": "graduate."
+    },
+    {
+     "id": "w36_b",
+     "voice": "en_gb",
+     "text": "graduate."
+    },
+    {
+     "id": "w37_a",
+     "voice": "en_gb",
+     "text": "least."
+    },
+    {
+     "id": "w37_b",
+     "voice": "en_gb",
+     "text": "least."
+    },
+    {
+     "id": "w38_a",
+     "voice": "en_gb",
+     "text": "magazine."
+    },
+    {
+     "id": "w38_b",
+     "voice": "en_gb",
+     "text": "magazine."
+    },
+    {
+     "id": "w39_a",
+     "voice": "en_gb",
+     "text": "movie."
+    },
+    {
+     "id": "w39_b",
+     "voice": "en_gb",
+     "text": "movie."
+    },
+    {
+     "id": "w40_a",
+     "voice": "en_gb",
+     "text": "newspaper."
+    },
+    {
+     "id": "w40_b",
+     "voice": "en_gb",
+     "text": "newspaper."
+    },
+    {
+     "id": "w41_a",
+     "voice": "en_gb",
+     "text": "passage."
+    },
+    {
+     "id": "w41_b",
+     "voice": "en_gb",
+     "text": "passage."
+    },
+    {
+     "id": "w42_a",
+     "voice": "en_gb",
+     "text": "task."
+    },
+    {
+     "id": "w42_b",
+     "voice": "en_gb",
+     "text": "task."
+    },
+    {
+     "id": "w43_a",
+     "voice": "en_gb",
+     "text": "thought."
+    },
+    {
+     "id": "w43_b",
+     "voice": "en_gb",
+     "text": "thought."
+    },
+    {
+     "id": "w44_a",
+     "voice": "en_gb",
+     "text": "translator."
+    },
+    {
+     "id": "w44_b",
+     "voice": "en_gb",
+     "text": "translator."
+    },
+    {
+     "id": "w45_a",
+     "voice": "en_gb",
+     "text": "allow."
+    },
+    {
+     "id": "w45_b",
+     "voice": "en_gb",
+     "text": "allow."
+    },
+    {
+     "id": "w46_a",
+     "voice": "en_gb",
+     "text": "argue."
+    },
+    {
+     "id": "w46_b",
+     "voice": "en_gb",
+     "text": "argue."
+    },
+    {
+     "id": "w47_a",
+     "voice": "en_gb",
+     "text": "attention."
+    },
+    {
+     "id": "w47_b",
+     "voice": "en_gb",
+     "text": "attention."
+    },
+    {
+     "id": "w48_a",
+     "voice": "en_gb",
+     "text": "besides."
+    },
+    {
+     "id": "w48_b",
+     "voice": "en_gb",
+     "text": "besides."
+    },
+    {
+     "id": "w49_a",
+     "voice": "en_gb",
+     "text": "completely."
+    },
+    {
+     "id": "w49_b",
+     "voice": "en_gb",
+     "text": "completely."
+    },
+    {
+     "id": "w50_a",
+     "voice": "en_gb",
+     "text": "control."
+    },
+    {
+     "id": "w50_b",
+     "voice": "en_gb",
+     "text": "control."
+    },
+    {
+     "id": "w51_a",
+     "voice": "en_gb",
+     "text": "debate."
+    },
+    {
+     "id": "w51_b",
+     "voice": "en_gb",
+     "text": "debate."
+    },
+    {
+     "id": "w52_a",
+     "voice": "en_gb",
+     "text": "direct."
+    },
+    {
+     "id": "w52_b",
+     "voice": "en_gb",
+     "text": "direct."
+    },
+    {
+     "id": "w53_a",
+     "voice": "en_gb",
+     "text": "disagree."
+    },
+    {
+     "id": "w53_b",
+     "voice": "en_gb",
+     "text": "disagree."
+    },
+    {
+     "id": "w54_a",
+     "voice": "en_gb",
+     "text": "environment."
+    },
+    {
+     "id": "w54_b",
+     "voice": "en_gb",
+     "text": "environment."
+    },
+    {
+     "id": "w55_a",
+     "voice": "en_gb",
+     "text": "motivate."
+    },
+    {
+     "id": "w55_b",
+     "voice": "en_gb",
+     "text": "motivate."
+    },
+    {
+     "id": "w56_a",
+     "voice": "en_gb",
+     "text": "prefer."
+    },
+    {
+     "id": "w56_b",
+     "voice": "en_gb",
+     "text": "prefer."
+    },
+    {
+     "id": "w57_a",
+     "voice": "en_gb",
+     "text": "reason."
+    },
+    {
+     "id": "w57_b",
+     "voice": "en_gb",
+     "text": "reason."
+    },
+    {
+     "id": "w58_a",
+     "voice": "en_gb",
+     "text": "respectfully."
+    },
+    {
+     "id": "w58_b",
+     "voice": "en_gb",
+     "text": "respectfully."
+    },
+    {
+     "id": "w59_a",
+     "voice": "en_gb",
+     "text": "suit."
+    },
+    {
+     "id": "w59_b",
+     "voice": "en_gb",
+     "text": "suit."
+    },
+    {
+     "id": "w60_a",
+     "voice": "en_gb",
+     "text": "understanding."
+    },
+    {
+     "id": "w60_b",
+     "voice": "en_gb",
+     "text": "understanding."
+    },
+    {
+     "id": "check",
+     "voice": "en_gb",
+     "text": "Check your answers."
+    }
+   ]
+  },
+  {
+   "key": "8a_U05",
+   "segments": [
+    {
+     "id": "intro",
+     "voice": "cn_low",
+     "text": "八年级上册，第五单元，单词听写。"
+    },
+    {
+     "id": "w01_a",
+     "voice": "en_gb",
+     "text": "package."
+    },
+    {
+     "id": "w01_b",
+     "voice": "en_gb",
+     "text": "package."
+    },
+    {
+     "id": "w02_a",
+     "voice": "en_gb",
+     "text": "serve."
+    },
+    {
+     "id": "w02_b",
+     "voice": "en_gb",
+     "text": "serve."
+    },
+    {
+     "id": "w03_a",
+     "voice": "en_gb",
+     "text": "service."
+    },
+    {
+     "id": "w03_b",
+     "voice": "en_gb",
+     "text": "service."
+    },
+    {
+     "id": "w04_a",
+     "voice": "en_gb",
+     "text": "touch."
+    },
+    {
+     "id": "w04_b",
+     "voice": "en_gb",
+     "text": "touch."
+    },
+    {
+     "id": "w05_a",
+     "voice": "en_gb",
+     "text": "bean."
+    },
+    {
+     "id": "w05_b",
+     "voice": "en_gb",
+     "text": "bean."
+    },
+    {
+     "id": "w06_a",
+     "voice": "en_gb",
+     "text": "chop."
+    },
+    {
+     "id": "w06_b",
+     "voice": "en_gb",
+     "text": "chop."
+    },
+    {
+     "id": "w07_a",
+     "voice": "en_gb",
+     "text": "corn."
+    },
+    {
+     "id": "w07_b",
+     "voice": "en_gb",
+     "text": "corn."
+    },
+    {
+     "id": "w08_a",
+     "voice": "en_gb",
+     "text": "cucumber."
+    },
+    {
+     "id": "w08_b",
+     "voice": "en_gb",
+     "text": "cucumber."
+    },
+    {
+     "id": "w09_a",
+     "voice": "en_gb",
+     "text": "knife."
+    },
+    {
+     "id": "w09_b",
+     "voice": "en_gb",
+     "text": "knife."
+    },
+    {
+     "id": "w10_a",
+     "voice": "en_gb",
+     "text": "leave."
+    },
+    {
+     "id": "w10_b",
+     "voice": "en_gb",
+     "text": "leave."
+    },
+    {
+     "id": "w11_a",
+     "voice": "en_gb",
+     "text": "onion."
+    },
+    {
+     "id": "w11_b",
+     "voice": "en_gb",
+     "text": "onion."
+    },
+    {
+     "id": "w12_a",
+     "voice": "en_gb",
+     "text": "porridge."
+    },
+    {
+     "id": "w12_b",
+     "voice": "en_gb",
+     "text": "porridge."
+    },
+    {
+     "id": "w13_a",
+     "voice": "en_gb",
+     "text": "soon."
+    },
+    {
+     "id": "w13_b",
+     "voice": "en_gb",
+     "text": "soon."
+    },
+    {
+     "id": "w14_a",
+     "voice": "en_gb",
+     "text": "beneficial."
+    },
+    {
+     "id": "w14_b",
+     "voice": "en_gb",
+     "text": "beneficial."
+    },
+    {
+     "id": "w15_a",
+     "voice": "en_gb",
+     "text": "character."
+    },
+    {
+     "id": "w15_b",
+     "voice": "en_gb",
+     "text": "character."
+    },
+    {
+     "id": "w16_a",
+     "voice": "en_gb",
+     "text": "cooperate."
+    },
+    {
+     "id": "w16_b",
+     "voice": "en_gb",
+     "text": "cooperate."
+    },
+    {
+     "id": "w17_a",
+     "voice": "en_gb",
+     "text": "fitness."
+    },
+    {
+     "id": "w17_b",
+     "voice": "en_gb",
+     "text": "fitness."
+    },
+    {
+     "id": "w18_a",
+     "voice": "en_gb",
+     "text": "growth."
+    },
+    {
+     "id": "w18_b",
+     "voice": "en_gb",
+     "text": "growth."
+    },
+    {
+     "id": "w19_a",
+     "voice": "en_gb",
+     "text": "household."
+    },
+    {
+     "id": "w19_b",
+     "voice": "en_gb",
+     "text": "household."
+    },
+    {
+     "id": "w20_a",
+     "voice": "en_gb",
+     "text": "mental."
+    },
+    {
+     "id": "w20_b",
+     "voice": "en_gb",
+     "text": "mental."
+    },
+    {
+     "id": "w21_a",
+     "voice": "en_gb",
+     "text": "muscle."
+    },
+    {
+     "id": "w21_b",
+     "voice": "en_gb",
+     "text": "muscle."
+    },
+    {
+     "id": "w22_a",
+     "voice": "en_gb",
+     "text": "overall."
+    },
+    {
+     "id": "w22_b",
+     "voice": "en_gb",
+     "text": "overall."
+    },
+    {
+     "id": "w23_a",
+     "voice": "en_gb",
+     "text": "responsibility."
+    },
+    {
+     "id": "w23_b",
+     "voice": "en_gb",
+     "text": "responsibility."
+    },
+    {
+     "id": "w24_a",
+     "voice": "en_gb",
+     "text": "result."
+    },
+    {
+     "id": "w24_b",
+     "voice": "en_gb",
+     "text": "result."
+    },
+    {
+     "id": "w25_a",
+     "voice": "en_gb",
+     "text": "role."
+    },
+    {
+     "id": "w25_b",
+     "voice": "en_gb",
+     "text": "role."
+    },
+    {
+     "id": "w26_a",
+     "voice": "en_gb",
+     "text": "sense."
+    },
+    {
+     "id": "w26_b",
+     "voice": "en_gb",
+     "text": "sense."
+    },
+    {
+     "id": "w27_a",
+     "voice": "en_gb",
+     "text": "teenager."
+    },
+    {
+     "id": "w27_b",
+     "voice": "en_gb",
+     "text": "teenager."
+    },
+    {
+     "id": "w28_a",
+     "voice": "en_gb",
+     "text": "value."
+    },
+    {
+     "id": "w28_b",
+     "voice": "en_gb",
+     "text": "value."
+    },
+    {
+     "id": "w29_a",
+     "voice": "en_gb",
+     "text": "well-being."
+    },
+    {
+     "id": "w29_b",
+     "voice": "en_gb",
+     "text": "well-being."
+    },
+    {
+     "id": "w30_a",
+     "voice": "en_gb",
+     "text": "whether."
+    },
+    {
+     "id": "w30_b",
+     "voice": "en_gb",
+     "text": "whether."
+    },
+    {
+     "id": "w31_a",
+     "voice": "en_gb",
+     "text": "above."
+    },
+    {
+     "id": "w31_b",
+     "voice": "en_gb",
+     "text": "above."
+    },
+    {
+     "id": "w32_a",
+     "voice": "en_gb",
+     "text": "basic."
+    },
+    {
+     "id": "w32_b",
+     "voice": "en_gb",
+     "text": "basic."
+    },
+    {
+     "id": "w33_a",
+     "voice": "en_gb",
+     "text": "bend."
+    },
+    {
+     "id": "w33_b",
+     "voice": "en_gb",
+     "text": "bend."
+    },
+    {
+     "id": "w34_a",
+     "voice": "en_gb",
+     "text": "centimetre."
+    },
+    {
+     "id": "w34_b",
+     "voice": "en_gb",
+     "text": "centimetre."
+    },
+    {
+     "id": "w35_a",
+     "voice": "en_gb",
+     "text": "combine."
+    },
+    {
+     "id": "w35_b",
+     "voice": "en_gb",
+     "text": "combine."
+    },
+    {
+     "id": "w36_a",
+     "voice": "en_gb",
+     "text": "patient."
+    },
+    {
+     "id": "w36_b",
+     "voice": "en_gb",
+     "text": "patient."
+    },
+    {
+     "id": "w37_a",
+     "voice": "en_gb",
+     "text": "shower."
+    },
+    {
+     "id": "w37_b",
+     "voice": "en_gb",
+     "text": "shower."
+    },
+    {
+     "id": "w38_a",
+     "voice": "en_gb",
+     "text": "sickle."
+    },
+    {
+     "id": "w38_b",
+     "voice": "en_gb",
+     "text": "sickle."
+    },
+    {
+     "id": "w39_a",
+     "voice": "en_gb",
+     "text": "taste."
+    },
+    {
+     "id": "w39_b",
+     "voice": "en_gb",
+     "text": "taste."
+    },
+    {
+     "id": "w40_a",
+     "voice": "en_gb",
+     "text": "training."
+    },
+    {
+     "id": "w40_b",
+     "voice": "en_gb",
+     "text": "training."
+    },
+    {
+     "id": "w41_a",
+     "voice": "en_gb",
+     "text": "ab."
+    },
+    {
+     "id": "w41_b",
+     "voice": "en_gb",
+     "text": "ab."
+    },
+    {
+     "id": "w42_a",
+     "voice": "en_gb",
+     "text": "celsius."
+    },
+    {
+     "id": "w42_b",
+     "voice": "en_gb",
+     "text": "celsius."
+    },
+    {
+     "id": "w43_a",
+     "voice": "en_gb",
+     "text": "county."
+    },
+    {
+     "id": "w43_b",
+     "voice": "en_gb",
+     "text": "county."
+    },
+    {
+     "id": "w44_a",
+     "voice": "en_gb",
+     "text": "deliver."
+    },
+    {
+     "id": "w44_b",
+     "voice": "en_gb",
+     "text": "deliver."
+    },
+    {
+     "id": "w45_a",
+     "voice": "en_gb",
+     "text": "expect."
+    },
+    {
+     "id": "w45_b",
+     "voice": "en_gb",
+     "text": "expect."
+    },
+    {
+     "id": "w46_a",
+     "voice": "en_gb",
+     "text": "mail."
+    },
+    {
+     "id": "w46_b",
+     "voice": "en_gb",
+     "text": "mail."
+    },
+    {
+     "id": "w47_a",
+     "voice": "en_gb",
+     "text": "messenger."
+    },
+    {
+     "id": "w47_b",
+     "voice": "en_gb",
+     "text": "messenger."
+    },
+    {
+     "id": "w48_a",
+     "voice": "en_gb",
+     "text": "outside."
+    },
+    {
+     "id": "w48_b",
+     "voice": "en_gb",
+     "text": "outside."
+    },
+    {
+     "id": "w49_a",
+     "voice": "en_gb",
+     "text": "postman."
+    },
+    {
+     "id": "w49_b",
+     "voice": "en_gb",
+     "text": "postman."
+    },
+    {
+     "id": "w50_a",
+     "voice": "en_gb",
+     "text": "pride."
+    },
+    {
+     "id": "w50_b",
+     "voice": "en_gb",
+     "text": "pride."
+    },
+    {
+     "id": "w51_a",
+     "voice": "en_gb",
+     "text": "total."
+    },
+    {
+     "id": "w51_b",
+     "voice": "en_gb",
+     "text": "total."
+    },
+    {
+     "id": "w52_a",
+     "voice": "en_gb",
+     "text": "valley."
+    },
+    {
+     "id": "w52_b",
+     "voice": "en_gb",
+     "text": "valley."
+    },
+    {
+     "id": "w53_a",
+     "voice": "en_gb",
+     "text": "communication."
+    },
+    {
+     "id": "w53_b",
+     "voice": "en_gb",
+     "text": "communication."
+    },
+    {
+     "id": "check",
+     "voice": "en_gb",
+     "text": "Check your answers."
+    }
+   ]
+  },
+  {
+   "key": "8a_U06",
+   "segments": [
+    {
+     "id": "intro",
+     "voice": "cn_low",
+     "text": "八年级上册，第六单元，单词听写。"
+    },
+    {
+     "id": "w01_a",
+     "voice": "en_gb",
+     "text": "transportation."
+    },
+    {
+     "id": "w01_b",
+     "voice": "en_gb",
+     "text": "transportation."
+    },
+    {
+     "id": "w02_a",
+     "voice": "en_gb",
+     "text": "beauty."
+    },
+    {
+     "id": "w02_b",
+     "voice": "en_gb",
+     "text": "beauty."
+    },
+    {
+     "id": "w03_a",
+     "voice": "en_gb",
+     "text": "breathtaking."
+    },
+    {
+     "id": "w03_b",
+     "voice": "en_gb",
+     "text": "breathtaking."
+    },
+    {
+     "id": "w04_a",
+     "voice": "en_gb",
+     "text": "enter."
+    },
+    {
+     "id": "w04_b",
+     "voice": "en_gb",
+     "text": "enter."
+    },
+    {
+     "id": "w05_a",
+     "voice": "en_gb",
+     "text": "explorer."
+    },
+    {
+     "id": "w05_b",
+     "voice": "en_gb",
+     "text": "explorer."
+    },
+    {
+     "id": "w06_a",
+     "voice": "en_gb",
+     "text": "headwaters."
+    },
+    {
+     "id": "w06_b",
+     "voice": "en_gb",
+     "text": "headwaters."
+    },
+    {
+     "id": "w07_a",
+     "voice": "en_gb",
+     "text": "heaven."
+    },
+    {
+     "id": "w07_b",
+     "voice": "en_gb",
+     "text": "heaven."
+    },
+    {
+     "id": "w08_a",
+     "voice": "en_gb",
+     "text": "imagine."
+    },
+    {
+     "id": "w08_b",
+     "voice": "en_gb",
+     "text": "imagine."
+    },
+    {
+     "id": "w09_a",
+     "voice": "en_gb",
+     "text": "natural."
+    },
+    {
+     "id": "w09_b",
+     "voice": "en_gb",
+     "text": "natural."
+    },
+    {
+     "id": "w10_a",
+     "voice": "en_gb",
+     "text": "stunning."
+    },
+    {
+     "id": "w10_b",
+     "voice": "en_gb",
+     "text": "stunning."
+    },
+    {
+     "id": "w11_a",
+     "voice": "en_gb",
+     "text": "antelope."
+    },
+    {
+     "id": "w11_b",
+     "voice": "en_gb",
+     "text": "antelope."
+    },
+    {
+     "id": "w12_a",
+     "voice": "en_gb",
+     "text": "creature."
+    },
+    {
+     "id": "w12_b",
+     "voice": "en_gb",
+     "text": "creature."
+    },
+    {
+     "id": "w13_a",
+     "voice": "en_gb",
+     "text": "eagle."
+    },
+    {
+     "id": "w13_b",
+     "voice": "en_gb",
+     "text": "eagle."
+    },
+    {
+     "id": "w14_a",
+     "voice": "en_gb",
+     "text": "ecological."
+    },
+    {
+     "id": "w14_b",
+     "voice": "en_gb",
+     "text": "ecological."
+    },
+    {
+     "id": "w15_a",
+     "voice": "en_gb",
+     "text": "heritage."
+    },
+    {
+     "id": "w15_b",
+     "voice": "en_gb",
+     "text": "heritage."
+    },
+    {
+     "id": "w16_a",
+     "voice": "en_gb",
+     "text": "importance."
+    },
+    {
+     "id": "w16_b",
+     "voice": "en_gb",
+     "text": "importance."
+    },
+    {
+     "id": "w17_a",
+     "voice": "en_gb",
+     "text": "major."
+    },
+    {
+     "id": "w17_b",
+     "voice": "en_gb",
+     "text": "major."
+    },
+    {
+     "id": "w18_a",
+     "voice": "en_gb",
+     "text": "plateau."
+    },
+    {
+     "id": "w18_b",
+     "voice": "en_gb",
+     "text": "plateau."
+    },
+    {
+     "id": "w19_a",
+     "voice": "en_gb",
+     "text": "wetland."
+    },
+    {
+     "id": "w19_b",
+     "voice": "en_gb",
+     "text": "wetland."
+    },
+    {
+     "id": "w20_a",
+     "voice": "en_gb",
+     "text": "wolf."
+    },
+    {
+     "id": "w20_b",
+     "voice": "en_gb",
+     "text": "wolf."
+    },
+    {
+     "id": "w21_a",
+     "voice": "en_gb",
+     "text": "check."
+    },
+    {
+     "id": "w21_b",
+     "voice": "en_gb",
+     "text": "check."
+    },
+    {
+     "id": "w22_a",
+     "voice": "en_gb",
+     "text": "civilization."
+    },
+    {
+     "id": "w22_b",
+     "voice": "en_gb",
+     "text": "civilization."
+    },
+    {
+     "id": "w23_a",
+     "voice": "en_gb",
+     "text": "locate."
+    },
+    {
+     "id": "w23_b",
+     "voice": "en_gb",
+     "text": "locate."
+    },
+    {
+     "id": "w24_a",
+     "voice": "en_gb",
+     "text": "minus."
+    },
+    {
+     "id": "w24_b",
+     "voice": "en_gb",
+     "text": "minus."
+    },
+    {
+     "id": "w25_a",
+     "voice": "en_gb",
+     "text": "number."
+    },
+    {
+     "id": "w25_b",
+     "voice": "en_gb",
+     "text": "number."
+    },
+    {
+     "id": "w26_a",
+     "voice": "en_gb",
+     "text": "adventure."
+    },
+    {
+     "id": "w26_b",
+     "voice": "en_gb",
+     "text": "adventure."
+    },
+    {
+     "id": "w27_a",
+     "voice": "en_gb",
+     "text": "create."
+    },
+    {
+     "id": "w27_b",
+     "voice": "en_gb",
+     "text": "create."
+    },
+    {
+     "id": "w28_a",
+     "voice": "en_gb",
+     "text": "expert."
+    },
+    {
+     "id": "w28_b",
+     "voice": "en_gb",
+     "text": "expert."
+    },
+    {
+     "id": "w29_a",
+     "voice": "en_gb",
+     "text": "float."
+    },
+    {
+     "id": "w29_b",
+     "voice": "en_gb",
+     "text": "float."
+    },
+    {
+     "id": "w30_a",
+     "voice": "en_gb",
+     "text": "guide."
+    },
+    {
+     "id": "w30_b",
+     "voice": "en_gb",
+     "text": "guide."
+    },
+    {
+     "id": "w31_a",
+     "voice": "en_gb",
+     "text": "hidden."
+    },
+    {
+     "id": "w31_b",
+     "voice": "en_gb",
+     "text": "hidden."
+    },
+    {
+     "id": "w32_a",
+     "voice": "en_gb",
+     "text": "hotel."
+    },
+    {
+     "id": "w32_b",
+     "voice": "en_gb",
+     "text": "hotel."
+    },
+    {
+     "id": "w33_a",
+     "voice": "en_gb",
+     "text": "island."
+    },
+    {
+     "id": "w33_b",
+     "voice": "en_gb",
+     "text": "island."
+    },
+    {
+     "id": "w34_a",
+     "voice": "en_gb",
+     "text": "jungle."
+    },
+    {
+     "id": "w34_b",
+     "voice": "en_gb",
+     "text": "jungle."
+    },
+    {
+     "id": "w35_a",
+     "voice": "en_gb",
+     "text": "market."
+    },
+    {
+     "id": "w35_b",
+     "voice": "en_gb",
+     "text": "market."
+    },
+    {
+     "id": "w36_a",
+     "voice": "en_gb",
+     "text": "playful."
+    },
+    {
+     "id": "w36_b",
+     "voice": "en_gb",
+     "text": "playful."
+    },
+    {
+     "id": "w37_a",
+     "voice": "en_gb",
+     "text": "professional."
+    },
+    {
+     "id": "w37_b",
+     "voice": "en_gb",
+     "text": "professional."
+    },
+    {
+     "id": "w38_a",
+     "voice": "en_gb",
+     "text": "search."
+    },
+    {
+     "id": "w38_b",
+     "voice": "en_gb",
+     "text": "search."
+    },
+    {
+     "id": "w39_a",
+     "voice": "en_gb",
+     "text": "treasure."
+    },
+    {
+     "id": "w39_b",
+     "voice": "en_gb",
+     "text": "treasure."
+    },
+    {
+     "id": "w40_a",
+     "voice": "en_gb",
+     "text": "throughout."
+    },
+    {
+     "id": "w40_b",
+     "voice": "en_gb",
+     "text": "throughout."
+    },
+    {
+     "id": "check",
+     "voice": "en_gb",
+     "text": "Check your answers."
+    }
+   ]
+  },
+  {
+   "key": "8a_U07",
+   "segments": [
+    {
+     "id": "intro",
+     "voice": "cn_low",
+     "text": "八年级上册，第七单元，单词听写。"
+    },
+    {
+     "id": "w01_a",
+     "voice": "en_gb",
+     "text": "comfortable."
+    },
+    {
+     "id": "w01_b",
+     "voice": "en_gb",
+     "text": "comfortable."
+    },
+    {
+     "id": "w02_a",
+     "voice": "en_gb",
+     "text": "apply."
+    },
+    {
+     "id": "w02_b",
+     "voice": "en_gb",
+     "text": "apply."
+    },
+    {
+     "id": "w03_a",
+     "voice": "en_gb",
+     "text": "collect."
+    },
+    {
+     "id": "w03_b",
+     "voice": "en_gb",
+     "text": "collect."
+    },
+    {
+     "id": "w04_a",
+     "voice": "en_gb",
+     "text": "community."
+    },
+    {
+     "id": "w04_b",
+     "voice": "en_gb",
+     "text": "community."
+    },
+    {
+     "id": "w05_a",
+     "voice": "en_gb",
+     "text": "elderly."
+    },
+    {
+     "id": "w05_b",
+     "voice": "en_gb",
+     "text": "elderly."
+    },
+    {
+     "id": "w06_a",
+     "voice": "en_gb",
+     "text": "nursing."
+    },
+    {
+     "id": "w06_b",
+     "voice": "en_gb",
+     "text": "nursing."
+    },
+    {
+     "id": "w07_a",
+     "voice": "en_gb",
+     "text": "purpose."
+    },
+    {
+     "id": "w07_b",
+     "voice": "en_gb",
+     "text": "purpose."
+    },
+    {
+     "id": "w08_a",
+     "voice": "en_gb",
+     "text": "rubbish."
+    },
+    {
+     "id": "w08_b",
+     "voice": "en_gb",
+     "text": "rubbish."
+    },
+    {
+     "id": "w09_a",
+     "voice": "en_gb",
+     "text": "shelter."
+    },
+    {
+     "id": "w09_b",
+     "voice": "en_gb",
+     "text": "shelter."
+    },
+    {
+     "id": "w10_a",
+     "voice": "en_gb",
+     "text": "side."
+    },
+    {
+     "id": "w10_b",
+     "voice": "en_gb",
+     "text": "side."
+    },
+    {
+     "id": "w11_a",
+     "voice": "en_gb",
+     "text": "valuable."
+    },
+    {
+     "id": "w11_b",
+     "voice": "en_gb",
+     "text": "valuable."
+    },
+    {
+     "id": "w12_a",
+     "voice": "en_gb",
+     "text": "voluntary."
+    },
+    {
+     "id": "w12_b",
+     "voice": "en_gb",
+     "text": "voluntary."
+    },
+    {
+     "id": "w13_a",
+     "voice": "en_gb",
+     "text": "characteristic."
+    },
+    {
+     "id": "w13_b",
+     "voice": "en_gb",
+     "text": "characteristic."
+    },
+    {
+     "id": "w14_a",
+     "voice": "en_gb",
+     "text": "donor."
+    },
+    {
+     "id": "w14_b",
+     "voice": "en_gb",
+     "text": "donor."
+    },
+    {
+     "id": "w15_a",
+     "voice": "en_gb",
+     "text": "favourable."
+    },
+    {
+     "id": "w15_b",
+     "voice": "en_gb",
+     "text": "favourable."
+    },
+    {
+     "id": "w16_a",
+     "voice": "en_gb",
+     "text": "grammar."
+    },
+    {
+     "id": "w16_b",
+     "voice": "en_gb",
+     "text": "grammar."
+    },
+    {
+     "id": "w17_a",
+     "voice": "en_gb",
+     "text": "greet."
+    },
+    {
+     "id": "w17_b",
+     "voice": "en_gb",
+     "text": "greet."
+    },
+    {
+     "id": "w18_a",
+     "voice": "en_gb",
+     "text": "information."
+    },
+    {
+     "id": "w18_b",
+     "voice": "en_gb",
+     "text": "information."
+    },
+    {
+     "id": "w19_a",
+     "voice": "en_gb",
+     "text": "interpersonal."
+    },
+    {
+     "id": "w19_b",
+     "voice": "en_gb",
+     "text": "interpersonal."
+    },
+    {
+     "id": "w20_a",
+     "voice": "en_gb",
+     "text": "preparation."
+    },
+    {
+     "id": "w20_b",
+     "voice": "en_gb",
+     "text": "preparation."
+    },
+    {
+     "id": "w21_a",
+     "voice": "en_gb",
+     "text": "program."
+    },
+    {
+     "id": "w21_b",
+     "voice": "en_gb",
+     "text": "program."
+    },
+    {
+     "id": "w22_a",
+     "voice": "en_gb",
+     "text": "pronunciation."
+    },
+    {
+     "id": "w22_b",
+     "voice": "en_gb",
+     "text": "pronunciation."
+    },
+    {
+     "id": "w23_a",
+     "voice": "en_gb",
+     "text": "responsible."
+    },
+    {
+     "id": "w23_b",
+     "voice": "en_gb",
+     "text": "responsible."
+    },
+    {
+     "id": "w24_a",
+     "voice": "en_gb",
+     "text": "scan."
+    },
+    {
+     "id": "w24_b",
+     "voice": "en_gb",
+     "text": "scan."
+    },
+    {
+     "id": "w25_a",
+     "voice": "en_gb",
+     "text": "sincerely."
+    },
+    {
+     "id": "w25_b",
+     "voice": "en_gb",
+     "text": "sincerely."
+    },
+    {
+     "id": "w26_a",
+     "voice": "en_gb",
+     "text": "conversation."
+    },
+    {
+     "id": "w26_b",
+     "voice": "en_gb",
+     "text": "conversation."
+    },
+    {
+     "id": "w27_a",
+     "voice": "en_gb",
+     "text": "garbage."
+    },
+    {
+     "id": "w27_b",
+     "voice": "en_gb",
+     "text": "garbage."
+    },
+    {
+     "id": "w28_a",
+     "voice": "en_gb",
+     "text": "notice."
+    },
+    {
+     "id": "w28_b",
+     "voice": "en_gb",
+     "text": "notice."
+    },
+    {
+     "id": "w29_a",
+     "voice": "en_gb",
+     "text": "briefly."
+    },
+    {
+     "id": "w29_b",
+     "voice": "en_gb",
+     "text": "briefly."
+    },
+    {
+     "id": "w30_a",
+     "voice": "en_gb",
+     "text": "communicate."
+    },
+    {
+     "id": "w30_b",
+     "voice": "en_gb",
+     "text": "communicate."
+    },
+    {
+     "id": "w31_a",
+     "voice": "en_gb",
+     "text": "exam."
+    },
+    {
+     "id": "w31_b",
+     "voice": "en_gb",
+     "text": "exam."
+    },
+    {
+     "id": "w32_a",
+     "voice": "en_gb",
+     "text": "host."
+    },
+    {
+     "id": "w32_b",
+     "voice": "en_gb",
+     "text": "host."
+    },
+    {
+     "id": "w33_a",
+     "voice": "en_gb",
+     "text": "radio."
+    },
+    {
+     "id": "w33_b",
+     "voice": "en_gb",
+     "text": "radio."
+    },
+    {
+     "id": "w34_a",
+     "voice": "en_gb",
+     "text": "support."
+    },
+    {
+     "id": "w34_b",
+     "voice": "en_gb",
+     "text": "support."
+    },
+    {
+     "id": "w35_a",
+     "voice": "en_gb",
+     "text": "wisdom."
+    },
+    {
+     "id": "w35_b",
+     "voice": "en_gb",
+     "text": "wisdom."
+    },
+    {
+     "id": "w36_a",
+     "voice": "en_gb",
+     "text": "senior."
+    },
+    {
+     "id": "w36_b",
+     "voice": "en_gb",
+     "text": "senior."
+    },
+    {
+     "id": "check",
+     "voice": "en_gb",
+     "text": "Check your answers."
+    }
+   ]
+  },
+  {
+   "key": "8a_U08",
+   "segments": [
+    {
+     "id": "intro",
+     "voice": "cn_low",
+     "text": "八年级上册，第八单元，单词听写。"
+    },
+    {
+     "id": "w01_a",
+     "voice": "en_gb",
+     "text": "behaviour."
+    },
+    {
+     "id": "w01_b",
+     "voice": "en_gb",
+     "text": "behaviour."
+    },
+    {
+     "id": "w02_a",
+     "voice": "en_gb",
+     "text": "bin."
+    },
+    {
+     "id": "w02_b",
+     "voice": "en_gb",
+     "text": "bin."
+    },
+    {
+     "id": "w03_a",
+     "voice": "en_gb",
+     "text": "bottle."
+    },
+    {
+     "id": "w03_b",
+     "voice": "en_gb",
+     "text": "bottle."
+    },
+    {
+     "id": "w04_a",
+     "voice": "en_gb",
+     "text": "gun."
+    },
+    {
+     "id": "w04_b",
+     "voice": "en_gb",
+     "text": "gun."
+    },
+    {
+     "id": "w05_a",
+     "voice": "en_gb",
+     "text": "harmful."
+    },
+    {
+     "id": "w05_b",
+     "voice": "en_gb",
+     "text": "harmful."
+    },
+    {
+     "id": "w06_a",
+     "voice": "en_gb",
+     "text": "kilo."
+    },
+    {
+     "id": "w06_b",
+     "voice": "en_gb",
+     "text": "kilo."
+    },
+    {
+     "id": "w07_a",
+     "voice": "en_gb",
+     "text": "plastic."
+    },
+    {
+     "id": "w07_b",
+     "voice": "en_gb",
+     "text": "plastic."
+    },
+    {
+     "id": "w08_a",
+     "voice": "en_gb",
+     "text": "recycle."
+    },
+    {
+     "id": "w08_b",
+     "voice": "en_gb",
+     "text": "recycle."
+    },
+    {
+     "id": "w09_a",
+     "voice": "en_gb",
+     "text": "shark."
+    },
+    {
+     "id": "w09_b",
+     "voice": "en_gb",
+     "text": "shark."
+    },
+    {
+     "id": "w10_a",
+     "voice": "en_gb",
+     "text": "situation."
+    },
+    {
+     "id": "w10_b",
+     "voice": "en_gb",
+     "text": "situation."
+    },
+    {
+     "id": "w11_a",
+     "voice": "en_gb",
+     "text": "stomach."
+    },
+    {
+     "id": "w11_b",
+     "voice": "en_gb",
+     "text": "stomach."
+    },
+    {
+     "id": "w12_a",
+     "voice": "en_gb",
+     "text": "whale."
+    },
+    {
+     "id": "w12_b",
+     "voice": "en_gb",
+     "text": "whale."
+    },
+    {
+     "id": "w13_a",
+     "voice": "en_gb",
+     "text": "affect."
+    },
+    {
+     "id": "w13_b",
+     "voice": "en_gb",
+     "text": "affect."
+    },
+    {
+     "id": "w14_a",
+     "voice": "en_gb",
+     "text": "cheap."
+    },
+    {
+     "id": "w14_b",
+     "voice": "en_gb",
+     "text": "cheap."
+    },
+    {
+     "id": "w15_a",
+     "voice": "en_gb",
+     "text": "global."
+    },
+    {
+     "id": "w15_b",
+     "voice": "en_gb",
+     "text": "global."
+    },
+    {
+     "id": "w16_a",
+     "voice": "en_gb",
+     "text": "goods."
+    },
+    {
+     "id": "w16_b",
+     "voice": "en_gb",
+     "text": "goods."
+    },
+    {
+     "id": "w17_a",
+     "voice": "en_gb",
+     "text": "impact."
+    },
+    {
+     "id": "w17_b",
+     "voice": "en_gb",
+     "text": "impact."
+    },
+    {
+     "id": "w18_a",
+     "voice": "en_gb",
+     "text": "kill."
+    },
+    {
+     "id": "w18_b",
+     "voice": "en_gb",
+     "text": "kill."
+    },
+    {
+     "id": "w19_a",
+     "voice": "en_gb",
+     "text": "option."
+    },
+    {
+     "id": "w19_b",
+     "voice": "en_gb",
+     "text": "option."
+    },
+    {
+     "id": "w20_a",
+     "voice": "en_gb",
+     "text": "pollute."
+    },
+    {
+     "id": "w20_b",
+     "voice": "en_gb",
+     "text": "pollute."
+    },
+    {
+     "id": "w21_a",
+     "voice": "en_gb",
+     "text": "produce."
+    },
+    {
+     "id": "w21_b",
+     "voice": "en_gb",
+     "text": "produce."
+    },
+    {
+     "id": "w22_a",
+     "voice": "en_gb",
+     "text": "product."
+    },
+    {
+     "id": "w22_b",
+     "voice": "en_gb",
+     "text": "product."
+    },
+    {
+     "id": "w23_a",
+     "voice": "en_gb",
+     "text": "properly."
+    },
+    {
+     "id": "w23_b",
+     "voice": "en_gb",
+     "text": "properly."
+    },
+    {
+     "id": "w24_a",
+     "voice": "en_gb",
+     "text": "reduce."
+    },
+    {
+     "id": "w24_b",
+     "voice": "en_gb",
+     "text": "reduce."
+    },
+    {
+     "id": "w25_a",
+     "voice": "en_gb",
+     "text": "reusable."
+    },
+    {
+     "id": "w25_b",
+     "voice": "en_gb",
+     "text": "reusable."
+    },
+    {
+     "id": "w26_a",
+     "voice": "en_gb",
+     "text": "solution."
+    },
+    {
+     "id": "w26_b",
+     "voice": "en_gb",
+     "text": "solution."
+    },
+    {
+     "id": "w27_a",
+     "voice": "en_gb",
+     "text": "suffer."
+    },
+    {
+     "id": "w27_b",
+     "voice": "en_gb",
+     "text": "suffer."
+    },
+    {
+     "id": "w28_a",
+     "voice": "en_gb",
+     "text": "ton."
+    },
+    {
+     "id": "w28_b",
+     "voice": "en_gb",
+     "text": "ton."
+    },
+    {
+     "id": "w29_a",
+     "voice": "en_gb",
+     "text": "waste."
+    },
+    {
+     "id": "w29_b",
+     "voice": "en_gb",
+     "text": "waste."
+    },
+    {
+     "id": "w30_a",
+     "voice": "en_gb",
+     "text": "beginning."
+    },
+    {
+     "id": "w30_b",
+     "voice": "en_gb",
+     "text": "beginning."
+    },
+    {
+     "id": "w31_a",
+     "voice": "en_gb",
+     "text": "century."
+    },
+    {
+     "id": "w31_b",
+     "voice": "en_gb",
+     "text": "century."
+    },
+    {
+     "id": "w32_a",
+     "voice": "en_gb",
+     "text": "complete."
+    },
+    {
+     "id": "w32_b",
+     "voice": "en_gb",
+     "text": "complete."
+    },
+    {
+     "id": "w33_a",
+     "voice": "en_gb",
+     "text": "condition."
+    },
+    {
+     "id": "w33_b",
+     "voice": "en_gb",
+     "text": "condition."
+    },
+    {
+     "id": "w34_a",
+     "voice": "en_gb",
+     "text": "dead."
+    },
+    {
+     "id": "w34_b",
+     "voice": "en_gb",
+     "text": "dead."
+    },
+    {
+     "id": "w35_a",
+     "voice": "en_gb",
+     "text": "environmental."
+    },
+    {
+     "id": "w35_b",
+     "voice": "en_gb",
+     "text": "environmental."
+    },
+    {
+     "id": "w36_a",
+     "voice": "en_gb",
+     "text": "forester."
+    },
+    {
+     "id": "w36_b",
+     "voice": "en_gb",
+     "text": "forester."
+    },
+    {
+     "id": "w37_a",
+     "voice": "en_gb",
+     "text": "generation."
+    },
+    {
+     "id": "w37_b",
+     "voice": "en_gb",
+     "text": "generation."
+    },
+    {
+     "id": "w38_a",
+     "voice": "en_gb",
+     "text": "government."
+    },
+    {
+     "id": "w38_b",
+     "voice": "en_gb",
+     "text": "government."
+    },
+    {
+     "id": "w39_a",
+     "voice": "en_gb",
+     "text": "hardly."
+    },
+    {
+     "id": "w39_b",
+     "voice": "en_gb",
+     "text": "hardly."
+    },
+    {
+     "id": "w40_a",
+     "voice": "en_gb",
+     "text": "harsh."
+    },
+    {
+     "id": "w40_b",
+     "voice": "en_gb",
+     "text": "harsh."
+    },
+    {
+     "id": "w41_a",
+     "voice": "en_gb",
+     "text": "inspire."
+    },
+    {
+     "id": "w41_b",
+     "voice": "en_gb",
+     "text": "inspire."
+    },
+    {
+     "id": "w42_a",
+     "voice": "en_gb",
+     "text": "land."
+    },
+    {
+     "id": "w42_b",
+     "voice": "en_gb",
+     "text": "land."
+    },
+    {
+     "id": "w43_a",
+     "voice": "en_gb",
+     "text": "miracle."
+    },
+    {
+     "id": "w43_b",
+     "voice": "en_gb",
+     "text": "miracle."
+    },
+    {
+     "id": "w44_a",
+     "voice": "en_gb",
+     "text": "scenery."
+    },
+    {
+     "id": "w44_b",
+     "voice": "en_gb",
+     "text": "scenery."
+    },
+    {
+     "id": "w45_a",
+     "voice": "en_gb",
+     "text": "spirit."
+    },
+    {
+     "id": "w45_b",
+     "voice": "en_gb",
+     "text": "spirit."
+    },
+    {
+     "id": "w46_a",
+     "voice": "en_gb",
+     "text": "survive."
+    },
+    {
+     "id": "w46_b",
+     "voice": "en_gb",
+     "text": "survive."
+    },
+    {
+     "id": "w47_a",
+     "voice": "en_gb",
+     "text": "technology."
+    },
+    {
+     "id": "w47_b",
+     "voice": "en_gb",
+     "text": "technology."
+    },
+    {
+     "id": "w48_a",
+     "voice": "en_gb",
+     "text": "action."
+    },
+    {
+     "id": "w48_b",
+     "voice": "en_gb",
+     "text": "action."
+    },
+    {
+     "id": "w49_a",
+     "voice": "en_gb",
+     "text": "address."
+    },
+    {
+     "id": "w49_b",
+     "voice": "en_gb",
+     "text": "address."
+    },
+    {
+     "id": "w50_a",
+     "voice": "en_gb",
+     "text": "cause."
+    },
+    {
+     "id": "w50_b",
+     "voice": "en_gb",
+     "text": "cause."
+    },
+    {
+     "id": "w51_a",
+     "voice": "en_gb",
+     "text": "coal."
+    },
+    {
+     "id": "w51_b",
+     "voice": "en_gb",
+     "text": "coal."
+    },
+    {
+     "id": "w52_a",
+     "voice": "en_gb",
+     "text": "device."
+    },
+    {
+     "id": "w52_b",
+     "voice": "en_gb",
+     "text": "device."
+    },
+    {
+     "id": "w53_a",
+     "voice": "en_gb",
+     "text": "effect."
+    },
+    {
+     "id": "w53_b",
+     "voice": "en_gb",
+     "text": "effect."
+    },
+    {
+     "id": "w54_a",
+     "voice": "en_gb",
+     "text": "flood."
+    },
+    {
+     "id": "w54_b",
+     "voice": "en_gb",
+     "text": "flood."
+    },
+    {
+     "id": "w55_a",
+     "voice": "en_gb",
+     "text": "gas."
+    },
+    {
+     "id": "w55_b",
+     "voice": "en_gb",
+     "text": "gas."
+    },
+    {
+     "id": "w56_a",
+     "voice": "en_gb",
+     "text": "increase."
+    },
+    {
+     "id": "w56_b",
+     "voice": "en_gb",
+     "text": "increase."
+    },
+    {
+     "id": "w57_a",
+     "voice": "en_gb",
+     "text": "melt."
+    },
+    {
+     "id": "w57_b",
+     "voice": "en_gb",
+     "text": "melt."
+    },
+    {
+     "id": "w58_a",
+     "voice": "en_gb",
+     "text": "oil."
+    },
+    {
+     "id": "w58_b",
+     "voice": "en_gb",
+     "text": "oil."
+    },
+    {
+     "id": "w59_a",
+     "voice": "en_gb",
+     "text": "planet."
+    },
+    {
+     "id": "w59_b",
+     "voice": "en_gb",
+     "text": "planet."
+    },
+    {
+     "id": "w60_a",
+     "voice": "en_gb",
+     "text": "pole."
+    },
+    {
+     "id": "w60_b",
+     "voice": "en_gb",
+     "text": "pole."
+    },
+    {
+     "id": "w61_a",
+     "voice": "en_gb",
+     "text": "serious."
+    },
+    {
+     "id": "w61_b",
+     "voice": "en_gb",
+     "text": "serious."
+    },
+    {
+     "id": "w62_a",
+     "voice": "en_gb",
+     "text": "storm."
+    },
+    {
+     "id": "w62_b",
+     "voice": "en_gb",
+     "text": "storm."
+    },
+    {
+     "id": "w63_a",
+     "voice": "en_gb",
+     "text": "thankfully."
+    },
+    {
+     "id": "w63_b",
+     "voice": "en_gb",
+     "text": "thankfully."
+    },
+    {
+     "id": "w64_a",
+     "voice": "en_gb",
+     "text": "worse."
+    },
+    {
+     "id": "w64_b",
+     "voice": "en_gb",
+     "text": "worse."
+    },
+    {
+     "id": "check",
+     "voice": "en_gb",
+     "text": "Check your answers."
+    }
+   ]
+  }
+ ],
+ "voices": {
+  "cn_low": "zh-CN-YunjianNeural",
+  "en_gb": "en-GB-RyanNeural"
+ },
+ "rate": {
+  "cn_low": "-10%",
+  "en_gb": "-18%"
+ }
+}
