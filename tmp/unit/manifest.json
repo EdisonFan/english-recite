@@ -1,0 +1,482 @@
+[
+ {
+  "id": "intro",
+  "voice_key": "cn_low",
+  "voice": "zh-CN-YunjianNeural",
+  "rate": "-10%",
+  "text": "七年级下册，第一单元，单词听写。",
+  "bytes": 26784
+ },
+ {
+  "id": "w01_a",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "silk.",
+  "bytes": 11232
+ },
+ {
+  "id": "w01_b",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "silk.",
+  "bytes": 11232
+ },
+ {
+  "id": "w02_a",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "term.",
+  "bytes": 11232
+ },
+ {
+  "id": "w02_b",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "term.",
+  "bytes": 11232
+ },
+ {
+  "id": "w03_a",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "along.",
+  "bytes": 11232
+ },
+ {
+  "id": "w03_b",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "along.",
+  "bytes": 11232
+ },
+ {
+  "id": "w04_a",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "lead.",
+  "bytes": 11232
+ },
+ {
+  "id": "w04_b",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "lead.",
+  "bytes": 11232
+ },
+ {
+  "id": "w05_a",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "trip.",
+  "bytes": 11232
+ },
+ {
+  "id": "w05_b",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "trip.",
+  "bytes": 11232
+ },
+ {
+  "id": "w06_a",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "note.",
+  "bytes": 11232
+ },
+ {
+  "id": "w06_b",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "note.",
+  "bytes": 11232
+ },
+ {
+  "id": "w07_a",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "chance.",
+  "bytes": 11232
+ },
+ {
+  "id": "w07_b",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "chance.",
+  "bytes": 11232
+ },
+ {
+  "id": "w08_a",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "news.",
+  "bytes": 11232
+ },
+ {
+  "id": "w08_b",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "news.",
+  "bytes": 11232
+ },
+ {
+  "id": "w09_a",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "classmate.",
+  "bytes": 12240
+ },
+ {
+  "id": "w09_b",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "classmate.",
+  "bytes": 12240
+ },
+ {
+  "id": "w10_a",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "start.",
+  "bytes": 11232
+ },
+ {
+  "id": "w10_b",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "start.",
+  "bytes": 11232
+ },
+ {
+  "id": "w11_a",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "warrior.",
+  "bytes": 11232
+ },
+ {
+  "id": "w11_b",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "warrior.",
+  "bytes": 11232
+ },
+ {
+  "id": "w12_a",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "dream.",
+  "bytes": 11232
+ },
+ {
+  "id": "w12_b",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "dream.",
+  "bytes": 11232
+ },
+ {
+  "id": "w13_a",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "forward.",
+  "bytes": 11232
+ },
+ {
+  "id": "w13_b",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "forward.",
+  "bytes": 11232
+ },
+ {
+  "id": "w14_a",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "cave.",
+  "bytes": 11232
+ },
+ {
+  "id": "w14_b",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "cave.",
+  "bytes": 11232
+ },
+ {
+  "id": "w15_a",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "painting.",
+  "bytes": 11232
+ },
+ {
+  "id": "w15_b",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "painting.",
+  "bytes": 11232
+ },
+ {
+  "id": "w16_a",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "enough.",
+  "bytes": 11232
+ },
+ {
+  "id": "w16_b",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "enough.",
+  "bytes": 11232
+ },
+ {
+  "id": "w17_a",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "part.",
+  "bytes": 11232
+ },
+ {
+  "id": "w17_b",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "part.",
+  "bytes": 11232
+ },
+ {
+  "id": "w18_a",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "drum.",
+  "bytes": 11232
+ },
+ {
+  "id": "w18_b",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "drum.",
+  "bytes": 11232
+ },
+ {
+  "id": "w19_a",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "tower.",
+  "bytes": 11232
+ },
+ {
+  "id": "w19_b",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "tower.",
+  "bytes": 11232
+ },
+ {
+  "id": "w20_a",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "bell.",
+  "bytes": 11232
+ },
+ {
+  "id": "w20_b",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "bell.",
+  "bytes": 11232
+ },
+ {
+  "id": "w21_a",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "later.",
+  "bytes": 11232
+ },
+ {
+  "id": "w21_b",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "later.",
+  "bytes": 11232
+ },
+ {
+  "id": "w22_a",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "wild.",
+  "bytes": 11232
+ },
+ {
+  "id": "w22_b",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "wild.",
+  "bytes": 11232
+ },
+ {
+  "id": "w23_a",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "goose.",
+  "bytes": 11232
+ },
+ {
+  "id": "w23_b",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "goose.",
+  "bytes": 11232
+ },
+ {
+  "id": "w24_a",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "pagoda.",
+  "bytes": 11232
+ },
+ {
+  "id": "w24_b",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "pagoda.",
+  "bytes": 11232
+ },
+ {
+  "id": "w25_a",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "delicious.",
+  "bytes": 11376
+ },
+ {
+  "id": "w25_b",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "delicious.",
+  "bytes": 11376
+ },
+ {
+  "id": "w26_a",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "dish.",
+  "bytes": 11232
+ },
+ {
+  "id": "w26_b",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "dish.",
+  "bytes": 11232
+ },
+ {
+  "id": "w27_a",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "bridge.",
+  "bytes": 11232
+ },
+ {
+  "id": "w27_b",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "bridge.",
+  "bytes": 11232
+ },
+ {
+  "id": "w28_a",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "main.",
+  "bytes": 11232
+ },
+ {
+  "id": "w28_b",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "main.",
+  "bytes": 11232
+ },
+ {
+  "id": "w29_a",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "discover.",
+  "bytes": 11376
+ },
+ {
+  "id": "w29_b",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "discover.",
+  "bytes": 11376
+ },
+ {
+  "id": "check",
+  "voice_key": "en_gb",
+  "voice": "en-GB-RyanNeural",
+  "rate": "-18%",
+  "text": "Check your answers.",
+  "bytes": 14400
+ }
+]
