@@ -1,0 +1,49 @@
+name: Unit Dictation TTS Shards (temp)
+on:
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  synth:
+    runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5, 6]
+      fail-fast: false
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Install edge-tts
+        run: pip install --quiet edge-tts==7.3.1
+      - name: Synthesize shard
+        run: python tools/tts_shards.py ${{ matrix.shard }}
+      - uses: actions/upload-artifact@v4
+        with:
+          name: tts-${{ matrix.shard }}
+          path: tmp/shards/
+          retention-days: 1
+
+  collect:
+    needs: synth
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          fetch-depth: 1
+      - uses: actions/download-artifact@v4
+        with:
+          path: tmp/shards
+          merge-multiple: true
+      - name: Commit audio back once
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add -f tmp/shards
+          git commit -m "chore: unit dictation audio shards (temp)" || echo "no changes"
+          git push
