@@ -1,0 +1,312 @@
+{
+ "segments": [
+  {
+   "id": "intro",
+   "voice": "cn_low",
+   "text": "七年级下册，第一单元，单词听写。"
+  },
+  {
+   "id": "w01_a",
+   "voice": "en_gb",
+   "text": "silk."
+  },
+  {
+   "id": "w01_b",
+   "voice": "en_gb",
+   "text": "silk."
+  },
+  {
+   "id": "w02_a",
+   "voice": "en_gb",
+   "text": "term."
+  },
+  {
+   "id": "w02_b",
+   "voice": "en_gb",
+   "text": "term."
+  },
+  {
+   "id": "w03_a",
+   "voice": "en_gb",
+   "text": "along."
+  },
+  {
+   "id": "w03_b",
+   "voice": "en_gb",
+   "text": "along."
+  },
+  {
+   "id": "w04_a",
+   "voice": "en_gb",
+   "text": "lead."
+  },
+  {
+   "id": "w04_b",
+   "voice": "en_gb",
+   "text": "lead."
+  },
+  {
+   "id": "w05_a",
+   "voice": "en_gb",
+   "text": "trip."
+  },
+  {
+   "id": "w05_b",
+   "voice": "en_gb",
+   "text": "trip."
+  },
+  {
+   "id": "w06_a",
+   "voice": "en_gb",
+   "text": "note."
+  },
+  {
+   "id": "w06_b",
+   "voice": "en_gb",
+   "text": "note."
+  },
+  {
+   "id": "w07_a",
+   "voice": "en_gb",
+   "text": "chance."
+  },
+  {
+   "id": "w07_b",
+   "voice": "en_gb",
+   "text": "chance."
+  },
+  {
+   "id": "w08_a",
+   "voice": "en_gb",
+   "text": "news."
+  },
+  {
+   "id": "w08_b",
+   "voice": "en_gb",
+   "text": "news."
+  },
+  {
+   "id": "w09_a",
+   "voice": "en_gb",
+   "text": "classmate."
+  },
+  {
+   "id": "w09_b",
+   "voice": "en_gb",
+   "text": "classmate."
+  },
+  {
+   "id": "w10_a",
+   "voice": "en_gb",
+   "text": "start."
+  },
+  {
+   "id": "w10_b",
+   "voice": "en_gb",
+   "text": "start."
+  },
+  {
+   "id": "w11_a",
+   "voice": "en_gb",
+   "text": "warrior."
+  },
+  {
+   "id": "w11_b",
+   "voice": "en_gb",
+   "text": "warrior."
+  },
+  {
+   "id": "w12_a",
+   "voice": "en_gb",
+   "text": "dream."
+  },
+  {
+   "id": "w12_b",
+   "voice": "en_gb",
+   "text": "dream."
+  },
+  {
+   "id": "w13_a",
+   "voice": "en_gb",
+   "text": "forward."
+  },
+  {
+   "id": "w13_b",
+   "voice": "en_gb",
+   "text": "forward."
+  },
+  {
+   "id": "w14_a",
+   "voice": "en_gb",
+   "text": "cave."
+  },
+  {
+   "id": "w14_b",
+   "voice": "en_gb",
+   "text": "cave."
+  },
+  {
+   "id": "w15_a",
+   "voice": "en_gb",
+   "text": "painting."
+  },
+  {
+   "id": "w15_b",
+   "voice": "en_gb",
+   "text": "painting."
+  },
+  {
+   "id": "w16_a",
+   "voice": "en_gb",
+   "text": "enough."
+  },
+  {
+   "id": "w16_b",
+   "voice": "en_gb",
+   "text": "enough."
+  },
+  {
+   "id": "w17_a",
+   "voice": "en_gb",
+   "text": "part."
+  },
+  {
+   "id": "w17_b",
+   "voice": "en_gb",
+   "text": "part."
+  },
+  {
+   "id": "w18_a",
+   "voice": "en_gb",
+   "text": "drum."
+  },
+  {
+   "id": "w18_b",
+   "voice": "en_gb",
+   "text": "drum."
+  },
+  {
+   "id": "w19_a",
+   "voice": "en_gb",
+   "text": "tower."
+  },
+  {
+   "id": "w19_b",
+   "voice": "en_gb",
+   "text": "tower."
+  },
+  {
+   "id": "w20_a",
+   "voice": "en_gb",
+   "text": "bell."
+  },
+  {
+   "id": "w20_b",
+   "voice": "en_gb",
+   "text": "bell."
+  },
+  {
+   "id": "w21_a",
+   "voice": "en_gb",
+   "text": "later."
+  },
+  {
+   "id": "w21_b",
+   "voice": "en_gb",
+   "text": "later."
+  },
+  {
+   "id": "w22_a",
+   "voice": "en_gb",
+   "text": "wild."
+  },
+  {
+   "id": "w22_b",
+   "voice": "en_gb",
+   "text": "wild."
+  },
+  {
+   "id": "w23_a",
+   "voice": "en_gb",
+   "text": "goose."
+  },
+  {
+   "id": "w23_b",
+   "voice": "en_gb",
+   "text": "goose."
+  },
+  {
+   "id": "w24_a",
+   "voice": "en_gb",
+   "text": "pagoda."
+  },
+  {
+   "id": "w24_b",
+   "voice": "en_gb",
+   "text": "pagoda."
+  },
+  {
+   "id": "w25_a",
+   "voice": "en_gb",
+   "text": "delicious."
+  },
+  {
+   "id": "w25_b",
+   "voice": "en_gb",
+   "text": "delicious."
+  },
+  {
+   "id": "w26_a",
+   "voice": "en_gb",
+   "text": "dish."
+  },
+  {
+   "id": "w26_b",
+   "voice": "en_gb",
+   "text": "dish."
+  },
+  {
+   "id": "w27_a",
+   "voice": "en_gb",
+   "text": "bridge."
+  },
+  {
+   "id": "w27_b",
+   "voice": "en_gb",
+   "text": "bridge."
+  },
+  {
+   "id": "w28_a",
+   "voice": "en_gb",
+   "text": "main."
+  },
+  {
+   "id": "w28_b",
+   "voice": "en_gb",
+   "text": "main."
+  },
+  {
+   "id": "w29_a",
+   "voice": "en_gb",
+   "text": "discover."
+  },
+  {
+   "id": "w29_b",
+   "voice": "en_gb",
+   "text": "discover."
+  },
+  {
+   "id": "check",
+   "voice": "en_gb",
+   "text": "Check your answers."
+  }
+ ],
+ "voices": {
+  "cn_low": "zh-CN-YunjianNeural",
+  "en_gb": "en-GB-RyanNeural"
+ },
+ "rate": {
+  "cn_low": "-10%",
+  "en_gb": "-18%"
+ }
+}
